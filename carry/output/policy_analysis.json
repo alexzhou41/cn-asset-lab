@@ -1,39 +1,39 @@
 {
- "n_trades": 4333,
- "n_politicians": 95,
- "n_tickers": 770,
+ "n_trades": 4345,
+ "n_politicians": 97,
+ "n_tickers": 771,
  "date_min": "2026-05-22",
  "date_max": "2026-11-09",
- "n_buy": 2168,
- "n_sell": 2141,
+ "n_buy": 2171,
+ "n_sell": 2150,
  "n_exchange": 24,
- "total_value": 276590779.0,
- "avg_reporting_gap": 23.469882298638357,
+ "total_value": 276784779.0,
+ "avg_reporting_gap": 23.471346375143842,
  "median_reporting_gap": 23.0,
  "horizon_stats": {
   "30": {
    "n_total": 2765,
    "n_buy": 1344,
    "n_sell": 1421,
-   "buy_ret": 1.089206867172119,
-   "sell_ret": 3.1023088771149547,
+   "buy_ret": 1.0892068671721191,
+   "sell_ret": 3.1023088771149543,
    "spy_ret": 0.9410739178502036,
    "buy_alpha": 0.1675240451216236,
-   "sell_alpha": -2.1428946124985244,
+   "sell_alpha": -2.142894612498524,
    "buy_alpha_t": 0.4781177375029637,
-   "sell_alpha_t": -5.410048278975446
+   "sell_alpha_t": -5.410048278975444
   },
   "90": {
    "n_total": 917,
    "n_buy": 501,
    "n_sell": 416,
-   "buy_ret": 2.3572905966278923,
+   "buy_ret": 2.357290596627892,
    "sell_ret": 1.6053653923138405,
    "spy_ret": 2.90878789585542,
    "buy_alpha": -0.5420461873698509,
-   "sell_alpha": 1.3148047320047913,
+   "sell_alpha": 1.314804732004791,
    "buy_alpha_t": -0.6298127273414827,
-   "sell_alpha_t": 1.364225488054227
+   "sell_alpha_t": 1.3642254880542268
   },
   "180": {
    "n_total": 0,
@@ -86,17 +86,17 @@
   },
   {
    "m": "2026-10",
-   "n": 499,
+   "n": 508,
    "buy": 24667000.0,
-   "sell": 25880345.0,
-   "net": -1213345.0
+   "sell": 26050345.0,
+   "net": -1383345.0
   },
   {
    "m": "2026-11",
-   "n": 22,
-   "buy": 455000.0,
+   "n": 25,
+   "buy": 479000.0,
    "sell": 88000.0,
-   "net": 367000.0
+   "net": 391000.0
   }
  ],
  "politicians": [
@@ -699,6 +699,19 @@
    "topTicker": "TCNNF"
   },
   {
+   "id": "O000177",
+   "name": "Robert Onder",
+   "party": "republican",
+   "chamber": "house",
+   "state": "mo",
+   "n": 9,
+   "nBuy": 0,
+   "nSell": 9,
+   "value": 170000.0,
+   "net": -170000.0,
+   "topTicker": "AMP"
+  },
+  {
    "id": "M001236",
    "name": "Timothy Moore",
    "party": "republican",
@@ -1154,6 +1167,19 @@
    "topTicker": "CHTR"
   },
   {
+   "id": "P000603",
+   "name": "Randal Paul",
+   "party": "republican",
+   "chamber": "senate",
+   "state": "ky",
+   "n": 3,
+   "nBuy": 3,
+   "nSell": 0,
+   "value": 24000.0,
+   "net": 24000.0,
+   "topTicker": "NVDA"
+  },
+  {
    "id": "E000296",
    "name": "Dwight Evans",
    "party": "democrat",
@@ -1347,11 +1373,11 @@
   },
   {
    "sector": "financials",
-   "n": 460,
+   "n": 461,
    "nBuy": 266,
-   "nSell": 194,
-   "value": 14728000.0,
-   "net": 6468000.0
+   "nSell": 195,
+   "value": 14736000.0,
+   "net": 6460000.0
   },
   {
    "sector": "industrials",
@@ -1371,35 +1397,35 @@
   },
   {
    "sector": "health-care",
-   "n": 549,
+   "n": 551,
    "nBuy": 233,
-   "nSell": 316,
-   "value": 7036500.0,
-   "net": -2145500.0
+   "nSell": 318,
+   "value": 7052500.0,
+   "net": -2161500.0
   },
   {
    "sector": "information-technology",
-   "n": 705,
-   "nBuy": 352,
-   "nSell": 353,
-   "value": 17298223.0,
-   "net": 1726777.0
+   "n": 709,
+   "nBuy": 355,
+   "nSell": 354,
+   "value": 17330223.0,
+   "net": 1742777.0
   },
   {
    "sector": "consumer-staples",
-   "n": 202,
+   "n": 205,
    "nBuy": 92,
-   "nSell": 110,
-   "value": 3140000.0,
-   "net": -959000.0
+   "nSell": 113,
+   "value": 3237500.0,
+   "net": -1056500.0
   },
   {
    "sector": "communication-services",
-   "n": 255,
+   "n": 256,
    "nBuy": 118,
-   "nSell": 133,
-   "value": 3849500.0,
-   "net": -877500.0
+   "nSell": 134,
+   "value": 3857500.0,
+   "net": -885500.0
   },
   {
    "sector": "materials",
@@ -1419,11 +1445,11 @@
   },
   {
    "sector": "utilities",
-   "n": 57,
+   "n": 58,
    "nBuy": 35,
-   "nSell": 22,
-   "value": 768000.0,
-   "net": 24000.0
+   "nSell": 23,
+   "value": 800500.0,
+   "net": -8500.0
   }
  ],
  "tickers": [
@@ -1736,6 +1762,28 @@
    "r30": -4.219115198273464
   },
   {
+   "ticker": "PEP",
+   "name": "PepsiCo Inc",
+   "sector": "consumer-staples",
+   "n": 17,
+   "nBuy": 7,
+   "nSell": 10,
+   "value": 381000.0,
+   "net": -73000.0,
+   "r30": -2.6486993630264246
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corporation",
+   "sector": "information-technology",
+   "n": 32,
+   "nBuy": 17,
+   "nSell": 15,
+   "value": 378500.0,
+   "net": -106500.0,
+   "r30": 4.153044575169163
+  },
+  {
    "ticker": "MRSH",
    "name": "Marsh & McLennan Companies Inc",
    "sector": "financials",
@@ -1791,17 +1839,6 @@
    "r30": null
   },
   {
-   "ticker": "NVDA",
-   "name": "NVIDIA Corporation",
-   "sector": "information-technology",
-   "n": 29,
-   "nBuy": 14,
-   "nSell": 15,
-   "value": 354500.0,
-   "net": -130500.0,
-   "r30": 4.153044575169163
-  },
-  {
    "ticker": "CHRW",
    "name": "C.H. Robinson Worldwide Inc",
    "sector": "industrials",
@@ -1822,17 +1859,6 @@
    "value": 352500.0,
    "net": 2500.0,
    "r30": -5.261243955851696
-  },
-  {
-   "ticker": "PEP",
-   "name": "PepsiCo Inc",
-   "sector": "consumer-staples",
-   "n": 16,
-   "nBuy": 7,
-   "nSell": 9,
-   "value": 348500.0,
-   "net": -40500.0,
-   "r30": -2.6486993630264246
   },
   {
    "ticker": "BSX",
@@ -1901,6 +1927,17 @@
    "r30": 9.206620897429545
   },
   {
+   "ticker": "PG",
+   "name": "The Procter & Gamble Co",
+   "sector": "consumer-staples",
+   "n": 22,
+   "nBuy": 9,
+   "nSell": 13,
+   "value": 316500.0,
+   "net": -172500.0,
+   "r30": 3.3710238178320826
+  },
+  {
    "ticker": "MU",
    "name": "Micron Technology Inc",
    "sector": "information-technology",
@@ -1954,17 +1991,6 @@
    "value": 290500.0,
    "net": -97500.0,
    "r30": -0.7658862881257061
-  },
-  {
-   "ticker": "PG",
-   "name": "The Procter & Gamble Co",
-   "sector": "consumer-staples",
-   "n": 21,
-   "nBuy": 9,
-   "nSell": 12,
-   "value": 284000.0,
-   "net": -140000.0,
-   "r30": 3.3710238178320826
   },
   {
    "ticker": "MA",
@@ -2132,6 +2158,17 @@
    "r30": 6.014480027921993
   },
   {
+   "ticker": "CMCSA",
+   "name": "Comcast Corp",
+   "sector": "communication-services",
+   "n": 14,
+   "nBuy": 5,
+   "nSell": 9,
+   "value": 234500.0,
+   "net": -105500.0,
+   "r30": 2.7159078078160275
+  },
+  {
    "ticker": "AVGO",
    "name": "Broadcom Inc",
    "sector": "information-technology",
@@ -2174,17 +2211,6 @@
    "value": 227500.0,
    "net": -227500.0,
    "r30": 7.704992663217544
-  },
-  {
-   "ticker": "CMCSA",
-   "name": "Comcast Corp",
-   "sector": "communication-services",
-   "n": 13,
-   "nBuy": 5,
-   "nSell": 8,
-   "value": 226500.0,
-   "net": -97500.0,
-   "r30": 2.7159078078160275
   },
   {
    "ticker": "UBS",
@@ -2495,6 +2521,17 @@
    "r30": -1.0673123239586795
   },
   {
+   "ticker": "GEHC",
+   "name": "GE HEALTHCARE TECHNOLOGI INC",
+   "sector": "health-care",
+   "n": 22,
+   "nBuy": 19,
+   "nSell": 3,
+   "value": 176000.0,
+   "net": 128000.0,
+   "r30": 9.030914309272973
+  },
+  {
    "ticker": "3733Z",
    "name": "AMERICAN EXPRESS NATIONAL BANK",
    "sector": null,
@@ -2614,17 +2651,6 @@
    "value": 168000.0,
    "net": 152000.0,
    "r30": 6.382713485997849
-  },
-  {
-   "ticker": "GEHC",
-   "name": "GE HEALTHCARE TECHNOLOGI INC",
-   "sector": "health-care",
-   "n": 21,
-   "nBuy": 19,
-   "nSell": 2,
-   "value": 168000.0,
-   "net": 136000.0,
-   "r30": 9.030914309272973
   },
   {
    "ticker": "LIN",
@@ -3375,6 +3401,17 @@
    "r30": -6.900734776858764
   },
   {
+   "ticker": "DUK",
+   "name": "Duke Energy Corp",
+   "sector": "utilities",
+   "n": 4,
+   "nBuy": 2,
+   "nSell": 2,
+   "value": 81000.0,
+   "net": -49000.0,
+   "r30": 0.17365679575762627
+  },
+  {
    "ticker": "STX",
    "name": "Seagate Technology Holdings PLC",
    "sector": "information-technology",
@@ -3969,6 +4006,17 @@
    "r30": 4.467187809353545
   },
   {
+   "ticker": "MDT",
+   "name": "Medtronic PLC",
+   "sector": "health-care",
+   "n": 5,
+   "nBuy": 2,
+   "nSell": 3,
+   "value": 64500.0,
+   "net": -32500.0,
+   "r30": 3.786960415499127
+  },
+  {
    "ticker": "MTD",
    "name": "Mettler-Toledo International Inc",
    "sector": "health-care",
@@ -4189,17 +4237,6 @@
    "r30": 5.56205360734063
   },
   {
-   "ticker": "MDT",
-   "name": "Medtronic PLC",
-   "sector": "health-care",
-   "n": 4,
-   "nBuy": 2,
-   "nSell": 2,
-   "value": 56500.0,
-   "net": -24500.0,
-   "r30": 3.786960415499127
-  },
-  {
    "ticker": "MTSI",
    "name": "MACOM Technology Solutions Holdings Inc",
    "sector": "information-technology",
@@ -4365,17 +4402,6 @@
    "r30": 10.130536650675005
   },
   {
-   "ticker": "DUK",
-   "name": "Duke Energy Corp",
-   "sector": "utilities",
-   "n": 3,
-   "nBuy": 2,
-   "nSell": 1,
-   "value": 48500.0,
-   "net": -16500.0,
-   "r30": 0.17365679575762627
-  },
-  {
    "ticker": "FMAO",
    "name": "Farmers & Merchants Bancorp Inc",
    "sector": "financials",
@@ -4385,6 +4411,17 @@
    "value": 48500.0,
    "net": 48500.0,
    "r30": 10.38993584836836
+  },
+  {
+   "ticker": "MDLZ",
+   "name": "Mondelez International Inc",
+   "sector": "consumer-staples",
+   "n": 3,
+   "nBuy": 0,
+   "nSell": 3,
+   "value": 48500.0,
+   "net": -48500.0,
+   "r30": -0.8945686900958538
   },
   {
    "ticker": "PNR",
@@ -6048,6 +6085,17 @@
    "r30": 3.8519433595543737
   },
   {
+   "ticker": "AMP",
+   "name": "Ameriprise Financial Inc",
+   "sector": "financials",
+   "n": 3,
+   "nBuy": 1,
+   "nSell": 2,
+   "value": 24000.0,
+   "net": -8000.0,
+   "r30": 18.76111613936038
+  },
+  {
    "ticker": "AMRZ",
    "name": "AMRIZE LTD",
    "sector": "materials",
@@ -6640,17 +6688,6 @@
    "value": 16000.0,
    "net": -16000.0,
    "r30": -1.8120527574979117
-  },
-  {
-   "ticker": "AMP",
-   "name": "Ameriprise Financial Inc",
-   "sector": "financials",
-   "n": 2,
-   "nBuy": 1,
-   "nSell": 1,
-   "value": 16000.0,
-   "net": 0.0,
-   "r30": 18.76111613936038
   },
   {
    "ticker": "AON",
@@ -7289,17 +7326,6 @@
    "value": 16000.0,
    "net": 0.0,
    "r30": 6.706215317373632
-  },
-  {
-   "ticker": "MDLZ",
-   "name": "Mondelez International Inc",
-   "sector": "consumer-staples",
-   "n": 2,
-   "nBuy": 0,
-   "nSell": 2,
-   "value": 16000.0,
-   "net": -16000.0,
-   "r30": -0.8945686900958538
   },
   {
    "ticker": "MGK",
@@ -8669,6 +8695,17 @@
    "ticker": "HALO",
    "name": "Halozyme Therapeutics Inc",
    "sector": "health-care",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 8000.0,
+   "net": -8000.0,
+   "r30": null
+  },
+  {
+   "ticker": "HPQ",
+   "name": "HP Inc",
+   "sector": "information-technology",
    "n": 1,
    "nBuy": 0,
    "nSell": 1,
