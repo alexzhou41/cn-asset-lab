@@ -1,21 +1,21 @@
 {
- "n_trades": 4345,
- "n_politicians": 97,
- "n_tickers": 771,
+ "n_trades": 4348,
+ "n_politicians": 98,
+ "n_tickers": 772,
  "date_min": "2026-05-22",
  "date_max": "2026-11-09",
  "n_buy": 2171,
- "n_sell": 2150,
+ "n_sell": 2153,
  "n_exchange": 24,
- "total_value": 276784779.0,
- "avg_reporting_gap": 23.471346375143842,
+ "total_value": 277209779.0,
+ "avg_reporting_gap": 23.47263109475621,
  "median_reporting_gap": 23.0,
  "horizon_stats": {
   "30": {
    "n_total": 2765,
    "n_buy": 1344,
    "n_sell": 1421,
-   "buy_ret": 1.089206867172119,
+   "buy_ret": 1.0892068671721191,
    "sell_ret": 3.1023088771149547,
    "spy_ret": 0.9410739178502036,
    "buy_alpha": 0.1675240451216236,
@@ -30,9 +30,9 @@
    "buy_ret": 2.357290596627892,
    "sell_ret": 1.6053653923138405,
    "spy_ret": 2.90878789585542,
-   "buy_alpha": -0.542046187369851,
+   "buy_alpha": -0.5420461873698508,
    "sell_alpha": 1.3148047320047918,
-   "buy_alpha_t": -0.6298127273414829,
+   "buy_alpha_t": -0.6298127273414825,
    "sell_alpha_t": 1.3642254880542273
   },
   "180": {
@@ -86,17 +86,17 @@
   },
   {
    "m": "2026-10",
-   "n": 508,
+   "n": 509,
    "buy": 24667000.0,
-   "sell": 26050345.0,
-   "net": -1383345.0
+   "sell": 26225345.0,
+   "net": -1558345.0
   },
   {
    "m": "2026-11",
-   "n": 25,
+   "n": 27,
    "buy": 479000.0,
-   "sell": 88000.0,
-   "net": 391000.0
+   "sell": 338000.0,
+   "net": 141000.0
   }
  ],
  "politicians": [
@@ -450,6 +450,19 @@
    "value": 495000.0,
    "net": 290000.0,
    "topTicker": null
+  },
+  {
+   "id": "H000273",
+   "name": "John Hickenlooper",
+   "party": "democrat",
+   "chamber": "senate",
+   "state": "co",
+   "n": 3,
+   "nBuy": 0,
+   "nSell": 3,
+   "value": 425000.0,
+   "net": -425000.0,
+   "topTicker": "SIRI"
   },
   {
    "id": "J000309",
@@ -1412,20 +1425,20 @@
    "net": 1742777.0
   },
   {
+   "sector": "communication-services",
+   "n": 259,
+   "nBuy": 118,
+   "nSell": 137,
+   "value": 4282500.0,
+   "net": -1310500.0
+  },
+  {
    "sector": "consumer-staples",
    "n": 205,
    "nBuy": 92,
    "nSell": 113,
    "value": 3237500.0,
    "net": -1056500.0
-  },
-  {
-   "sector": "communication-services",
-   "n": 256,
-   "nBuy": 118,
-   "nSell": 134,
-   "value": 3857500.0,
-   "net": -885500.0
   },
   {
    "sector": "materials",
@@ -1685,6 +1698,17 @@
    "r30": -3.282642098273643
   },
   {
+   "ticker": "FWONK",
+   "name": "Formula One Group - The Liberty Media Group",
+   "sector": "communication-services",
+   "n": 11,
+   "nBuy": 9,
+   "nSell": 2,
+   "value": 569000.0,
+   "net": -131000.0,
+   "r30": -4.219115198273464
+  },
+  {
    "ticker": "JPM",
    "name": "JPMorgan Chase & Co",
    "sector": "financials",
@@ -1749,17 +1773,6 @@
    "value": 398000.0,
    "net": 398000.0,
    "r30": -2.267958030669892
-  },
-  {
-   "ticker": "FWONK",
-   "name": "Formula One Group - The Liberty Media Group",
-   "sector": "communication-services",
-   "n": 10,
-   "nBuy": 9,
-   "nSell": 1,
-   "value": 394000.0,
-   "net": 44000.0,
-   "r30": -4.219115198273464
   },
   {
    "ticker": "PEP",
@@ -2090,6 +2103,17 @@
    "value": 255000.0,
    "net": -159000.0,
    "r30": 2.4185852244189423
+  },
+  {
+   "ticker": "SIRI",
+   "name": "Sirius XM Holdings Inc",
+   "sector": "communication-services",
+   "n": 2,
+   "nBuy": 0,
+   "nSell": 2,
+   "value": 250000.0,
+   "net": -250000.0,
+   "r30": null
   },
   {
    "ticker": "VSH",
