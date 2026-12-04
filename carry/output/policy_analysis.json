@@ -1,14 +1,14 @@
 {
- "n_trades": 4348,
+ "n_trades": 4360,
  "n_politicians": 98,
  "n_tickers": 772,
  "date_min": "2026-05-22",
- "date_max": "2026-11-09",
- "n_buy": 2171,
- "n_sell": 2153,
+ "date_max": "2026-11-23",
+ "n_buy": 2176,
+ "n_sell": 2160,
  "n_exchange": 24,
- "total_value": 277209779.0,
- "avg_reporting_gap": 23.47263109475621,
+ "total_value": 280432779.0,
+ "avg_reporting_gap": 23.475688073394494,
  "median_reporting_gap": 23.0,
  "horizon_stats": {
   "30": {
@@ -18,22 +18,22 @@
    "buy_ret": 1.0892068671721191,
    "sell_ret": 3.1023088771149547,
    "spy_ret": 0.9410739178502036,
-   "buy_alpha": 0.1675240451216236,
+   "buy_alpha": 0.16752404512162375,
    "sell_alpha": -2.1428946124985244,
-   "buy_alpha_t": 0.4781177375029637,
+   "buy_alpha_t": 0.4781177375029641,
    "sell_alpha_t": -5.410048278975446
   },
   "90": {
    "n_total": 917,
    "n_buy": 501,
    "n_sell": 416,
-   "buy_ret": 2.357290596627892,
+   "buy_ret": 2.3572905966278923,
    "sell_ret": 1.6053653923138405,
    "spy_ret": 2.90878789585542,
-   "buy_alpha": -0.5420461873698508,
-   "sell_alpha": 1.3148047320047918,
-   "buy_alpha_t": -0.6298127273414825,
-   "sell_alpha_t": 1.3642254880542273
+   "buy_alpha": -0.5420461873698509,
+   "sell_alpha": 1.314804732004791,
+   "buy_alpha_t": -0.6298127273414827,
+   "sell_alpha_t": 1.3642254880542268
   },
   "180": {
    "n_total": 0,
@@ -93,10 +93,10 @@
   },
   {
    "m": "2026-11",
-   "n": 27,
-   "buy": 479000.0,
-   "sell": 338000.0,
-   "net": 141000.0
+   "n": 39,
+   "buy": 1754000.0,
+   "sell": 2286000.0,
+   "net": -532000.0
   }
  ],
  "politicians": [
@@ -127,6 +127,19 @@
    "topTicker": null
   },
   {
+   "id": "M001243",
+   "name": "David McCormick",
+   "party": "republican",
+   "chamber": "senate",
+   "state": "pa",
+   "n": 126,
+   "nBuy": 40,
+   "nSell": 86,
+   "value": 27240000.0,
+   "net": -2540000.0,
+   "topTicker": "GS"
+  },
+  {
    "id": "K000389",
    "name": "Rohit Khanna",
    "party": "democrat",
@@ -138,19 +151,6 @@
    "value": 26653500.0,
    "net": 1137500.0,
    "topTicker": "UBER"
-  },
-  {
-   "id": "M001243",
-   "name": "David McCormick",
-   "party": "republican",
-   "chamber": "senate",
-   "state": "pa",
-   "n": 117,
-   "nBuy": 35,
-   "nSell": 82,
-   "value": 24090000.0,
-   "net": -1940000.0,
-   "topTicker": "GS"
   },
   {
    "id": "P000608",
@@ -608,6 +608,19 @@
    "topTicker": "ACN"
   },
   {
+   "id": "D000624",
+   "name": "Deborah Dingell",
+   "party": "democrat",
+   "chamber": "house",
+   "state": "mi",
+   "n": 5,
+   "nBuy": 2,
+   "nSell": 1,
+   "value": 247500.0,
+   "net": 75000.0,
+   "topTicker": "HONA"
+  },
+  {
    "id": "M001136",
    "name": "Lisa McClain",
    "party": "republican",
@@ -645,19 +658,6 @@
    "value": 233500.0,
    "net": 24500.0,
    "topTicker": "IEUR"
-  },
-  {
-   "id": "D000624",
-   "name": "Deborah Dingell",
-   "party": "democrat",
-   "chamber": "house",
-   "state": "mi",
-   "n": 4,
-   "nBuy": 2,
-   "nSell": 0,
-   "value": 215000.0,
-   "net": 107500.0,
-   "topTicker": "HONA"
   },
   {
    "id": "B001323",
@@ -881,6 +881,19 @@
    "topTicker": "ACN"
   },
   {
+   "id": "K000375",
+   "name": "William Keating",
+   "party": "democrat",
+   "chamber": "house",
+   "state": "ma",
+   "n": 5,
+   "nBuy": 3,
+   "nSell": 2,
+   "value": 89000.0,
+   "net": 8000.0,
+   "topTicker": "ABBV"
+  },
+  {
    "id": "M000934",
    "name": "Gerald Moran",
    "party": "republican",
@@ -996,19 +1009,6 @@
    "value": 64000.0,
    "net": 0.0,
    "topTicker": "ABT"
-  },
-  {
-   "id": "K000375",
-   "name": "William Keating",
-   "party": "democrat",
-   "chamber": "house",
-   "state": "ma",
-   "n": 3,
-   "nBuy": 3,
-   "nSell": 0,
-   "value": 48500.0,
-   "net": 48500.0,
-   "topTicker": "COF"
   },
   {
    "id": "L000566",
@@ -1410,19 +1410,19 @@
   },
   {
    "sector": "health-care",
-   "n": 551,
+   "n": 552,
    "nBuy": 233,
-   "nSell": 318,
-   "value": 7052500.0,
-   "net": -2161500.0
+   "nSell": 319,
+   "value": 7085000.0,
+   "net": -2194000.0
   },
   {
    "sector": "information-technology",
-   "n": 709,
+   "n": 710,
    "nBuy": 355,
-   "nSell": 354,
-   "value": 17330223.0,
-   "net": 1742777.0
+   "nSell": 355,
+   "value": 17338223.0,
+   "net": 1734777.0
   },
   {
    "sector": "communication-services",
@@ -1434,11 +1434,11 @@
   },
   {
    "sector": "consumer-staples",
-   "n": 205,
+   "n": 206,
    "nBuy": 92,
-   "nSell": 113,
-   "value": 3237500.0,
-   "net": -1056500.0
+   "nSell": 114,
+   "value": 3270000.0,
+   "net": -1089000.0
   },
   {
    "sector": "materials",
@@ -1918,6 +1918,17 @@
    "r30": -2.5529437322990893
   },
   {
+   "ticker": "ACN",
+   "name": "Accenture PLC",
+   "sector": "information-technology",
+   "n": 18,
+   "nBuy": 11,
+   "nSell": 7,
+   "value": 327000.0,
+   "net": 117000.0,
+   "r30": 9.206620897429545
+  },
+  {
    "ticker": "JNJ",
    "name": "Johnson & Johnson",
    "sector": "health-care",
@@ -1927,17 +1938,6 @@
    "value": 319500.0,
    "net": -142500.0,
    "r30": 3.0205254335237584
-  },
-  {
-   "ticker": "ACN",
-   "name": "Accenture PLC",
-   "sector": "information-technology",
-   "n": 17,
-   "nBuy": 11,
-   "nSell": 6,
-   "value": 319000.0,
-   "net": 125000.0,
-   "r30": 9.206620897429545
   },
   {
    "ticker": "PG",
@@ -2787,6 +2787,17 @@
    "r30": 0.026526503035885343
   },
   {
+   "ticker": "ABBV",
+   "name": "AbbVie Inc",
+   "sector": "health-care",
+   "n": 5,
+   "nBuy": 2,
+   "nSell": 3,
+   "value": 138000.0,
+   "net": -57000.0,
+   "r30": 12.621310612692996
+  },
+  {
    "ticker": "LAMR",
    "name": "Lamar Advertising Co",
    "sector": "real-estate",
@@ -3150,17 +3161,6 @@
    "r30": 19.191653539435606
   },
   {
-   "ticker": "ABBV",
-   "name": "AbbVie Inc",
-   "sector": "health-care",
-   "n": 4,
-   "nBuy": 2,
-   "nSell": 2,
-   "value": 105500.0,
-   "net": -24500.0,
-   "r30": 12.621310612692996
-  },
-  {
    "ticker": "AIO",
    "name": "Virtus AllianzGI Artificial Intelligence & Technology Opportunities Fund",
    "sector": null,
@@ -3357,6 +3357,17 @@
    "value": 88500.0,
    "net": 24500.0,
    "r30": 7.601868487140284
+  },
+  {
+   "ticker": "KO",
+   "name": "The Coca-Cola Co",
+   "sector": "consumer-staples",
+   "n": 8,
+   "nBuy": 5,
+   "nSell": 3,
+   "value": 88500.0,
+   "net": -8500.0,
+   "r30": 5.771242606719719
   },
   {
    "ticker": "MIDD",
@@ -4347,17 +4358,6 @@
    "value": 56000.0,
    "net": -56000.0,
    "r30": -7.983193277310918
-  },
-  {
-   "ticker": "KO",
-   "name": "The Coca-Cola Co",
-   "sector": "consumer-staples",
-   "n": 7,
-   "nBuy": 5,
-   "nSell": 2,
-   "value": 56000.0,
-   "net": 24000.0,
-   "r30": 5.771242606719719
   },
   {
    "ticker": "MCK",
