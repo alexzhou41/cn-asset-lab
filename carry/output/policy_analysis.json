@@ -1,14 +1,14 @@
 {
- "n_trades": 4372,
- "n_politicians": 100,
- "n_tickers": 773,
+ "n_trades": 4376,
+ "n_politicians": 101,
+ "n_tickers": 774,
  "date_min": "2026-05-22",
  "date_max": "2026-11-30",
- "n_buy": 2181,
- "n_sell": 2167,
+ "n_buy": 2183,
+ "n_sell": 2169,
  "n_exchange": 24,
- "total_value": 280626779.0,
- "avg_reporting_gap": 23.495654162854528,
+ "total_value": 280750279.0,
+ "avg_reporting_gap": 23.49520109689214,
  "median_reporting_gap": 23.0,
  "horizon_stats": {
   "30": {
@@ -30,10 +30,10 @@
    "buy_ret": 2.357290596627892,
    "sell_ret": 1.6053653923138405,
    "spy_ret": 2.90878789585542,
-   "buy_alpha": -0.5420461873698507,
-   "sell_alpha": 1.314804732004791,
-   "buy_alpha_t": -0.6298127273414824,
-   "sell_alpha_t": 1.3642254880542268
+   "buy_alpha": -0.542046187369851,
+   "sell_alpha": 1.3148047320047918,
+   "buy_alpha_t": -0.6298127273414829,
+   "sell_alpha_t": 1.3642254880542273
   },
   "180": {
    "n_total": 0,
@@ -86,17 +86,17 @@
   },
   {
    "m": "2026-10",
-   "n": 510,
+   "n": 511,
    "buy": 24667000.0,
-   "sell": 26233345.0,
-   "net": -1566345.0
+   "sell": 26265845.0,
+   "net": -1598845.0
   },
   {
    "m": "2026-11",
-   "n": 49,
-   "buy": 1859500.0,
-   "sell": 2358500.0,
-   "net": -499000.0
+   "n": 52,
+   "buy": 1942500.0,
+   "sell": 2366500.0,
+   "net": -424000.0
   }
  ],
  "politicians": [
@@ -400,6 +400,19 @@
    "topTicker": "AMGN"
   },
   {
+   "id": "K000376",
+   "name": "George Kelly",
+   "party": "republican",
+   "chamber": "house",
+   "state": "pa",
+   "n": 14,
+   "nBuy": 5,
+   "nSell": 9,
+   "value": 587500.0,
+   "net": -7500.0,
+   "topTicker": "ABT"
+  },
+  {
    "id": "B001236",
    "name": "John Boozman",
    "party": "republican",
@@ -424,19 +437,6 @@
    "value": 582500.0,
    "net": 167500.0,
    "topTicker": "3733Z"
-  },
-  {
-   "id": "K000376",
-   "name": "George Kelly",
-   "party": "republican",
-   "chamber": "house",
-   "state": "pa",
-   "n": 12,
-   "nBuy": 4,
-   "nSell": 8,
-   "value": 504500.0,
-   "net": -74500.0,
-   "topTicker": "ABT"
   },
   {
    "id": "B001292",
@@ -920,6 +920,19 @@
    "topTicker": "ABBV"
   },
   {
+   "id": "D000399",
+   "name": "Lloyd Doggett",
+   "party": "democrat",
+   "chamber": "house",
+   "state": "tx",
+   "n": 11,
+   "nBuy": 11,
+   "nSell": 0,
+   "value": 88000.0,
+   "net": 88000.0,
+   "topTicker": "HD"
+  },
+  {
    "id": "M000934",
    "name": "Gerald Moran",
    "party": "republican",
@@ -931,19 +944,6 @@
    "value": 80500.0,
    "net": 64500.0,
    "topTicker": "BRKB"
-  },
-  {
-   "id": "D000399",
-   "name": "Lloyd Doggett",
-   "party": "democrat",
-   "chamber": "house",
-   "state": "tx",
-   "n": 10,
-   "nBuy": 10,
-   "nSell": 0,
-   "value": 80000.0,
-   "net": 80000.0,
-   "topTicker": "HD"
   },
   {
    "id": "G000603",
@@ -1165,6 +1165,19 @@
    "value": 32500.0,
    "net": 32500.0,
    "topTicker": null
+  },
+  {
+   "id": "S001214",
+   "name": "William Steube",
+   "party": "republican",
+   "chamber": "house",
+   "state": "fl",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 32500.0,
+   "net": -32500.0,
+   "topTicker": "PNFP"
   },
   {
    "id": "W000798",
@@ -1412,11 +1425,11 @@
   },
   {
    "sector": "financials",
-   "n": 461,
+   "n": 462,
    "nBuy": 266,
-   "nSell": 195,
-   "value": 14736000.0,
-   "net": 6460000.0
+   "nSell": 196,
+   "value": 14768500.0,
+   "net": 6427500.0
   },
   {
    "sector": "industrials",
@@ -1428,11 +1441,11 @@
   },
   {
    "sector": "consumer-discretionary",
-   "n": 432,
+   "n": 433,
    "nBuy": 188,
-   "nSell": 244,
-   "value": 6804000.0,
-   "net": -2303000.0
+   "nSell": 245,
+   "value": 6812000.0,
+   "net": -2311000.0
   },
   {
    "sector": "health-care",
@@ -1460,11 +1473,11 @@
   },
   {
    "sector": "consumer-staples",
-   "n": 207,
-   "nBuy": 93,
+   "n": 208,
+   "nBuy": 94,
    "nSell": 114,
-   "value": 3302500.0,
-   "net": -1056500.0
+   "value": 3310500.0,
+   "net": -1048500.0
   },
   {
    "sector": "materials",
@@ -1771,11 +1784,11 @@
    "ticker": "MCD",
    "name": "McDonald's Corp",
    "sector": "consumer-discretionary",
-   "n": 20,
+   "n": 21,
    "nBuy": 7,
-   "nSell": 13,
-   "value": 429500.0,
-   "net": -121500.0,
+   "nSell": 14,
+   "value": 437500.0,
+   "net": -129500.0,
    "r30": -6.017565401825709
   },
   {
@@ -1955,6 +1968,17 @@
    "r30": 9.206620897429545
   },
   {
+   "ticker": "PG",
+   "name": "The Procter & Gamble Co",
+   "sector": "consumer-staples",
+   "n": 23,
+   "nBuy": 10,
+   "nSell": 13,
+   "value": 324500.0,
+   "net": -164500.0,
+   "r30": 3.3710238178320826
+  },
+  {
    "ticker": "JNJ",
    "name": "Johnson & Johnson",
    "sector": "health-care",
@@ -1964,17 +1988,6 @@
    "value": 319500.0,
    "net": -142500.0,
    "r30": 3.0205254335237584
-  },
-  {
-   "ticker": "PG",
-   "name": "The Procter & Gamble Co",
-   "sector": "consumer-staples",
-   "n": 22,
-   "nBuy": 9,
-   "nSell": 13,
-   "value": 316500.0,
-   "net": -172500.0,
-   "r30": 3.3710238178320826
   },
   {
    "ticker": "MU",
@@ -5539,6 +5552,17 @@
    "value": 32500.0,
    "net": 32500.0,
    "r30": 2.4775917469981312
+  },
+  {
+   "ticker": "PNFP",
+   "name": "Pinnacle Financial Partners Inc",
+   "sector": "financials",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 32500.0,
+   "net": -32500.0,
+   "r30": null
   },
   {
    "ticker": "PRGS",
