@@ -1,14 +1,14 @@
 {
- "n_trades": 4360,
- "n_politicians": 98,
- "n_tickers": 772,
+ "n_trades": 4372,
+ "n_politicians": 100,
+ "n_tickers": 773,
  "date_min": "2026-05-22",
- "date_max": "2026-11-23",
- "n_buy": 2176,
- "n_sell": 2160,
+ "date_max": "2026-11-30",
+ "n_buy": 2181,
+ "n_sell": 2167,
  "n_exchange": 24,
- "total_value": 280432779.0,
- "avg_reporting_gap": 23.475688073394494,
+ "total_value": 280626779.0,
+ "avg_reporting_gap": 23.495654162854528,
  "median_reporting_gap": 23.0,
  "horizon_stats": {
   "30": {
@@ -18,21 +18,21 @@
    "buy_ret": 1.0892068671721191,
    "sell_ret": 3.1023088771149547,
    "spy_ret": 0.9410739178502036,
-   "buy_alpha": 0.16752404512162375,
+   "buy_alpha": 0.1675240451216236,
    "sell_alpha": -2.1428946124985244,
-   "buy_alpha_t": 0.4781177375029641,
+   "buy_alpha_t": 0.4781177375029637,
    "sell_alpha_t": -5.410048278975446
   },
   "90": {
    "n_total": 917,
    "n_buy": 501,
    "n_sell": 416,
-   "buy_ret": 2.3572905966278923,
+   "buy_ret": 2.357290596627892,
    "sell_ret": 1.6053653923138405,
    "spy_ret": 2.90878789585542,
-   "buy_alpha": -0.5420461873698509,
+   "buy_alpha": -0.5420461873698507,
    "sell_alpha": 1.314804732004791,
-   "buy_alpha_t": -0.6298127273414827,
+   "buy_alpha_t": -0.6298127273414824,
    "sell_alpha_t": 1.3642254880542268
   },
   "180": {
@@ -58,10 +58,10 @@
   },
   {
    "m": "2026-06",
-   "n": 1014,
-   "buy": 19571000.0,
+   "n": 1015,
+   "buy": 19579000.0,
    "sell": 30626723.0,
-   "net": -11055723.0
+   "net": -11047723.0
   },
   {
    "m": "2026-07",
@@ -86,17 +86,17 @@
   },
   {
    "m": "2026-10",
-   "n": 509,
+   "n": 510,
    "buy": 24667000.0,
-   "sell": 26225345.0,
-   "net": -1558345.0
+   "sell": 26233345.0,
+   "net": -1566345.0
   },
   {
    "m": "2026-11",
-   "n": 39,
-   "buy": 1754000.0,
-   "sell": 2286000.0,
-   "net": -532000.0
+   "n": 49,
+   "buy": 1859500.0,
+   "sell": 2358500.0,
+   "net": -499000.0
   }
  ],
  "politicians": [
@@ -816,6 +816,32 @@
    "topTicker": "BLK"
   },
   {
+   "id": "H001096",
+   "name": "Harriet Hageman",
+   "party": "republican",
+   "chamber": "house",
+   "state": "wy",
+   "n": 7,
+   "nBuy": 2,
+   "nSell": 5,
+   "value": 105000.0,
+   "net": -24000.0,
+   "topTicker": "CVS"
+  },
+  {
+   "id": "M001222",
+   "name": "Max Miller",
+   "party": "republican",
+   "chamber": "house",
+   "state": "oh",
+   "n": 7,
+   "nBuy": 2,
+   "nSell": 5,
+   "value": 105000.0,
+   "net": -73000.0,
+   "topTicker": null
+  },
+  {
    "id": "C001047",
    "name": "Shelley Moore Capito",
    "party": "republican",
@@ -842,16 +868,16 @@
    "topTicker": "PINS"
   },
   {
-   "id": "M001222",
-   "name": "Max Miller",
-   "party": "republican",
+   "id": "S001201",
+   "name": "Thomas Suozzi",
+   "party": "democrat",
    "chamber": "house",
-   "state": "oh",
-   "n": 6,
-   "nBuy": 2,
-   "nSell": 4,
-   "value": 97000.0,
-   "net": -65000.0,
+   "state": "ny",
+   "n": 3,
+   "nBuy": 3,
+   "nSell": 0,
+   "value": 97500.0,
+   "net": 97500.0,
    "topTicker": null
   },
   {
@@ -972,17 +998,17 @@
    "topTicker": "DELL"
   },
   {
-   "id": "S001201",
-   "name": "Thomas Suozzi",
+   "id": "L000607",
+   "name": "Sam Liccardo",
    "party": "democrat",
    "chamber": "house",
-   "state": "ny",
+   "state": "ca",
    "n": 2,
-   "nBuy": 2,
-   "nSell": 0,
+   "nBuy": 1,
+   "nSell": 1,
    "value": 65000.0,
-   "net": 65000.0,
-   "topTicker": null
+   "net": 0.0,
+   "topTicker": "NVDA"
   },
   {
    "id": "Y000067",
@@ -1128,19 +1154,6 @@
    "topTicker": "EA"
   },
   {
-   "id": "L000607",
-   "name": "Sam Liccardo",
-   "party": "democrat",
-   "chamber": "house",
-   "state": "ca",
-   "n": 1,
-   "nBuy": 0,
-   "nSell": 1,
-   "value": 32500.0,
-   "net": -32500.0,
-   "topTicker": "NVDA"
-  },
-  {
    "id": "S001172",
    "name": "Adrian Smith",
    "party": "republican",
@@ -1269,6 +1282,19 @@
    "value": 16000.0,
    "net": -16000.0,
    "topTicker": "EA"
+  },
+  {
+   "id": "S001232",
+   "name": "Timothy Sheehy",
+   "party": "republican",
+   "chamber": "senate",
+   "state": "mt",
+   "n": 2,
+   "nBuy": 1,
+   "nSell": 1,
+   "value": 16000.0,
+   "net": 0.0,
+   "topTicker": null
   },
   {
    "id": "B001299",
@@ -1410,19 +1436,19 @@
   },
   {
    "sector": "health-care",
-   "n": 552,
-   "nBuy": 233,
-   "nSell": 319,
-   "value": 7085000.0,
-   "net": -2194000.0
+   "n": 555,
+   "nBuy": 234,
+   "nSell": 321,
+   "value": 7133500.0,
+   "net": -2226500.0
   },
   {
    "sector": "information-technology",
-   "n": 710,
+   "n": 712,
    "nBuy": 355,
-   "nSell": 355,
-   "value": 17338223.0,
-   "net": 1734777.0
+   "nSell": 357,
+   "value": 17354223.0,
+   "net": 1718777.0
   },
   {
    "sector": "communication-services",
@@ -1434,19 +1460,19 @@
   },
   {
    "sector": "consumer-staples",
-   "n": 206,
-   "nBuy": 92,
+   "n": 207,
+   "nBuy": 93,
    "nSell": 114,
-   "value": 3270000.0,
-   "net": -1089000.0
+   "value": 3302500.0,
+   "net": -1056500.0
   },
   {
    "sector": "materials",
-   "n": 127,
+   "n": 128,
    "nBuy": 64,
-   "nSell": 63,
-   "value": 1762000.0,
-   "net": -493000.0
+   "nSell": 64,
+   "value": 1770000.0,
+   "net": -501000.0
   },
   {
    "sector": "real-estate",
@@ -1764,6 +1790,17 @@
    "r30": 2.9476929461262205
   },
   {
+   "ticker": "PEP",
+   "name": "PepsiCo Inc",
+   "sector": "consumer-staples",
+   "n": 18,
+   "nBuy": 8,
+   "nSell": 10,
+   "value": 413500.0,
+   "net": -40500.0,
+   "r30": -2.6486993630264246
+  },
+  {
    "ticker": "TD",
    "name": "The Toronto-Dominion Bank",
    "sector": "financials",
@@ -1773,17 +1810,6 @@
    "value": 398000.0,
    "net": 398000.0,
    "r30": -2.267958030669892
-  },
-  {
-   "ticker": "PEP",
-   "name": "PepsiCo Inc",
-   "sector": "consumer-staples",
-   "n": 17,
-   "nBuy": 7,
-   "nSell": 10,
-   "value": 381000.0,
-   "net": -73000.0,
-   "r30": -2.6486993630264246
   },
   {
    "ticker": "NVDA",
@@ -2347,6 +2373,17 @@
    "r30": -1.5721335748671577
   },
   {
+   "ticker": "MRVL",
+   "name": "Marvell Technology Inc",
+   "sector": "information-technology",
+   "n": 19,
+   "nBuy": 14,
+   "nSell": 5,
+   "value": 201000.0,
+   "net": 72000.0,
+   "r30": -2.7831852796987655
+  },
+  {
    "ticker": "TENB",
    "name": "TENABLE HOLDINGS INC",
    "sector": "information-technology",
@@ -2367,17 +2404,6 @@
    "value": 199000.0,
    "net": -167000.0,
    "r30": 9.086256163216449
-  },
-  {
-   "ticker": "MRVL",
-   "name": "Marvell Technology Inc",
-   "sector": "information-technology",
-   "n": 18,
-   "nBuy": 14,
-   "nSell": 4,
-   "value": 193000.0,
-   "net": 80000.0,
-   "r30": -2.7831852796987655
   },
   {
    "ticker": "SPGI",
@@ -2699,6 +2725,17 @@
    "r30": 2.659642348921454
   },
   {
+   "ticker": "CSCO",
+   "name": "Cisco Systems Inc",
+   "sector": "information-technology",
+   "n": 17,
+   "nBuy": 4,
+   "nSell": 13,
+   "value": 160500.0,
+   "net": -96500.0,
+   "r30": -0.6160641631245933
+  },
+  {
    "ticker": "TTD",
    "name": "The Trade Desk Inc",
    "sector": "communication-services",
@@ -2708,17 +2745,6 @@
    "value": 153500.0,
    "net": -40500.0,
    "r30": -13.147394480908522
-  },
-  {
-   "ticker": "CSCO",
-   "name": "Cisco Systems Inc",
-   "sector": "information-technology",
-   "n": 16,
-   "nBuy": 4,
-   "nSell": 12,
-   "value": 152500.0,
-   "net": -88500.0,
-   "r30": -0.6160641631245933
   },
   {
    "ticker": "CHWY",
@@ -2774,6 +2800,17 @@
    "value": 144000.0,
    "net": -144000.0,
    "r30": null
+  },
+  {
+   "ticker": "LLY",
+   "name": "Eli Lilly and Co",
+   "sector": "health-care",
+   "n": 9,
+   "nBuy": 5,
+   "nSell": 4,
+   "value": 139000.0,
+   "net": 75000.0,
+   "r30": 6.020961322057068
   },
   {
    "ticker": "SCI",
@@ -2873,17 +2910,6 @@
    "value": 136000.0,
    "net": -8000.0,
    "r30": -2.893696119533437
-  },
-  {
-   "ticker": "LLY",
-   "name": "Eli Lilly and Co",
-   "sector": "health-care",
-   "n": 8,
-   "nBuy": 4,
-   "nSell": 4,
-   "value": 131000.0,
-   "net": 67000.0,
-   "r30": 6.020961322057068
   },
   {
    "ticker": "UPST",
@@ -3181,6 +3207,17 @@
    "value": 105000.0,
    "net": -57000.0,
    "r30": 8.308786194998884
+  },
+  {
+   "ticker": "CVS",
+   "name": "CVS Health Corp",
+   "sector": "health-care",
+   "n": 7,
+   "nBuy": 2,
+   "nSell": 5,
+   "value": 105000.0,
+   "net": -73000.0,
+   "r30": 2.212311381851495
   },
   {
    "ticker": "IDXX",
@@ -3995,17 +4032,6 @@
    "value": 64500.0,
    "net": -48500.0,
    "r30": 0.29295995292150545
-  },
-  {
-   "ticker": "CVS",
-   "name": "CVS Health Corp",
-   "sector": "health-care",
-   "n": 5,
-   "nBuy": 2,
-   "nSell": 3,
-   "value": 64500.0,
-   "net": -32500.0,
-   "r30": 2.212311381851495
   },
   {
    "ticker": "DHI",
@@ -9033,6 +9059,17 @@
    "value": 8000.0,
    "net": -8000.0,
    "r30": 15.121718790609018
+  },
+  {
+   "ticker": "LYB",
+   "name": "LyondellBasell Industries NV",
+   "sector": "materials",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 8000.0,
+   "net": -8000.0,
+   "r30": null
   },
   {
    "ticker": "MDYG",
