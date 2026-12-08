@@ -1,21 +1,21 @@
 {
- "n_trades": 4548,
- "n_politicians": 104,
- "n_tickers": 782,
+ "n_trades": 4555,
+ "n_politicians": 105,
+ "n_tickers": 783,
  "date_min": "2026-05-22",
  "date_max": "2026-11-30",
- "n_buy": 2238,
- "n_sell": 2286,
+ "n_buy": 2239,
+ "n_sell": 2292,
  "n_exchange": 24,
- "total_value": 294419279.0,
- "avg_reporting_gap": 23.62203166226913,
+ "total_value": 294615779.0,
+ "avg_reporting_gap": 23.618002195389682,
  "median_reporting_gap": 23.0,
  "horizon_stats": {
   "30": {
    "n_total": 2765,
    "n_buy": 1344,
    "n_sell": 1421,
-   "buy_ret": 1.0892068671721191,
+   "buy_ret": 1.0892068671721187,
    "sell_ret": 3.1023088771149547,
    "spy_ret": 0.9410739178502036,
    "buy_alpha": 0.16752404512162375,
@@ -27,12 +27,12 @@
    "n_total": 917,
    "n_buy": 501,
    "n_sell": 416,
-   "buy_ret": 2.357290596627892,
-   "sell_ret": 1.6053653923138407,
+   "buy_ret": 2.3572905966278923,
+   "sell_ret": 1.6053653923138405,
    "spy_ret": 2.90878789585542,
-   "buy_alpha": -0.5420461873698508,
+   "buy_alpha": -0.5420461873698507,
    "sell_alpha": 1.3148047320047913,
-   "buy_alpha_t": -0.6298127273414826,
+   "buy_alpha_t": -0.6298127273414824,
    "sell_alpha_t": 1.364225488054227
   },
   "180": {
@@ -93,10 +93,10 @@
   },
   {
    "m": "2026-11",
-   "n": 144,
-   "buy": 2114500.0,
-   "sell": 4247000.0,
-   "net": -2132500.0
+   "n": 151,
+   "buy": 2147000.0,
+   "sell": 4411000.0,
+   "net": -2264000.0
   }
  ],
  "politicians": [
@@ -491,6 +491,19 @@
    "topTicker": "SIRI"
   },
   {
+   "id": "T000278",
+   "name": "Thomas Tuberville",
+   "party": "republican",
+   "chamber": "senate",
+   "state": "al",
+   "n": 14,
+   "nBuy": 0,
+   "nSell": 14,
+   "value": 399500.0,
+   "net": -399500.0,
+   "topTicker": "AAPL"
+  },
+  {
    "id": "J000309",
    "name": "Jonathan Jackson",
    "party": "democrat",
@@ -618,19 +631,6 @@
    "nSell": 8,
    "value": 288000.0,
    "net": -255500.0,
-   "topTicker": "ACN"
-  },
-  {
-   "id": "T000278",
-   "name": "Thomas Tuberville",
-   "party": "republican",
-   "chamber": "senate",
-   "state": "al",
-   "n": 11,
-   "nBuy": 0,
-   "nSell": 11,
-   "value": 284000.0,
-   "net": -284000.0,
    "topTicker": "ACN"
   },
   {
@@ -998,6 +998,19 @@
    "topTicker": "SPCX"
   },
   {
+   "id": "M001205",
+   "name": "Carol Miller",
+   "party": "republican",
+   "chamber": "house",
+   "state": "wv",
+   "n": 4,
+   "nBuy": 1,
+   "nSell": 3,
+   "value": 73711.0,
+   "net": -8711.0,
+   "topTicker": "CVX"
+  },
+  {
    "id": "F000450",
    "name": "Virginia Foxx",
    "party": "republican",
@@ -1362,6 +1375,19 @@
    "topTicker": "PTON"
   },
   {
+   "id": "G000599",
+   "name": "Daniel S. Goldman",
+   "party": "democrat",
+   "chamber": "house",
+   "state": "ny",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 8000.0,
+   "net": -8000.0,
+   "topTicker": null
+  },
+  {
    "id": "H001072",
    "name": "James Hill",
    "party": "republican",
@@ -1438,37 +1464,24 @@
    "value": 2723.0,
    "net": -2723.0,
    "topTicker": "ICHR"
-  },
-  {
-   "id": "M001205",
-   "name": "Carol Miller",
-   "party": "republican",
-   "chamber": "house",
-   "state": "wv",
-   "n": 1,
-   "nBuy": 0,
-   "nSell": 1,
-   "value": 711.0,
-   "net": -711.0,
-   "topTicker": "HONA"
   }
  ],
  "sectors": [
   {
    "sector": "energy",
-   "n": 64,
+   "n": 66,
    "nBuy": 17,
-   "nSell": 41,
-   "value": 18817500.0,
-   "net": -17107500.0
+   "nSell": 43,
+   "value": 18858000.0,
+   "net": -17148000.0
   },
   {
    "sector": "financials",
-   "n": 481,
-   "nBuy": 267,
+   "n": 482,
+   "nBuy": 268,
    "nSell": 214,
-   "value": 16793500.0,
-   "net": 6402500.0
+   "value": 16826000.0,
+   "net": 6435000.0
   },
   {
    "sector": "industrials",
@@ -1496,19 +1509,19 @@
   },
   {
    "sector": "communication-services",
-   "n": 268,
+   "n": 270,
    "nBuy": 118,
-   "nSell": 146,
-   "value": 4446000.0,
-   "net": -1474000.0
+   "nSell": 148,
+   "value": 4486500.0,
+   "net": -1514500.0
   },
   {
    "sector": "information-technology",
-   "n": 742,
+   "n": 744,
    "nBuy": 360,
-   "nSell": 382,
-   "value": 17741223.0,
-   "net": 1411777.0
+   "nSell": 384,
+   "value": 17824223.0,
+   "net": 1328777.0
   },
   {
    "sector": "consumer-staples",
@@ -1680,11 +1693,11 @@
    "ticker": "AAPL",
    "name": "Apple Inc",
    "sector": "information-technology",
-   "n": 25,
+   "n": 26,
    "nBuy": 7,
-   "nSell": 18,
-   "value": 807500.0,
-   "net": -646500.0,
+   "nSell": 19,
+   "value": 882500.0,
+   "net": -721500.0,
    "r30": 7.406064971378033
   },
   {
@@ -1708,6 +1721,17 @@
    "value": 750000.0,
    "net": 750000.0,
    "r30": null
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet Inc",
+   "sector": "communication-services",
+   "n": 38,
+   "nBuy": 17,
+   "nSell": 21,
+   "value": 703000.0,
+   "net": -431000.0,
+   "r30": -1.4829493056986933
   },
   {
    "ticker": "DVN",
@@ -1741,17 +1765,6 @@
    "value": 681000.0,
    "net": -521000.0,
    "r30": -0.570986324515149
-  },
-  {
-   "ticker": "GOOGL",
-   "name": "Alphabet Inc",
-   "sector": "communication-services",
-   "n": 37,
-   "nBuy": 17,
-   "nSell": 20,
-   "value": 670500.0,
-   "net": -398500.0,
-   "r30": -1.4829493056986933
   },
   {
    "ticker": "WFC",
@@ -2073,6 +2086,17 @@
    "r30": -6.0480673665783895
   },
   {
+   "ticker": "CVX",
+   "name": "Chevron Corp",
+   "sector": "energy",
+   "n": 7,
+   "nBuy": 3,
+   "nSell": 4,
+   "value": 296500.0,
+   "net": -248500.0,
+   "r30": 10.514658582198782
+  },
+  {
    "ticker": "WAB",
    "name": "Westinghouse Air Brake Technologies Corp",
    "sector": "industrials",
@@ -2159,17 +2183,6 @@
    "value": 275500.0,
    "net": 48500.0,
    "r30": 13.248502455157693
-  },
-  {
-   "ticker": "CVX",
-   "name": "Chevron Corp",
-   "sector": "energy",
-   "n": 6,
-   "nBuy": 3,
-   "nSell": 3,
-   "value": 264000.0,
-   "net": -216000.0,
-   "r30": 10.514658582198782
   },
   {
    "ticker": "EME",
@@ -2370,6 +2383,17 @@
    "r30": 1.682290741853486
   },
   {
+   "ticker": "SPGI",
+   "name": "S&P Global Inc",
+   "sector": "financials",
+   "n": 19,
+   "nBuy": 12,
+   "nSell": 7,
+   "value": 225500.0,
+   "net": 64500.0,
+   "r30": 0.42514233599486784
+  },
+  {
    "ticker": "UBS",
    "name": "UBS Group AG",
    "sector": "financials",
@@ -2511,17 +2535,6 @@
    "value": 193500.0,
    "net": 32500.0,
    "r30": 3.3505934850048993
-  },
-  {
-   "ticker": "SPGI",
-   "name": "S&P Global Inc",
-   "sector": "financials",
-   "n": 18,
-   "nBuy": 11,
-   "nSell": 7,
-   "value": 193000.0,
-   "net": 32000.0,
-   "r30": 0.42514233599486784
   },
   {
    "ticker": "CNM",
@@ -2821,6 +2834,17 @@
    "r30": 6.020961322057068
   },
   {
+   "ticker": "ORCL",
+   "name": "Oracle Corp",
+   "sector": "information-technology",
+   "n": 10,
+   "nBuy": 3,
+   "nSell": 7,
+   "value": 153500.0,
+   "net": -56500.0,
+   "r30": 0.333251005260351
+  },
+  {
    "ticker": "TTD",
    "name": "The Trade Desk Inc",
    "sector": "communication-services",
@@ -2863,17 +2887,6 @@
    "value": 150000.0,
    "net": 0.0,
    "r30": -0.6434123239102529
-  },
-  {
-   "ticker": "ORCL",
-   "name": "Oracle Corp",
-   "sector": "information-technology",
-   "n": 9,
-   "nBuy": 3,
-   "nSell": 6,
-   "value": 145500.0,
-   "net": -48500.0,
-   "r30": 0.333251005260351
   },
   {
    "ticker": "SCHW",
@@ -8599,6 +8612,17 @@
    "ticker": "ENGIY",
    "name": "Engie SA",
    "sector": "utilities",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 8000.0,
+   "net": -8000.0,
+   "r30": null
+  },
+  {
+   "ticker": "EOG",
+   "name": "EOG Resources Inc",
+   "sector": "energy",
    "n": 1,
    "nBuy": 0,
    "nSell": 1,
