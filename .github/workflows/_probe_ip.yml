@@ -5,23 +5,28 @@ permissions:
   contents: read
 jobs:
   probe:
-    strategy:
-      matrix:
-        os: [ubuntu-latest, windows-latest]
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-latest
     steps:
-      - name: probe
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: probe sina + bff paging
         shell: bash
         run: |
+          set -x
           UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36'
-          for u in "https://bff.capitoltrades.com/trades?page=1&pageSize=100&sortBy=-txDate" "https://www.capitoltrades.com/trades?page=1"; do
-            echo "=== $u ==="
-            curl -s -o body.txt -w "http=%{http_code} ip=%{remote_ip} time=%{time_total}\n" \
+          for sym in AAPL SPY NVDA; do
+            echo "=== sina $sym ==="
+            curl -s -o s.txt -w "http=%{http_code} ip=%{remote_ip} bytes=%{size_download}\n" \
+              -H "User-Agent: $UA" -H 'Referer: https://finance.sina.com.cn/' \
+              "https://stock.finance.sina.com.cn/usstock/api/jsonp.php/var%20_/US_MinKService.getDailyK?symbol=${sym}&_=$(date +%s000)" --max-time 30 || echo "curl_exit=$?"
+            head -c 160 s.txt; echo
+          done
+          echo "=== bff paging 1..4 ==="
+          for p in 1 2 3 4; do
+            curl -s -o b.txt -w "page=$p http=%{http_code} ip=%{remote_ip} bytes=%{size_download}\n" \
               -H "User-Agent: $UA" -H 'Accept: application/json, text/plain, */*' \
-              -H 'Origin: https://www.capitoltrades.com' \
-              -H 'Referer: https://www.capitoltrades.com/trades' \
-              "$u" --max-time 60 || echo "curl_exit=$?"
-            echo "--- body head ---"
-            head -c 400 body.txt || true
-            echo
+              -H 'Origin: https://www.capitoltrades.com' -H 'Referer: https://www.capitoltrades.com/trades' \
+              "https://bff.capitoltrades.com/trades?page=${p}&pageSize=100&sortBy=-txDate" --max-time 60 || echo "curl_exit=$?"
+            head -c 120 b.txt; echo
           done
