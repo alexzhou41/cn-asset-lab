@@ -1,14 +1,14 @@
 {
- "n_trades": 4640,
+ "n_trades": 4647,
  "n_politicians": 105,
  "n_tickers": 788,
  "date_min": "2026-05-22",
  "date_max": "2026-11-30",
- "n_buy": 2302,
- "n_sell": 2314,
+ "n_buy": 2307,
+ "n_sell": 2316,
  "n_exchange": 24,
- "total_value": 298135779.0,
- "avg_reporting_gap": 23.677155172413794,
+ "total_value": 300335779.0,
+ "avg_reporting_gap": 23.682806111469766,
  "median_reporting_gap": 23.0,
  "horizon_stats": {
   "30": {
@@ -93,10 +93,10 @@
   },
   {
    "m": "2026-11",
-   "n": 193,
-   "buy": 3078500.0,
-   "sell": 4792000.0,
-   "net": -1713500.0
+   "n": 200,
+   "buy": 4728500.0,
+   "sell": 5342000.0,
+   "net": -613500.0
   }
  ],
  "politicians": [
@@ -257,6 +257,19 @@
    "topTicker": "HD"
   },
   {
+   "id": "S001217",
+   "name": "Richard Scott",
+   "party": "republican",
+   "chamber": "senate",
+   "state": "fl",
+   "n": 19,
+   "nBuy": 11,
+   "nSell": 8,
+   "value": 7500000.0,
+   "net": 1400000.0,
+   "topTicker": null
+  },
+  {
    "id": "D000617",
    "name": "Suzan DelBene",
    "party": "democrat",
@@ -294,19 +307,6 @@
    "value": 5497000.0,
    "net": 147000.0,
    "topTicker": "BNS"
-  },
-  {
-   "id": "S001217",
-   "name": "Richard Scott",
-   "party": "republican",
-   "chamber": "senate",
-   "state": "fl",
-   "n": 12,
-   "nBuy": 6,
-   "nSell": 6,
-   "value": 5300000.0,
-   "net": 300000.0,
-   "topTicker": null
   },
   {
    "id": "S000250",

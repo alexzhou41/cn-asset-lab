@@ -4589,6 +4589,8 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003804592,W000829,Anthony Wied,republican,house,wi,1976-09-13,AMZN:US,Amazon.com Inc,consumer-discretionary,KPVVU125,sell,,2026-11-09,2026-12-09 14:02:34,266.93,75000,25,joint,
 20003804593,W000829,Anthony Wied,republican,house,wi,1976-09-13,AMD:US,Advanced Micro Devices Inc,information-technology,1VSVU1B9,sell,,2026-11-09,2026-12-09 14:02:34,508.58,75000,25,joint,
 10000067061,M001243,David McCormick,republican,senate,pa,1965-08-17,,GS FINANCE CORP,,,buy,,2026-11-10,2026-12-03 06:19:45,,375000,22,spouse,
+10000067075,S001217,Richard Scott,republican,senate,fl,1952-12-01,,TEXAS WATER DEVELOPMENT BOARD,,,sell,,2026-11-10,2026-12-10 02:15:27,,175000,29,self,
+10000067076,S001217,Richard Scott,republican,senate,fl,1952-12-01,,CITY OF COLUMBIA SC WATERWORKS & SEWER SYSTEM REVENUE,,,buy,,2026-11-10,2026-12-10 02:15:27,,175000,29,self,
 20003804432,H001082,Kevin Hern,republican,house,ok,1961-12-04,,ACCELLERON INDUSTRIES AG,industrials,J5HVU1X9,sell,,2026-11-10,2026-11-25 14:02:40,,8000,14,joint,Subholding Of: Hern Family Revocable Trust
 20003804435,H001082,Kevin Hern,republican,house,ok,1961-12-04,ETN:US,Eaton Corp PLC,industrials,C2RVU1B6,sell,,2026-11-10,2026-11-25 14:02:40,354.22,32500,14,not-disclosed,Subholding Of: Kevin Hern Traditional IRA
 20003804438,H001082,Kevin Hern,republican,house,ok,1961-12-04,PSX:US,Phillips 66,energy,8EWVU1G1,sell,,2026-11-10,2026-11-25 14:02:40,250.7,32500,14,not-disclosed,Subholding Of: Hern Family Foundation
@@ -4597,11 +4599,16 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003804579,S000168,Maria Elvira Salazar,republican,house,fl,1961-11-01,NVDA:US,NVIDIA Corporation,information-technology,SH9VU1F2,buy,,2026-11-10,2026-12-09 14:02:33,168.89,8000,28,not-disclosed,Subholding Of: UBS IRA Account
 10000067020,C001098,Rafael Cruz,republican,senate,tx,1970-12-22,GS:US,The Goldman Sachs Group Inc,financials,YKPVU1E1,sell,,2026-11-11,2026-11-22 06:42:00,926.81,375000,9,spouse,
 20003804574,S000168,Maria Elvira Salazar,republican,house,fl,1961-11-01,MRVL:US,Marvell Technology Inc,information-technology,NVXVU1F9,buy,,2026-11-11,2026-12-09 14:02:33,168.8,8000,27,not-disclosed,Subholding Of: UBS Brokerage Account
+10000067077,S001217,Richard Scott,republican,senate,fl,1952-12-01,,METROPOLITAN ATLANTA RAPID TRANSIT AUTHORITY,,,buy,,2026-11-12,2026-12-10 02:15:27,,175000,27,self,
+10000067078,S001217,Richard Scott,republican,senate,fl,1952-12-01,,METROPOLITAN ATLANTA RAPID TRANSIT AUTHORITY,,,buy,,2026-11-12,2026-12-10 02:15:27,,175000,27,spouse,
+10000067079,S001217,Richard Scott,republican,senate,fl,1952-12-01,,METROPOLITAN ATLANTA RAPID TRANSIT AUTHORITY,,,buy,,2026-11-12,2026-12-10 02:15:27,,750000,27,self,
+10000067080,S001217,Richard Scott,republican,senate,fl,1952-12-01,,METROPOLITAN ATLANTA RAPID TRANSIT AUTHORITY,,,buy,,2026-11-12,2026-12-10 02:15:27,,375000,27,spouse,
 20003804249,R000619,Michael Rulli,republican,house,oh,1969-03-11,COST:US,Costco Wholesale Corp,consumer-staples,ZAXVU1C8,sell,,2026-11-12,2026-11-20 07:20:31,1092.21,8000,6,not-disclosed,Subholding Of: Merrill Lynch SIMPLE Managed Account
 20003804552,K000376,George Kelly,republican,house,pa,1948-05-10,MCD:US,McDonald's Corp,consumer-discretionary,M9NVU1B8,sell,,2026-11-12,2026-12-07 14:05:05,273.63,8000,22,spouse,Subholding Of: Victoria Kelly Trust ICA
 20003804560,M001239,John McGuire,republican,house,va,1968-08-24,AVGO:US,Broadcom Inc,information-technology,7GSVU1G4,buy,,2026-11-12,2026-12-09 14:02:31,364.36,8000,26,spouse,Subholding Of: Merrill Lynch SEP IRA
 20003804561,M001239,John McGuire,republican,house,va,1968-08-24,MU:US,Micron Technology Inc,information-technology,X0NVU1B7,buy,,2026-11-12,2026-12-09 14:02:31,798.44,8000,26,spouse,Subholding Of: Merrill Lynch SEP IRA
 20003804563,M001239,John McGuire,republican,house,va,1968-08-24,NVDA:US,NVIDIA Corporation,information-technology,SH9VU1F2,sell,,2026-11-12,2026-12-09 14:02:31,166.19,8000,26,spouse,Subholding Of: Merrill Lynch SEP IRA
+10000067074,S001217,Richard Scott,republican,senate,fl,1952-12-01,,SOUTHWEST SUBURBAN SEWER DISTRICT KING COUNTY WASHINGTON,,,sell,,2026-11-13,2026-12-10 02:15:27,,375000,26,spouse,
 10000067060,M001243,David McCormick,republican,senate,pa,1965-08-17,,COMMONWEALTH OF PENNSYLVANIA,,,buy,,2026-11-16,2026-12-03 06:19:45,,175000,16,spouse,Rate/Coupon: 5% Matures: 2031-09-01
 20003804261,C001055,Edward Case,democrat,house,hi,1952-09-27,AAPL:US,Apple Inc,information-technology,B9LVU1B7,buy,,2026-11-16,2026-11-23 14:01:06,352.78,8000,5,spouse,Description: Automatic stock dividend reinvestment
 20003804434,H001082,Kevin Hern,republican,house,ok,1961-12-04,CMI:US,Cummins Inc,industrials,JLMVU1B9,sell,,2026-11-16,2026-11-25 14:02:40,432.72,32500,8,joint,Subholding Of: Hern Family Revocable Trust
