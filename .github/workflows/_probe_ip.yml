@@ -1,0 +1,27 @@
+name: _probe_ip
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: probe
+        shell: bash
+        run: |
+          UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36'
+          for u in "https://bff.capitoltrades.com/trades?page=1&pageSize=100&sortBy=-txDate" "https://www.capitoltrades.com/trades?page=1"; do
+            echo "=== $u ==="
+            curl -s -o body.txt -w "http=%{http_code} ip=%{remote_ip} time=%{time_total}\n" \
+              -H "User-Agent: $UA" -H 'Accept: application/json, text/plain, */*' \
+              -H 'Origin: https://www.capitoltrades.com' \
+              -H 'Referer: https://www.capitoltrades.com/trades' \
+              "$u" --max-time 60 || echo "curl_exit=$?"
+            echo "--- body head ---"
+            head -c 400 body.txt || true
+            echo
+          done
