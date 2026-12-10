@@ -42,7 +42,7 @@ jobs:
       GITHUB_API_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       # 美股日线缓存（约 67 MB，700+ 个 ticker 的完整历史）放在仓库之外，
       # 由 Actions cache 跨运行复用；托管 runner 每次都是干净环境。
-      US_PRICE_CACHE: ${{ runner.temp }}/us_price_cache
+      US_PRICE_CACHE: ${{ github.workspace }}/.us_price_cache
     steps:
       - uses: actions/checkout@v4
         with:
@@ -58,7 +58,7 @@ jobs:
       - name: Restore US price cache
         uses: actions/cache@v4
         with:
-          path: ${{ runner.temp }}/us_price_cache
+          path: ${{ github.workspace }}/.us_price_cache
           # 滚动 key：每次运行都恢复上一份缓存，并在结束时存一份新的。
           key: us-price-cache-v2-${{ github.run_id }}
           restore-keys: |
