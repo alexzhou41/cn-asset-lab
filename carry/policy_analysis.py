@@ -236,7 +236,14 @@ def main():
     merged = merged.drop_duplicates(subset=["txId"], keep="last")
     merged["txDate"] = pd.to_datetime(merged["txDate"], errors="coerce")
     merged["pubDate"] = pd.to_datetime(merged["pubDate"], errors="coerce", utc=True).dt.tz_localize(None)
-    merged = merged.dropna(subset=["txDate"]).sort_values("txDate").reset_index(drop=True)
+    # 稳定的全序排序：txDate 相同（同一天几十条很常见）时再按 txId 排。
+    # pandas 默认的 sort_values 用非稳定 quicksort，同一天的行顺序会在每次运行间
+    # 漂移 -> 快照/CSV 没有新数据也每次都产生 diff，聚合均值还会因浮点求和
+    # 顺序不同而抖动（0.8034293979008575 vs ...73）。加上 txId 后是全序，
+    # 结果只取决于行集合，与输入顺序无关。
+    merged = (merged.dropna(subset=["txDate"])
+                    .sort_values(["txDate", "txId"], kind="mergesort")
+                    .reset_index(drop=True))
     merged.to_csv(SNAPSHOT, index=False, encoding="utf-8")
     print("snapshot rows:", len(merged), flush=True)
 
