@@ -1,14 +1,14 @@
 {
- "n_trades": 4647,
- "n_politicians": 105,
+ "n_trades": 4652,
+ "n_politicians": 106,
  "n_tickers": 788,
  "date_min": "2026-05-22",
- "date_max": "2026-11-30",
- "n_buy": 2307,
- "n_sell": 2316,
+ "date_max": "2026-12-09",
+ "n_buy": 2309,
+ "n_sell": 2319,
  "n_exchange": 24,
- "total_value": 300335779.0,
- "avg_reporting_gap": 23.682806111469766,
+ "total_value": 300442779.0,
+ "avg_reporting_gap": 23.663155631986243,
  "median_reporting_gap": 23.0,
  "horizon_stats": {
   "30": {
@@ -93,10 +93,17 @@
   },
   {
    "m": "2026-11",
-   "n": 200,
+   "n": 201,
    "buy": 4728500.0,
-   "sell": 5342000.0,
-   "net": -613500.0
+   "sell": 5417000.0,
+   "net": -688500.0
+  },
+  {
+   "m": "2026-12",
+   "n": 4,
+   "buy": 16000.0,
+   "sell": 16000.0,
+   "net": 0.0
   }
  ],
  "politicians": [
@@ -405,12 +412,12 @@
    "party": "republican",
    "chamber": "house",
    "state": "oh",
-   "n": 74,
-   "nBuy": 45,
-   "nSell": 29,
-   "value": 616500.0,
+   "n": 78,
+   "nBuy": 47,
+   "nSell": 31,
+   "value": 648500.0,
    "net": 103500.0,
-   "topTicker": "AMGN"
+   "topTicker": "T"
   },
   {
    "id": "K000376",
@@ -972,6 +979,19 @@
    "topTicker": "BRKB"
   },
   {
+   "id": "A000148",
+   "name": "Jacob Auchincloss",
+   "party": "democrat",
+   "chamber": "house",
+   "state": "ma",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 75000.0,
+   "net": -75000.0,
+   "topTicker": "STT"
+  },
+  {
    "id": "G000603",
    "name": "Brandon Gill",
    "party": "republican",
@@ -1477,11 +1497,11 @@
   },
   {
    "sector": "financials",
-   "n": 484,
-   "nBuy": 268,
-   "nSell": 216,
-   "value": 16933500.0,
-   "net": 6327500.0
+   "n": 487,
+   "nBuy": 270,
+   "nSell": 217,
+   "value": 17024500.0,
+   "net": 6268500.0
   },
   {
    "sector": "industrials",
@@ -1509,11 +1529,11 @@
   },
   {
    "sector": "communication-services",
-   "n": 273,
+   "n": 275,
    "nBuy": 121,
-   "nSell": 148,
-   "value": 4577500.0,
-   "net": -1423500.0
+   "nSell": 150,
+   "value": 4593500.0,
+   "net": -1439500.0
   },
   {
    "sector": "information-technology",
@@ -1767,6 +1787,17 @@
    "r30": 3.3485203718063508
   },
   {
+   "ticker": "JPM",
+   "name": "JPMorgan Chase & Co",
+   "sector": "financials",
+   "n": 19,
+   "nBuy": 9,
+   "nSell": 10,
+   "value": 651000.0,
+   "net": 295000.0,
+   "r30": 2.399132507350407
+  },
+  {
    "ticker": "WFC",
    "name": "Wells Fargo & Co",
    "sector": "financials",
@@ -1787,17 +1818,6 @@
    "value": 638000.0,
    "net": -272000.0,
    "r30": 6.969172163721707
-  },
-  {
-   "ticker": "JPM",
-   "name": "JPMorgan Chase & Co",
-   "sector": "financials",
-   "n": 17,
-   "nBuy": 7,
-   "nSell": 10,
-   "value": 635000.0,
-   "net": 279000.0,
-   "r30": 2.399132507350407
   },
   {
    "ticker": "FWONK",
@@ -1844,6 +1864,17 @@
    "r30": 3.041655259738505
   },
   {
+   "ticker": "T",
+   "name": "AT&T Inc",
+   "sector": "communication-services",
+   "n": 23,
+   "nBuy": 15,
+   "nSell": 8,
+   "value": 440500.0,
+   "net": 80500.0,
+   "r30": 1.7579174633718175
+  },
+  {
    "ticker": "ITT",
    "name": "ITT Inc",
    "sector": "industrials",
@@ -1886,17 +1917,6 @@
    "value": 434500.0,
    "net": -114500.0,
    "r30": -8.273710032291424
-  },
-  {
-   "ticker": "T",
-   "name": "AT&T Inc",
-   "sector": "communication-services",
-   "n": 21,
-   "nBuy": 15,
-   "nSell": 6,
-   "value": 424500.0,
-   "net": 96500.0,
-   "r30": 1.7579174633718175
   },
   {
    "ticker": "TD",
@@ -3580,6 +3600,17 @@
    "value": 88000.0,
    "net": -24000.0,
    "r30": 3.7210176351787014
+  },
+  {
+   "ticker": "STT",
+   "name": "State Street Corporation",
+   "sector": "financials",
+   "n": 2,
+   "nBuy": 0,
+   "nSell": 2,
+   "value": 83000.0,
+   "net": -83000.0,
+   "r30": 14.121073961499508
   },
   {
    "ticker": "VSAT",
@@ -9916,17 +9947,6 @@
    "value": 8000.0,
    "net": -8000.0,
    "r30": 8.792788084661618
-  },
-  {
-   "ticker": "STT",
-   "name": "State Street Corporation",
-   "sector": "financials",
-   "n": 1,
-   "nBuy": 0,
-   "nSell": 1,
-   "value": 8000.0,
-   "net": -8000.0,
-   "r30": 14.121073961499508
   },
   {
    "ticker": "SWKS",
