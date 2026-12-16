@@ -1,15 +1,15 @@
 {
- "n_trades": 4970,
+ "n_trades": 5059,
  "n_politicians": 106,
- "n_tickers": 798,
+ "n_tickers": 807,
  "date_min": "2026-05-22",
  "date_max": "2026-12-14",
- "n_buy": 2501,
- "n_sell": 2445,
- "n_exchange": 24,
- "total_value": 308471279.0,
- "avg_reporting_gap": 24.0215291750503,
- "median_reporting_gap": 24.0,
+ "n_buy": 2546,
+ "n_sell": 2488,
+ "n_exchange": 25,
+ "total_value": 312848279.0,
+ "avg_reporting_gap": 24.06562561771101,
+ "median_reporting_gap": 25.0,
  "horizon_stats": {
   "30": {
    "n_total": 3408,
@@ -93,17 +93,17 @@
   },
   {
    "m": "2026-11",
-   "n": 517,
-   "buy": 10668500.0,
-   "sell": 7440500.0,
-   "net": 3228000.0
+   "n": 597,
+   "buy": 12699000.0,
+   "sell": 9682500.0,
+   "net": 3016500.0
   },
   {
    "m": "2026-12",
-   "n": 6,
-   "buy": 81000.0,
-   "sell": 16000.0,
-   "net": 65000.0
+   "n": 15,
+   "buy": 145000.0,
+   "sell": 24000.0,
+   "net": 121000.0
   }
  ],
  "politicians": [
@@ -230,11 +230,11 @@
    "party": "democrat",
    "chamber": "house",
    "state": "ca",
-   "n": 329,
-   "nBuy": 194,
-   "nSell": 133,
-   "value": 8951500.0,
-   "net": 839500.0,
+   "n": 407,
+   "nBuy": 235,
+   "nSell": 169,
+   "value": 10505500.0,
+   "net": 757000.0,
    "topTicker": "APP"
   },
   {
@@ -316,6 +316,19 @@
    "topTicker": "BNS"
   },
   {
+   "id": "G000583",
+   "name": "Joshua Gottheimer",
+   "party": "democrat",
+   "chamber": "house",
+   "state": "nj",
+   "n": 43,
+   "nBuy": 19,
+   "nSell": 24,
+   "value": 5230000.0,
+   "net": -22000.0,
+   "topTicker": "MSFT"
+  },
+  {
    "id": "S000250",
    "name": "Peter Sessions",
    "party": "republican",
@@ -327,19 +340,6 @@
    "value": 2575345.0,
    "net": -2575345.0,
    "topTicker": "AAPL"
-  },
-  {
-   "id": "G000583",
-   "name": "Joshua Gottheimer",
-   "party": "democrat",
-   "chamber": "house",
-   "state": "nj",
-   "n": 33,
-   "nBuy": 15,
-   "nSell": 18,
-   "value": 2482000.0,
-   "net": -24000.0,
-   "topTicker": "MSFT"
   },
   {
    "id": "W000829",
@@ -823,6 +823,19 @@
    "topTicker": "AMAT"
   },
   {
+   "id": "T000480",
+   "name": "William Timmons",
+   "party": "republican",
+   "chamber": "house",
+   "state": "sc",
+   "n": 2,
+   "nBuy": 1,
+   "nSell": 1,
+   "value": 150000.0,
+   "net": 0.0,
+   "topTicker": "SPCX"
+  },
+  {
    "id": "H001047",
    "name": "James Himes",
    "party": "democrat",
@@ -1029,19 +1042,6 @@
    "value": 75000.0,
    "net": -75000.0,
    "topTicker": "VZ"
-  },
-  {
-   "id": "T000480",
-   "name": "William Timmons",
-   "party": "republican",
-   "chamber": "house",
-   "state": "sc",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 75000.0,
-   "net": 75000.0,
-   "topTicker": "SPCX"
   },
   {
    "id": "M001205",
@@ -1489,91 +1489,91 @@
  "sectors": [
   {
    "sector": "energy",
-   "n": 68,
-   "nBuy": 18,
+   "n": 69,
+   "nBuy": 19,
    "nSell": 44,
-   "value": 18874000.0,
-   "net": -17148000.0
+   "value": 18882000.0,
+   "net": -17140000.0
   },
   {
    "sector": "financials",
-   "n": 532,
-   "nBuy": 299,
-   "nSell": 233,
-   "value": 18231500.0,
-   "net": 6974500.0
+   "n": 539,
+   "nBuy": 303,
+   "nSell": 236,
+   "value": 18287500.0,
+   "net": 6982500.0
   },
   {
    "sector": "industrials",
-   "n": 583,
-   "nBuy": 268,
-   "nSell": 307,
-   "value": 19107556.0,
-   "net": 4133444.0
+   "n": 593,
+   "nBuy": 270,
+   "nSell": 315,
+   "value": 19236556.0,
+   "net": 4036444.0
   },
   {
    "sector": "consumer-discretionary",
-   "n": 475,
-   "nBuy": 207,
+   "n": 481,
+   "nBuy": 212,
    "nSell": 268,
-   "value": 7362000.0,
-   "net": -2557000.0
+   "value": 7434500.0,
+   "net": -2517000.0
   },
   {
    "sector": "health-care",
-   "n": 590,
-   "nBuy": 245,
-   "nSell": 345,
-   "value": 7554000.0,
-   "net": -2422000.0
+   "n": 600,
+   "nBuy": 252,
+   "nSell": 348,
+   "value": 7658500.0,
+   "net": -2365500.0
   },
   {
    "sector": "information-technology",
-   "n": 842,
-   "nBuy": 420,
-   "nSell": 422,
-   "value": 19060723.0,
-   "net": 1529277.0
+   "n": 876,
+   "nBuy": 434,
+   "nSell": 442,
+   "value": 22074223.0,
+   "net": 1425777.0
   },
   {
    "sector": "communication-services",
-   "n": 306,
-   "nBuy": 146,
-   "nSell": 156,
-   "value": 4939500.0,
-   "net": -1336500.0
+   "n": 314,
+   "nBuy": 150,
+   "nSell": 160,
+   "value": 5070500.0,
+   "net": -1403500.0
   },
   {
    "sector": "consumer-staples",
-   "n": 230,
-   "nBuy": 101,
-   "nSell": 129,
-   "value": 3578000.0,
-   "net": -1070000.0
+   "n": 234,
+   "nBuy": 103,
+   "nSell": 131,
+   "value": 3634500.0,
+   "net": -1094500.0
   },
   {
    "sector": "materials",
-   "n": 140,
-   "nBuy": 67,
-   "nSell": 73,
-   "value": 1866000.0,
-   "net": -549000.0
+   "n": 144,
+   "nBuy": 70,
+   "nSell": 74,
+   "value": 1898000.0,
+   "net": -533000.0
   },
   {
    "sector": "real-estate",
-   "n": 126,
-   "nBuy": 58,
-   "nSell": 66,
-   "value": 1277500.0,
+   "n": 128,
+   "nBuy": 59,
+   "nSell": 67,
+   "value": 1293500.0,
    "net": -260000.0
   },
   {
    "sector": "utilities",
-   "n": 61,
-   "nBuy": 38,
+   "n": 62,
+   "nBuy": 39,
    "nSell": 23,
-   "value": 824500.0,
-   "net": 15500.0
+   "value": 832500.0,
+   "net": 23500.0
   }
  ],
  "tickers": [
@@ -1592,12 +1592,23 @@
    "ticker": "BE",
    "name": "Bloom Energy Corp",
    "sector": "industrials",
-   "n": 9,
-   "nBuy": 7,
-   "nSell": 2,
-   "value": 7540000.0,
+   "n": 11,
+   "nBuy": 8,
+   "nSell": 3,
+   "value": 7556000.0,
    "net": 7508000.0,
    "r30": 10.630035489706662
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft Corp",
+   "sector": "information-technology",
+   "n": 50,
+   "nBuy": 22,
+   "nSell": 28,
+   "value": 5989500.0,
+   "net": -635500.0,
+   "r30": 7.487997807485332
   },
   {
    "ticker": "GS",
@@ -1622,25 +1633,14 @@
    "r30": -15.234590607130501
   },
   {
-   "ticker": "MSFT",
-   "name": "Microsoft Corp",
-   "sector": "information-technology",
-   "n": 41,
-   "nBuy": 18,
-   "nSell": 23,
-   "value": 3249500.0,
-   "net": -645500.0,
-   "r30": 7.487997807485332
-  },
-  {
    "ticker": "BNS",
    "name": "The Bank of Nova Scotia",
    "sector": "financials",
-   "n": 7,
-   "nBuy": 6,
+   "n": 8,
+   "nBuy": 7,
    "nSell": 1,
-   "value": 1908000.0,
-   "net": 408000.0,
+   "value": 1916000.0,
+   "net": 416000.0,
    "r30": -2.5885748493564686
   },
   {
@@ -1699,6 +1699,17 @@
    "r30": 33.018354984045175
   },
   {
+   "ticker": "WFC",
+   "name": "Wells Fargo & Co",
+   "sector": "financials",
+   "n": 21,
+   "nBuy": 16,
+   "nSell": 5,
+   "value": 934000.0,
+   "net": 805000.0,
+   "r30": -2.6554281967773727
+  },
+  {
    "ticker": "VTEB",
    "name": "VANGUARD TAX-EXEMPT BOND ETF",
    "sector": null,
@@ -1708,17 +1719,6 @@
    "value": 933000.0,
    "net": -183000.0,
    "r30": -2.9573182091239354
-  },
-  {
-   "ticker": "WFC",
-   "name": "Wells Fargo & Co",
-   "sector": "financials",
-   "n": 20,
-   "nBuy": 16,
-   "nSell": 4,
-   "value": 926000.0,
-   "net": 813000.0,
-   "r30": -2.6554281967773727
   },
   {
    "ticker": "AAPL",
@@ -1746,11 +1746,11 @@
    "ticker": "COST",
    "name": "Costco Wholesale Corp",
    "sector": "consumer-staples",
-   "n": 14,
-   "nBuy": 6,
+   "n": 15,
+   "nBuy": 7,
    "nSell": 8,
-   "value": 762000.0,
-   "net": -617000.0,
+   "value": 770000.0,
+   "net": -609000.0,
    "r30": 8.20850604904364
   },
   {
@@ -1842,6 +1842,17 @@
    "r30": -2.35620163735098
   },
   {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corporation",
+   "sector": "information-technology",
+   "n": 44,
+   "nBuy": 20,
+   "nSell": 24,
+   "value": 523500.0,
+   "net": -203500.0,
+   "r30": -8.273710032291424
+  },
+  {
    "ticker": "T",
    "name": "AT&T Inc",
    "sector": "communication-services",
@@ -1873,17 +1884,6 @@
    "value": 487000.0,
    "net": -455000.0,
    "r30": 3.041655259738505
-  },
-  {
-   "ticker": "NVDA",
-   "name": "NVIDIA Corporation",
-   "sector": "information-technology",
-   "n": 41,
-   "nBuy": 20,
-   "nSell": 21,
-   "value": 475000.0,
-   "net": -155000.0,
-   "r30": -8.273710032291424
   },
   {
    "ticker": "ITT",
@@ -1941,6 +1941,17 @@
    "r30": -1.6778334550161274
   },
   {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices Inc",
+   "sector": "information-technology",
+   "n": 17,
+   "nBuy": 10,
+   "nSell": 7,
+   "value": 394500.0,
+   "net": -185500.0,
+   "r30": -0.18871316763150364
+  },
+  {
    "ticker": "BRKB",
    "name": "Berkshire Hathaway Inc",
    "sector": "financials",
@@ -1950,17 +1961,6 @@
    "value": 390000.0,
    "net": 159000.0,
    "r30": null
-  },
-  {
-   "ticker": "AMD",
-   "name": "Advanced Micro Devices Inc",
-   "sector": "information-technology",
-   "n": 16,
-   "nBuy": 9,
-   "nSell": 7,
-   "value": 386500.0,
-   "net": -193500.0,
-   "r30": -0.18871316763150364
   },
   {
    "ticker": "WMT",
@@ -2109,11 +2109,11 @@
    "ticker": "ACN",
    "name": "Accenture PLC",
    "sector": "information-technology",
-   "n": 18,
-   "nBuy": 11,
+   "n": 19,
+   "nBuy": 12,
    "nSell": 7,
-   "value": 327000.0,
-   "net": 117000.0,
+   "value": 335000.0,
+   "net": 125000.0,
    "r30": 9.181785348016499
   },
   {
@@ -2274,11 +2274,11 @@
    "ticker": "APP",
    "name": "APPLOVIN CORP",
    "sector": "communication-services",
-   "n": 19,
-   "nBuy": 9,
+   "n": 20,
+   "nBuy": 10,
    "nSell": 10,
-   "value": 268000.0,
-   "net": 10000.0,
+   "value": 276000.0,
+   "net": 18000.0,
    "r30": 3.724704113580547
   },
   {
@@ -2304,6 +2304,50 @@
    "r30": -11.829295799793137
   },
   {
+   "ticker": "SPCX",
+   "name": "SPACE EXPLORATION TECHS CORP",
+   "sector": "communication-services",
+   "n": 10,
+   "nBuy": 8,
+   "nSell": 2,
+   "value": 263000.0,
+   "net": 97000.0,
+   "r30": -25.77254186301795
+  },
+  {
+   "ticker": "VZ",
+   "name": "Verizon Communications Inc",
+   "sector": "communication-services",
+   "n": 15,
+   "nBuy": 6,
+   "nSell": 9,
+   "value": 260500.0,
+   "net": -115500.0,
+   "r30": -2.4594182373290985
+  },
+  {
+   "ticker": "IBM",
+   "name": "International Business Machines Corp",
+   "sector": "information-technology",
+   "n": 26,
+   "nBuy": 12,
+   "nSell": 14,
+   "value": 257000.0,
+   "net": -16000.0,
+   "r30": -2.260231892860965
+  },
+  {
+   "ticker": "MRVL",
+   "name": "Marvell Technology Inc",
+   "sector": "information-technology",
+   "n": 26,
+   "nBuy": 18,
+   "nSell": 8,
+   "value": 257000.0,
+   "net": 80000.0,
+   "r30": -11.472547626617795
+  },
+  {
    "ticker": "NFLX",
    "name": "Netflix Inc",
    "sector": "communication-services",
@@ -2315,15 +2359,15 @@
    "r30": -4.942781185363397
   },
   {
-   "ticker": "VZ",
-   "name": "Verizon Communications Inc",
-   "sector": "communication-services",
-   "n": 14,
-   "nBuy": 6,
-   "nSell": 8,
-   "value": 252500.0,
-   "net": -107500.0,
-   "r30": -2.4594182373290985
+   "ticker": "ADBE",
+   "name": "Adobe Inc",
+   "sector": "information-technology",
+   "n": 17,
+   "nBuy": 7,
+   "nSell": 10,
+   "value": 252000.0,
+   "net": -6000.0,
+   "r30": 6.830851065931428
   },
   {
    "ticker": "QCOM",
@@ -2335,6 +2379,17 @@
    "value": 251000.0,
    "net": -24000.0,
    "r30": 4.856028588294201
+  },
+  {
+   "ticker": "CMCSA",
+   "name": "Comcast Corp",
+   "sector": "communication-services",
+   "n": 16,
+   "nBuy": 7,
+   "nSell": 9,
+   "value": 250500.0,
+   "net": -89500.0,
+   "r30": 6.996349617773159
   },
   {
    "ticker": "SIRI",
@@ -2359,28 +2414,6 @@
    "r30": -36.60475084836578
   },
   {
-   "ticker": "IBM",
-   "name": "International Business Machines Corp",
-   "sector": "information-technology",
-   "n": 25,
-   "nBuy": 12,
-   "nSell": 13,
-   "value": 249000.0,
-   "net": -8000.0,
-   "r30": -2.260231892860965
-  },
-  {
-   "ticker": "MRVL",
-   "name": "Marvell Technology Inc",
-   "sector": "information-technology",
-   "n": 25,
-   "nBuy": 18,
-   "nSell": 7,
-   "value": 249000.0,
-   "net": 88000.0,
-   "r30": -11.472547626617795
-  },
-  {
    "ticker": "ITW",
    "name": "Illinois Tool Works Inc",
    "sector": "industrials",
@@ -2392,15 +2425,15 @@
    "r30": 2.0295686864901574
   },
   {
-   "ticker": "CMCSA",
-   "name": "Comcast Corp",
-   "sector": "communication-services",
+   "ticker": "TSLA",
+   "name": "Tesla Inc",
+   "sector": "consumer-discretionary",
    "n": 15,
-   "nBuy": 6,
-   "nSell": 9,
+   "nBuy": 7,
+   "nSell": 8,
    "value": 242500.0,
-   "net": -97500.0,
-   "r30": 6.996349617773159
+   "net": -32500.0,
+   "r30": -1.2099444317434807
   },
   {
    "ticker": "BWXT",
@@ -2423,17 +2456,6 @@
    "value": 239000.0,
    "net": -239000.0,
    "r30": -0.07666795813423924
-  },
-  {
-   "ticker": "TSLA",
-   "name": "Tesla Inc",
-   "sector": "consumer-discretionary",
-   "n": 14,
-   "nBuy": 6,
-   "nSell": 8,
-   "value": 234500.0,
-   "net": -40500.0,
-   "r30": -1.2099444317434807
   },
   {
    "ticker": "HONA",
@@ -2513,17 +2535,6 @@
    "r30": 22.656121990761974
   },
   {
-   "ticker": "ADBE",
-   "name": "Adobe Inc",
-   "sector": "information-technology",
-   "n": 16,
-   "nBuy": 7,
-   "nSell": 9,
-   "value": 219500.0,
-   "net": 26500.0,
-   "r30": 6.830851065931428
-  },
-  {
    "ticker": "BKNG",
    "name": "Booking Holdings Inc",
    "sector": "consumer-discretionary",
@@ -2577,6 +2588,17 @@
    "value": 201500.0,
    "net": 24500.0,
    "r30": 4.652505209698136
+  },
+  {
+   "ticker": "COO",
+   "name": "The Cooper Cos Inc",
+   "sector": "health-care",
+   "n": 22,
+   "nBuy": 21,
+   "nSell": 1,
+   "value": 200500.0,
+   "net": 184500.0,
+   "r30": 6.678388213922515
   },
   {
    "ticker": "TENB",
@@ -2645,17 +2667,6 @@
    "r30": -11.009602549411484
   },
   {
-   "ticker": "SPCX",
-   "name": "SPACE EXPLORATION TECHS CORP",
-   "sector": "communication-services",
-   "n": 9,
-   "nBuy": 8,
-   "nSell": 1,
-   "value": 188000.0,
-   "net": 172000.0,
-   "r30": -25.77254186301795
-  },
-  {
    "ticker": "ROL",
    "name": "ROLLINS Inc",
    "sector": "industrials",
@@ -2687,6 +2698,28 @@
    "value": 185000.0,
    "net": -8000.0,
    "r30": 7.318238809039081
+  },
+  {
+   "ticker": "ETN",
+   "name": "Eaton Corp PLC",
+   "sector": "industrials",
+   "n": 17,
+   "nBuy": 11,
+   "nSell": 6,
+   "value": 185000.0,
+   "net": 40000.0,
+   "r30": -7.688147507002771
+  },
+  {
+   "ticker": "CSCO",
+   "name": "Cisco Systems Inc",
+   "sector": "information-technology",
+   "n": 20,
+   "nBuy": 4,
+   "nSell": 16,
+   "value": 184500.0,
+   "net": -120500.0,
+   "r30": -3.994858977093991
   },
   {
    "ticker": "ZTS",
@@ -2777,26 +2810,15 @@
    "r30": -9.004188575233622
   },
   {
-   "ticker": "ETN",
-   "name": "Eaton Corp PLC",
-   "sector": "industrials",
-   "n": 16,
-   "nBuy": 11,
-   "nSell": 5,
-   "value": 177000.0,
-   "net": 48000.0,
-   "r30": -7.688147507002771
-  },
-  {
-   "ticker": "CSCO",
-   "name": "Cisco Systems Inc",
+   "ticker": "WDAY",
+   "name": "Workday Inc",
    "sector": "information-technology",
-   "n": 19,
-   "nBuy": 4,
-   "nSell": 15,
-   "value": 176500.0,
-   "net": -112500.0,
-   "r30": -3.994858977093991
+   "n": 13,
+   "nBuy": 5,
+   "nSell": 8,
+   "value": 177500.0,
+   "net": -97500.0,
+   "r30": 4.2971585210878915
   },
   {
    "ticker": "XSP",
@@ -2865,17 +2887,6 @@
    "r30": 1.0600706713780994
   },
   {
-   "ticker": "WDAY",
-   "name": "Workday Inc",
-   "sector": "information-technology",
-   "n": 12,
-   "nBuy": 5,
-   "nSell": 7,
-   "value": 169500.0,
-   "net": -89500.0,
-   "r30": 4.2971585210878915
-  },
-  {
    "ticker": "TSCO",
    "name": "Tractor Supply Co",
    "sector": "consumer-discretionary",
@@ -2885,17 +2896,6 @@
    "value": 169000.0,
    "net": -89000.0,
    "r30": 1.6446146856281332
-  },
-  {
-   "ticker": "COO",
-   "name": "The Cooper Cos Inc",
-   "sector": "health-care",
-   "n": 21,
-   "nBuy": 20,
-   "nSell": 1,
-   "value": 168000.0,
-   "net": 152000.0,
-   "r30": 6.678388213922515
   },
   {
    "ticker": "UPST",
@@ -2918,6 +2918,17 @@
    "value": 161500.0,
    "net": 15500.0,
    "r30": 5.842177323050316
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent Corp",
+   "sector": "information-technology",
+   "n": 14,
+   "nBuy": 6,
+   "nSell": 8,
+   "value": 161000.0,
+   "net": -16000.0,
+   "r30": -19.640753975822815
   },
   {
    "ticker": "UNH",
@@ -2973,17 +2984,6 @@
    "value": 153500.0,
    "net": -40500.0,
    "r30": -10.306963333212927
-  },
-  {
-   "ticker": "COHR",
-   "name": "Coherent Corp",
-   "sector": "information-technology",
-   "n": 13,
-   "nBuy": 5,
-   "nSell": 8,
-   "value": 153000.0,
-   "net": -24000.0,
-   "r30": -19.640753975822815
   },
   {
    "ticker": "CHWY",
@@ -3250,6 +3250,17 @@
    "r30": -3.2260082065048232
   },
   {
+   "ticker": "KLAC",
+   "name": "KLA Corp",
+   "sector": "information-technology",
+   "n": 9,
+   "nBuy": 6,
+   "nSell": 3,
+   "value": 121000.0,
+   "net": 24000.0,
+   "r30": -22.991625606322767
+  },
+  {
    "ticker": "ORLY",
    "name": "O'Reilly Automotive Inc",
    "sector": "consumer-discretionary",
@@ -3360,17 +3371,6 @@
    "r30": 11.929252072142148
   },
   {
-   "ticker": "KLAC",
-   "name": "KLA Corp",
-   "sector": "information-technology",
-   "n": 8,
-   "nBuy": 5,
-   "nSell": 3,
-   "value": 113000.0,
-   "net": 16000.0,
-   "r30": -22.991625606322767
-  },
-  {
    "ticker": "ODFL",
    "name": "Old Dominion Freight Line Inc",
    "sector": "industrials",
@@ -3424,6 +3424,17 @@
    "value": 112500.0,
    "net": -96500.0,
    "r30": 10.203458455446485
+  },
+  {
+   "ticker": "LITE",
+   "name": "Lumentum Holdings Inc",
+   "sector": "information-technology",
+   "n": 11,
+   "nBuy": 7,
+   "nSell": 4,
+   "value": 112500.0,
+   "net": 48500.0,
+   "r30": -3.689711708286808
   },
   {
    "ticker": "CR",
@@ -3481,6 +3492,17 @@
    "r30": -13.357922664522636
   },
   {
+   "ticker": "TDY",
+   "name": "Teledyne Technologies Inc",
+   "sector": "information-technology",
+   "n": 7,
+   "nBuy": 0,
+   "nSell": 7,
+   "value": 105000.0,
+   "net": -105000.0,
+   "r30": -2.360698741137581
+  },
+  {
    "ticker": "EQT",
    "name": "EQT Corp",
    "sector": "energy",
@@ -3490,17 +3512,6 @@
    "value": 104500.0,
    "net": 23500.0,
    "r30": -5.268768354071775
-  },
-  {
-   "ticker": "LITE",
-   "name": "Lumentum Holdings Inc",
-   "sector": "information-technology",
-   "n": 10,
-   "nBuy": 7,
-   "nSell": 3,
-   "value": 104500.0,
-   "net": 56500.0,
-   "r30": -3.689711708286808
   },
   {
    "ticker": "LRCX",
@@ -3602,6 +3613,17 @@
    "r30": -10.481573990093947
   },
   {
+   "ticker": "DELL",
+   "name": "Dell Technologies Inc",
+   "sector": "information-technology",
+   "n": 9,
+   "nBuy": 6,
+   "nSell": 3,
+   "value": 96500.0,
+   "net": 48500.0,
+   "r30": -4.353851240467036
+  },
+  {
    "ticker": "HON",
    "name": "Honeywell International Inc",
    "sector": "industrials",
@@ -3646,6 +3668,17 @@
    "r30": 2.6248564696388597
   },
   {
+   "ticker": "MRNA",
+   "name": "Moderna Inc",
+   "sector": "health-care",
+   "n": 12,
+   "nBuy": 8,
+   "nSell": 4,
+   "value": 96000.0,
+   "net": 32000.0,
+   "r30": 33.16570882029651
+  },
+  {
    "ticker": "OTIS",
    "name": "Otis Worldwide Corp",
    "sector": "industrials",
@@ -3679,6 +3712,17 @@
    "r30": 14.121073961499508
   },
   {
+   "ticker": "ANET",
+   "name": "Arista Networks Inc",
+   "sector": "information-technology",
+   "n": 8,
+   "nBuy": 4,
+   "nSell": 4,
+   "value": 88500.0,
+   "net": -24500.0,
+   "r30": 13.279864492388072
+  },
+  {
    "ticker": "CARR",
    "name": "Carrier Global Corp",
    "sector": "industrials",
@@ -3688,17 +3732,6 @@
    "value": 88500.0,
    "net": -72500.0,
    "r30": -7.588640717329927
-  },
-  {
-   "ticker": "DELL",
-   "name": "Dell Technologies Inc",
-   "sector": "information-technology",
-   "n": 8,
-   "nBuy": 5,
-   "nSell": 3,
-   "value": 88500.0,
-   "net": 40500.0,
-   "r30": -4.353851240467036
   },
   {
    "ticker": "MIDD",
@@ -3745,6 +3778,17 @@
    "r30": -6.9821561176115825
   },
   {
+   "ticker": "COIN",
+   "name": "Coinbase Global Inc",
+   "sector": "financials",
+   "n": 11,
+   "nBuy": 4,
+   "nSell": 7,
+   "value": 88000.0,
+   "net": -24000.0,
+   "r30": 11.606719461417718
+  },
+  {
    "ticker": "LEN",
    "name": "Lennar Corp",
    "sector": "consumer-discretionary",
@@ -3767,15 +3811,15 @@
    "r30": -3.4678630720163914
   },
   {
-   "ticker": "MRNA",
-   "name": "Moderna Inc",
+   "ticker": "PODD",
+   "name": "Insulet Corp",
    "sector": "health-care",
    "n": 11,
-   "nBuy": 8,
-   "nSell": 3,
+   "nBuy": 5,
+   "nSell": 6,
    "value": 88000.0,
-   "net": 40000.0,
-   "r30": 33.16570882029651
+   "net": -8000.0,
+   "r30": 2.6023935827649227
   },
   {
    "ticker": "PKG",
@@ -3877,6 +3921,17 @@
    "r30": 3.045713189086763
   },
   {
+   "ticker": "RVTY",
+   "name": "Revvity Inc",
+   "sector": "health-care",
+   "n": 7,
+   "nBuy": 1,
+   "nSell": 6,
+   "value": 80500.0,
+   "net": -64500.0,
+   "r30": 9.592421129545945
+  },
+  {
    "ticker": "TMO",
    "name": "Thermo Fisher Scientific Inc",
    "sector": "health-care",
@@ -3888,6 +3943,17 @@
    "r30": 14.202724205256576
   },
   {
+   "ticker": "VLTO",
+   "name": "VERALTO CORP",
+   "sector": "industrials",
+   "n": 7,
+   "nBuy": 3,
+   "nSell": 4,
+   "value": 80500.0,
+   "net": -32500.0,
+   "r30": 5.164222379125186
+  },
+  {
    "ticker": "CL",
    "name": "Colgate-Palmolive Co",
    "sector": "consumer-staples",
@@ -3897,17 +3963,6 @@
    "value": 80000.0,
    "net": -48000.0,
    "r30": 2.00129959098011
-  },
-  {
-   "ticker": "COIN",
-   "name": "Coinbase Global Inc",
-   "sector": "financials",
-   "n": 10,
-   "nBuy": 3,
-   "nSell": 7,
-   "value": 80000.0,
-   "net": -32000.0,
-   "r30": 11.606719461417718
   },
   {
    "ticker": "CSGP",
@@ -3932,15 +3987,15 @@
    "r30": -5.635236178297646
   },
   {
-   "ticker": "PODD",
-   "name": "Insulet Corp",
-   "sector": "health-care",
+   "ticker": "VRT",
+   "name": "Vertiv Holdings Co",
+   "sector": "industrials",
    "n": 10,
-   "nBuy": 5,
-   "nSell": 5,
+   "nBuy": 4,
+   "nSell": 6,
    "value": 80000.0,
-   "net": 0.0,
-   "r30": 2.6023935827649227
+   "net": -16000.0,
+   "r30": -13.985292567430893
   },
   {
    "ticker": "APDKX",
@@ -4119,17 +4174,6 @@
    "r30": -24.39590249698785
   },
   {
-   "ticker": "ANET",
-   "name": "Arista Networks Inc",
-   "sector": "information-technology",
-   "n": 6,
-   "nBuy": 4,
-   "nSell": 2,
-   "value": 72500.0,
-   "net": -8500.0,
-   "r30": 13.279864492388072
-  },
-  {
    "ticker": "CME",
    "name": "CME Group Inc",
    "sector": "financials",
@@ -4139,6 +4183,17 @@
    "value": 72500.0,
    "net": -40500.0,
    "r30": 6.857680173250529
+  },
+  {
+   "ticker": "GIS",
+   "name": "General Mills Inc",
+   "sector": "consumer-staples",
+   "n": 6,
+   "nBuy": 5,
+   "nSell": 1,
+   "value": 72500.0,
+   "net": 56500.0,
+   "r30": 7.670703614864563
   },
   {
    "ticker": "HBAN",
@@ -4185,17 +4240,6 @@
    "r30": 5.2895283843835825
   },
   {
-   "ticker": "RVTY",
-   "name": "Revvity Inc",
-   "sector": "health-care",
-   "n": 6,
-   "nBuy": 1,
-   "nSell": 5,
-   "value": 72500.0,
-   "net": -56500.0,
-   "r30": 9.592421129545945
-  },
-  {
    "ticker": "SNOW",
    "name": "Snowflake Inc",
    "sector": "information-technology",
@@ -4205,17 +4249,6 @@
    "value": 72500.0,
    "net": 40500.0,
    "r30": -4.095624148153732
-  },
-  {
-   "ticker": "TDY",
-   "name": "Teledyne Technologies Inc",
-   "sector": "information-technology",
-   "n": 6,
-   "nBuy": 0,
-   "nSell": 6,
-   "value": 72500.0,
-   "net": -72500.0,
-   "r30": -2.360698741137581
   },
   {
    "ticker": "UNP",
@@ -4282,17 +4315,6 @@
    "value": 72000.0,
    "net": -72000.0,
    "r30": null
-  },
-  {
-   "ticker": "VRT",
-   "name": "Vertiv Holdings Co",
-   "sector": "industrials",
-   "n": 9,
-   "nBuy": 4,
-   "nSell": 5,
-   "value": 72000.0,
-   "net": -8000.0,
-   "r30": -13.985292567430893
   },
   {
    "ticker": "ALH",
@@ -4416,17 +4438,6 @@
    "r30": 6.168143133923496
   },
   {
-   "ticker": "GIS",
-   "name": "General Mills Inc",
-   "sector": "consumer-staples",
-   "n": 5,
-   "nBuy": 4,
-   "nSell": 1,
-   "value": 64500.0,
-   "net": 48500.0,
-   "r30": 7.670703614864563
-  },
-  {
    "ticker": "MDT",
    "name": "Medtronic PLC",
    "sector": "health-care",
@@ -4447,6 +4458,17 @@
    "value": 64500.0,
    "net": 32500.0,
    "r30": 16.330998590476202
+  },
+  {
+   "ticker": "PWR",
+   "name": "Quanta Services Inc",
+   "sector": "industrials",
+   "n": 5,
+   "nBuy": 3,
+   "nSell": 2,
+   "value": 64500.0,
+   "net": 32500.0,
+   "r30": -1.747038003844396
   },
   {
    "ticker": "TLH",
@@ -4669,17 +4691,6 @@
    "r30": 21.09589382292283
   },
   {
-   "ticker": "PWR",
-   "name": "Quanta Services Inc",
-   "sector": "industrials",
-   "n": 4,
-   "nBuy": 3,
-   "nSell": 1,
-   "value": 56500.0,
-   "net": 40500.0,
-   "r30": -1.747038003844396
-  },
-  {
    "ticker": "RSG",
    "name": "Republic Services Inc",
    "sector": "industrials",
@@ -4746,6 +4757,17 @@
    "r30": 9.016570439698103
   },
   {
+   "ticker": "CRWD",
+   "name": "CrowdStrike Holdings Inc",
+   "sector": "information-technology",
+   "n": 7,
+   "nBuy": 6,
+   "nSell": 1,
+   "value": 56000.0,
+   "net": 40000.0,
+   "r30": -14.342068995502277
+  },
+  {
    "ticker": "FISV",
    "name": "Fiserv Inc",
    "sector": "financials",
@@ -4766,6 +4788,17 @@
    "value": 56000.0,
    "net": -56000.0,
    "r30": 24.07220103670243
+  },
+  {
+   "ticker": "HOOD",
+   "name": "Robinhood Markets Inc",
+   "sector": "financials",
+   "n": 7,
+   "nBuy": 3,
+   "nSell": 4,
+   "value": 56000.0,
+   "net": -8000.0,
+   "r30": 1.199287867139307
   },
   {
    "ticker": "KMB",
@@ -4878,6 +4911,17 @@
    "r30": 1.5144680028356117
   },
   {
+   "ticker": "MOGA",
+   "name": "Moog Inc",
+   "sector": "industrials",
+   "n": 3,
+   "nBuy": 2,
+   "nSell": 1,
+   "value": 48500.0,
+   "net": 32500.0,
+   "r30": null
+  },
+  {
    "ticker": "PNC",
    "name": "The PNC Financial Services Group Inc",
    "sector": "financials",
@@ -4944,17 +4988,6 @@
    "r30": -0.34428582830098675
   },
   {
-   "ticker": "CRWD",
-   "name": "CrowdStrike Holdings Inc",
-   "sector": "information-technology",
-   "n": 6,
-   "nBuy": 5,
-   "nSell": 1,
-   "value": 48000.0,
-   "net": 32000.0,
-   "r30": -14.342068995502277
-  },
-  {
    "ticker": "ECL",
    "name": "Ecolab Inc",
    "sector": "materials",
@@ -4977,6 +5010,17 @@
    "r30": -7.557664184830842
   },
   {
+   "ticker": "FDS",
+   "name": "FactSet Research Systems Inc",
+   "sector": "financials",
+   "n": 6,
+   "nBuy": 1,
+   "nSell": 5,
+   "value": 48000.0,
+   "net": -32000.0,
+   "r30": -3.9420575854561326
+  },
+  {
    "ticker": "FERG",
    "name": "Ferguson PLC",
    "sector": "industrials",
@@ -4997,17 +5041,6 @@
    "value": 48000.0,
    "net": 16000.0,
    "r30": -18.363740725726487
-  },
-  {
-   "ticker": "HOOD",
-   "name": "Robinhood Markets Inc",
-   "sector": "financials",
-   "n": 6,
-   "nBuy": 3,
-   "nSell": 3,
-   "value": 48000.0,
-   "net": 0.0,
-   "r30": 1.199287867139307
   },
   {
    "ticker": "LVS",
@@ -5096,17 +5129,6 @@
    "value": 48000.0,
    "net": -16000.0,
    "r30": 10.52740588420298
-  },
-  {
-   "ticker": "VLTO",
-   "name": "VERALTO CORP",
-   "sector": "industrials",
-   "n": 6,
-   "nBuy": 3,
-   "nSell": 3,
-   "value": 48000.0,
-   "net": 0.0,
-   "r30": 5.164222379125186
   },
   {
    "ticker": "VMC",
@@ -5318,17 +5340,6 @@
    "r30": -8.314123128294332
   },
   {
-   "ticker": "MOGA",
-   "name": "Moog Inc",
-   "sector": "industrials",
-   "n": 2,
-   "nBuy": 2,
-   "nSell": 0,
-   "value": 40500.0,
-   "net": 40500.0,
-   "r30": null
-  },
-  {
    "ticker": "NTAP",
    "name": "NetApp Inc",
    "sector": "information-technology",
@@ -5338,6 +5349,17 @@
    "value": 40500.0,
    "net": 24500.0,
    "r30": 9.227593794276046
+  },
+  {
+   "ticker": "NVS",
+   "name": "Novartis AG",
+   "sector": "health-care",
+   "n": 2,
+   "nBuy": 1,
+   "nSell": 1,
+   "value": 40500.0,
+   "net": -24500.0,
+   "r30": -7.048173294536053
   },
   {
    "ticker": "NVT",
@@ -5384,6 +5406,17 @@
    "r30": 15.839121806003476
   },
   {
+   "ticker": "UTZ",
+   "name": "UTZ BRANDS INC",
+   "sector": "consumer-staples",
+   "n": 2,
+   "nBuy": 0,
+   "nSell": 2,
+   "value": 40500.0,
+   "net": -40500.0,
+   "r30": null
+  },
+  {
    "ticker": "WWD",
    "name": "Woodward Inc",
    "sector": "industrials",
@@ -5404,6 +5437,17 @@
    "value": 40000.0,
    "net": 8000.0,
    "r30": 7.475640086493884
+  },
+  {
+   "ticker": "ARE",
+   "name": "Alexandria Real Estate Equities Inc",
+   "sector": "real-estate",
+   "n": 5,
+   "nBuy": 3,
+   "nSell": 2,
+   "value": 40000.0,
+   "net": 8000.0,
+   "r30": -9.573956730889366
   },
   {
    "ticker": "DECK",
@@ -5439,15 +5483,15 @@
    "r30": 5.891304160824131
   },
   {
-   "ticker": "FDS",
-   "name": "FactSet Research Systems Inc",
+   "ticker": "FIS",
+   "name": "Fidelity National Information Services Inc",
    "sector": "financials",
    "n": 5,
-   "nBuy": 0,
-   "nSell": 5,
+   "nBuy": 3,
+   "nSell": 2,
    "value": 40000.0,
-   "net": -40000.0,
-   "r30": -3.9420575854561326
+   "net": 8000.0,
+   "r30": -0.743857984382737
   },
   {
    "ticker": "FITB",
@@ -5525,6 +5569,17 @@
    "value": 40000.0,
    "net": -24000.0,
    "r30": -14.936241505098524
+  },
+  {
+   "ticker": "MOS",
+   "name": "The Mosaic Company",
+   "sector": "materials",
+   "n": 5,
+   "nBuy": 4,
+   "nSell": 1,
+   "value": 40000.0,
+   "net": 24000.0,
+   "r30": 0.8468600324028519
   },
   {
    "ticker": "MSCI",
@@ -5624,6 +5679,17 @@
    "value": 40000.0,
    "net": -24000.0,
    "r30": 6.45304060679807
+  },
+  {
+   "ticker": "WDC",
+   "name": "Western Digital Corp",
+   "sector": "information-technology",
+   "n": 5,
+   "nBuy": 3,
+   "nSell": 2,
+   "value": 40000.0,
+   "net": 8000.0,
+   "r30": -20.269880285977663
   },
   {
    "ticker": "YUM",
@@ -5780,6 +5846,17 @@
    "r30": null
   },
   {
+   "ticker": "HZN",
+   "name": "Horizon Global Corp",
+   "sector": "consumer-discretionary",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 0,
+   "value": 32500.0,
+   "net": 0.0,
+   "r30": null
+  },
+  {
    "ticker": "ICLR",
    "name": "Icon PLC",
    "sector": "health-care",
@@ -5866,17 +5943,6 @@
    "value": 32500.0,
    "net": 32500.0,
    "r30": null
-  },
-  {
-   "ticker": "NVS",
-   "name": "Novartis AG",
-   "sector": "health-care",
-   "n": 1,
-   "nBuy": 0,
-   "nSell": 1,
-   "value": 32500.0,
-   "net": -32500.0,
-   "r30": -7.048173294536053
   },
   {
    "ticker": "OLN",
@@ -6154,17 +6220,6 @@
    "r30": -16.269838621007686
   },
   {
-   "ticker": "ARE",
-   "name": "Alexandria Real Estate Equities Inc",
-   "sector": "real-estate",
-   "n": 4,
-   "nBuy": 3,
-   "nSell": 1,
-   "value": 32000.0,
-   "net": 16000.0,
-   "r30": -9.573956730889366
-  },
-  {
    "ticker": "ARES",
    "name": "Ares Management Corp",
    "sector": "financials",
@@ -6286,17 +6341,6 @@
    "r30": 8.441122447957165
   },
   {
-   "ticker": "FIS",
-   "name": "Fidelity National Information Services Inc",
-   "sector": "financials",
-   "n": 4,
-   "nBuy": 3,
-   "nSell": 1,
-   "value": 32000.0,
-   "net": 16000.0,
-   "r30": -0.743857984382737
-  },
-  {
    "ticker": "HLT",
    "name": "Hilton Worldwide Holdings Inc",
    "sector": "consumer-discretionary",
@@ -6352,17 +6396,6 @@
    "r30": 8.826720516364256
   },
   {
-   "ticker": "MOS",
-   "name": "The Mosaic Company",
-   "sector": "materials",
-   "n": 4,
-   "nBuy": 3,
-   "nSell": 1,
-   "value": 32000.0,
-   "net": 16000.0,
-   "r30": 0.8468600324028519
-  },
-  {
    "ticker": "NCR",
    "name": "NCR Corp",
    "sector": "information-technology",
@@ -6383,6 +6416,17 @@
    "value": 32000.0,
    "net": 16000.0,
    "r30": -8.762810064488951
+  },
+  {
+   "ticker": "OKTA",
+   "name": "OKTA Inc",
+   "sector": "information-technology",
+   "n": 4,
+   "nBuy": 3,
+   "nSell": 1,
+   "value": 32000.0,
+   "net": 16000.0,
+   "r30": 1.8304127885805228
   },
   {
    "ticker": "PH",
@@ -6504,17 +6548,6 @@
    "value": 32000.0,
    "net": 0.0,
    "r30": -1.7469477835892422
-  },
-  {
-   "ticker": "WDC",
-   "name": "Western Digital Corp",
-   "sector": "information-technology",
-   "n": 4,
-   "nBuy": 2,
-   "nSell": 2,
-   "value": 32000.0,
-   "net": 0.0,
-   "r30": -20.269880285977663
   },
   {
    "ticker": "A",
@@ -6660,6 +6693,28 @@
    "r30": -54.7620626371533
   },
   {
+   "ticker": "CYTK",
+   "name": "CYTOKINETICS INC",
+   "sector": "health-care",
+   "n": 3,
+   "nBuy": 3,
+   "nSell": 0,
+   "value": 24000.0,
+   "net": 24000.0,
+   "r30": -12.811089939904912
+  },
+  {
+   "ticker": "DSGX",
+   "name": "The Descartes Systems Group Inc",
+   "sector": "information-technology",
+   "n": 3,
+   "nBuy": 3,
+   "nSell": 0,
+   "value": 24000.0,
+   "net": 24000.0,
+   "r30": 12.10283073367997
+  },
+  {
    "ticker": "EPAC",
    "name": "Enerpac Tool Group Corp",
    "sector": "industrials",
@@ -6691,6 +6746,17 @@
    "value": 24000.0,
    "net": 8000.0,
    "r30": 5.584748193899239
+  },
+  {
+   "ticker": "FOXA",
+   "name": "Fox Corp",
+   "sector": "communication-services",
+   "n": 3,
+   "nBuy": 1,
+   "nSell": 2,
+   "value": 24000.0,
+   "net": -8000.0,
+   "r30": 6.929100200183635
   },
   {
    "ticker": "FTNT",
@@ -6957,17 +7023,6 @@
    "r30": -2.5830611537688024
   },
   {
-   "ticker": "OKTA",
-   "name": "OKTA Inc",
-   "sector": "information-technology",
-   "n": 3,
-   "nBuy": 2,
-   "nSell": 1,
-   "value": 24000.0,
-   "net": 8000.0,
-   "r30": 1.8304127885805228
-  },
-  {
    "ticker": "PSKY",
    "name": "Paramount Global Inc",
    "sector": "communication-services",
@@ -7078,6 +7133,17 @@
    "r30": -2.354016763876637
   },
   {
+   "ticker": "TTWO",
+   "name": "Take-Two Interactive Software Inc",
+   "sector": "communication-services",
+   "n": 3,
+   "nBuy": 2,
+   "nSell": 1,
+   "value": 24000.0,
+   "net": 8000.0,
+   "r30": -12.457717204579517
+  },
+  {
    "ticker": "TXRH",
    "name": "Texas Roadhouse Inc",
    "sector": "consumer-discretionary",
@@ -7142,6 +7208,17 @@
    "value": 16000.0,
    "net": -16000.0,
    "r30": 0.8679720224711751
+  },
+  {
+   "ticker": "AEIS",
+   "name": "Advanced Energy Industries Inc",
+   "sector": "information-technology",
+   "n": 2,
+   "nBuy": 1,
+   "nSell": 1,
+   "value": 16000.0,
+   "net": 0.0,
+   "r30": -21.747264384045184
   },
   {
    "ticker": "AIG",
@@ -7265,6 +7342,17 @@
    "r30": null
   },
   {
+   "ticker": "BOOT",
+   "name": "Boot Barn Holdings Inc",
+   "sector": "consumer-discretionary",
+   "n": 2,
+   "nBuy": 2,
+   "nSell": 0,
+   "value": 16000.0,
+   "net": 16000.0,
+   "r30": -2.1489011992451457
+  },
+  {
    "ticker": "CASY",
    "name": "Casey's General Stores Inc.",
    "sector": "consumer-staples",
@@ -7285,6 +7373,17 @@
    "value": 16000.0,
    "net": 0.0,
    "r30": -0.9985422740524608
+  },
+  {
+   "ticker": "CF",
+   "name": "CF Industries Holdings Inc",
+   "sector": "materials",
+   "n": 2,
+   "nBuy": 1,
+   "nSell": 1,
+   "value": 16000.0,
+   "net": 0.0,
+   "r30": 2.9085050453658834
   },
   {
    "ticker": "CHD",
@@ -7318,6 +7417,17 @@
    "value": 16000.0,
    "net": 16000.0,
    "r30": -0.7567819896574679
+  },
+  {
+   "ticker": "CMP",
+   "name": "Compass Minerals International Inc",
+   "sector": "materials",
+   "n": 2,
+   "nBuy": 2,
+   "nSell": 0,
+   "value": 16000.0,
+   "net": 16000.0,
+   "r30": -15.02555366269165
   },
   {
    "ticker": "CMPGY",
@@ -7384,17 +7494,6 @@
    "value": 16000.0,
    "net": -16000.0,
    "r30": -46.489563567362424
-  },
-  {
-   "ticker": "CYTK",
-   "name": "CYTOKINETICS INC",
-   "sector": "health-care",
-   "n": 2,
-   "nBuy": 2,
-   "nSell": 0,
-   "value": 16000.0,
-   "net": 16000.0,
-   "r30": -12.811089939904912
   },
   {
    "ticker": "DCO",
@@ -7485,6 +7584,17 @@
    "r30": 20.851644106195046
   },
   {
+   "ticker": "EIX",
+   "name": "Edison International",
+   "sector": "utilities",
+   "n": 2,
+   "nBuy": 2,
+   "nSell": 0,
+   "value": 16000.0,
+   "net": 16000.0,
+   "r30": 12.38280558995224
+  },
+  {
    "ticker": "ELV",
    "name": "Elevance Health Inc",
    "sector": "health-care",
@@ -7571,17 +7681,6 @@
    "value": 16000.0,
    "net": 16000.0,
    "r30": -7.705323810362247
-  },
-  {
-   "ticker": "FOXA",
-   "name": "Fox Corp",
-   "sector": "communication-services",
-   "n": 2,
-   "nBuy": 1,
-   "nSell": 1,
-   "value": 16000.0,
-   "net": 0.0,
-   "r30": 6.929100200183635
   },
   {
    "ticker": "FSV",
@@ -7760,6 +7859,17 @@
    "r30": 2.684447523380673
   },
   {
+   "ticker": "IP",
+   "name": "International Paper Co",
+   "sector": "materials",
+   "n": 2,
+   "nBuy": 2,
+   "nSell": 0,
+   "value": 16000.0,
+   "net": 16000.0,
+   "r30": 16.99568167797656
+  },
+  {
    "ticker": "IVZ",
    "name": "Invesco Ltd",
    "sector": "financials",
@@ -7791,6 +7901,17 @@
    "value": 16000.0,
    "net": 0.0,
    "r30": 6.79056936741263
+  },
+  {
+   "ticker": "KMX",
+   "name": "CarMax Inc",
+   "sector": "consumer-discretionary",
+   "n": 2,
+   "nBuy": 2,
+   "nSell": 0,
+   "value": 16000.0,
+   "net": 16000.0,
+   "r30": -5.190839694656491
   },
   {
    "ticker": "LBRDA",
@@ -7892,6 +8013,17 @@
    "r30": -2.7854511970534124
   },
   {
+   "ticker": "MRAAY",
+   "name": "Murata Manufacturing Co Ltd",
+   "sector": "information-technology",
+   "n": 2,
+   "nBuy": 1,
+   "nSell": 1,
+   "value": 16000.0,
+   "net": 0.0,
+   "r30": null
+  },
+  {
    "ticker": "MSGE",
    "name": "Madison Square Garden Entertainment Corp",
    "sector": "communication-services",
@@ -7901,6 +8033,28 @@
    "value": 16000.0,
    "net": 0.0,
    "r30": 3.064183679585808
+  },
+  {
+   "ticker": "NEO",
+   "name": "Neogenomics Inc",
+   "sector": "health-care",
+   "n": 2,
+   "nBuy": 2,
+   "nSell": 0,
+   "value": 16000.0,
+   "net": 16000.0,
+   "r30": 17.139408569704283
+  },
+  {
+   "ticker": "NHI",
+   "name": "National Health Investors Inc",
+   "sector": "real-estate",
+   "n": 2,
+   "nBuy": 2,
+   "nSell": 0,
+   "value": 16000.0,
+   "net": 16000.0,
+   "r30": -2.615159962830216
   },
   {
    "ticker": "NNN",
@@ -7923,6 +8077,17 @@
    "value": 16000.0,
    "net": -16000.0,
    "r30": null
+  },
+  {
+   "ticker": "NWSA",
+   "name": "News Corp",
+   "sector": "communication-services",
+   "n": 2,
+   "nBuy": 1,
+   "nSell": 1,
+   "value": 16000.0,
+   "net": 0.0,
+   "r30": 15.465163109142189
   },
   {
    "ticker": "OC",
@@ -8068,6 +8233,17 @@
    "r30": -21.180745038343336
   },
   {
+   "ticker": "SHAK",
+   "name": "Shake Shack Inc",
+   "sector": "consumer-discretionary",
+   "n": 2,
+   "nBuy": 2,
+   "nSell": 0,
+   "value": 16000.0,
+   "net": 16000.0,
+   "r30": -18.53141981329246
+  },
+  {
    "ticker": "SKWD",
    "name": "SKYWARD SPECIALTY INS GP INC",
    "sector": "financials",
@@ -8165,17 +8341,6 @@
    "value": 16000.0,
    "net": 0.0,
    "r30": 11.97080143554805
-  },
-  {
-   "ticker": "TTWO",
-   "name": "Take-Two Interactive Software Inc",
-   "sector": "communication-services",
-   "n": 2,
-   "nBuy": 1,
-   "nSell": 1,
-   "value": 16000.0,
-   "net": 0.0,
-   "r30": -12.457717204579517
   },
   {
    "ticker": "VEEV",
@@ -8288,6 +8453,17 @@
    "r30": -0.11071607364693259
   },
   {
+   "ticker": "YETI",
+   "name": "YETI Holdings Inc",
+   "sector": "consumer-discretionary",
+   "n": 2,
+   "nBuy": 2,
+   "nSell": 0,
+   "value": 16000.0,
+   "net": 16000.0,
+   "r30": 5.21739130434784
+  },
+  {
    "ticker": "ZS",
    "name": "Zscaler Inc",
    "sector": "information-technology",
@@ -8363,17 +8539,6 @@
    "value": 8000.0,
    "net": -8000.0,
    "r30": 13.542609920515126
-  },
-  {
-   "ticker": "AEIS",
-   "name": "Advanced Energy Industries Inc",
-   "sector": "information-technology",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 8000.0,
-   "net": 8000.0,
-   "r30": -21.747264384045184
   },
   {
    "ticker": "AFL",
@@ -8552,6 +8717,17 @@
    "r30": -5.8274689649719384
   },
   {
+   "ticker": "AZTA",
+   "name": "Azenta Inc",
+   "sector": "health-care",
+   "n": 1,
+   "nBuy": 1,
+   "nSell": 0,
+   "value": 8000.0,
+   "net": 8000.0,
+   "r30": null
+  },
+  {
    "ticker": "BAX",
    "name": "Baxter International Inc",
    "sector": "health-care",
@@ -8594,17 +8770,6 @@
    "value": 8000.0,
    "net": 8000.0,
    "r30": -8.612440191387549
-  },
-  {
-   "ticker": "BOOT",
-   "name": "Boot Barn Holdings Inc",
-   "sector": "consumer-discretionary",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 8000.0,
-   "net": 8000.0,
-   "r30": -2.1489011992451457
   },
   {
    "ticker": "BRCM",
@@ -8695,17 +8860,6 @@
    "r30": 18.274289722904236
   },
   {
-   "ticker": "CF",
-   "name": "CF Industries Holdings Inc",
-   "sector": "materials",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 8000.0,
-   "net": 8000.0,
-   "r30": 2.9085050453658834
-  },
-  {
    "ticker": "CGEMY",
    "name": "Capgemini SE",
    "sector": "information-technology",
@@ -8714,6 +8868,17 @@
    "nSell": 1,
    "value": 8000.0,
    "net": -8000.0,
+   "r30": null
+  },
+  {
+   "ticker": "CHGCY",
+   "name": "Chugai Pharmaceutical Co Ltd",
+   "sector": "health-care",
+   "n": 1,
+   "nBuy": 1,
+   "nSell": 0,
+   "value": 8000.0,
+   "net": 8000.0,
    "r30": null
   },
   {
@@ -8726,17 +8891,6 @@
    "value": 8000.0,
    "net": -8000.0,
    "r30": 3.4649122807017596
-  },
-  {
-   "ticker": "CMP",
-   "name": "Compass Minerals International Inc",
-   "sector": "materials",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 8000.0,
-   "net": 8000.0,
-   "r30": -15.02555366269165
   },
   {
    "ticker": "CPB",
@@ -8805,6 +8959,17 @@
    "r30": -9.288291133979488
   },
   {
+   "ticker": "DB",
+   "name": "Deutsche Bank AG",
+   "sector": "financials",
+   "n": 1,
+   "nBuy": 1,
+   "nSell": 0,
+   "value": 8000.0,
+   "net": 8000.0,
+   "r30": null
+  },
+  {
    "ticker": "DCI",
    "name": "Donaldson Co Inc",
    "sector": "industrials",
@@ -8849,17 +9014,6 @@
    "r30": 5.368950013223994
   },
   {
-   "ticker": "DSGX",
-   "name": "The Descartes Systems Group Inc",
-   "sector": "information-technology",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 8000.0,
-   "net": 8000.0,
-   "r30": 12.10283073367997
-  },
-  {
    "ticker": "EIPI",
    "name": "FT EGY  PARTNER ENHANCED ETF",
    "sector": null,
@@ -8869,17 +9023,6 @@
    "value": 8000.0,
    "net": -8000.0,
    "r30": -0.7187780772686447
-  },
-  {
-   "ticker": "EIX",
-   "name": "Edison International",
-   "sector": "utilities",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 8000.0,
-   "net": 8000.0,
-   "r30": 12.38280558995224
   },
   {
    "ticker": "ELAN",
@@ -8907,6 +9050,17 @@
    "ticker": "ENGIY",
    "name": "Engie SA",
    "sector": "utilities",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 8000.0,
+   "net": -8000.0,
+   "r30": null
+  },
+  {
+   "ticker": "ENPH",
+   "name": "Enphase Energy Inc",
+   "sector": "information-technology",
    "n": 1,
    "nBuy": 0,
    "nSell": 1,
@@ -9012,6 +9166,17 @@
    "value": 8000.0,
    "net": 8000.0,
    "r30": -4.090150250417368
+  },
+  {
+   "ticker": "FINMY",
+   "name": "Leonardo SPA",
+   "sector": "industrials",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 8000.0,
+   "net": -8000.0,
+   "r30": null
   },
   {
    "ticker": "FMC",
@@ -9289,17 +9454,6 @@
    "r30": 16.369177187636062
   },
   {
-   "ticker": "IP",
-   "name": "International Paper Co",
-   "sector": "materials",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 8000.0,
-   "net": 8000.0,
-   "r30": 16.99568167797656
-  },
-  {
    "ticker": "IRT",
    "name": "Independence Realty Trust Inc",
    "sector": "real-estate",
@@ -9375,17 +9529,6 @@
    "value": 8000.0,
    "net": -8000.0,
    "r30": 3.2778618255169034
-  },
-  {
-   "ticker": "KMX",
-   "name": "CarMax Inc",
-   "sector": "consumer-discretionary",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 8000.0,
-   "net": 8000.0,
-   "r30": -5.190839694656491
   },
   {
    "ticker": "LALDX",
@@ -9498,17 +9641,6 @@
    "r30": null
   },
   {
-   "ticker": "MRAAY",
-   "name": "Murata Manufacturing Co Ltd",
-   "sector": "information-technology",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 8000.0,
-   "net": 8000.0,
-   "r30": null
-  },
-  {
    "ticker": "MSA",
    "name": "MSA Safety Inc",
    "sector": "industrials",
@@ -9553,17 +9685,6 @@
    "r30": 26.16702355460385
   },
   {
-   "ticker": "NEO",
-   "name": "Neogenomics Inc",
-   "sector": "health-care",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 8000.0,
-   "net": 8000.0,
-   "r30": 17.139408569704283
-  },
-  {
    "ticker": "NET",
    "name": "Cloudflare Inc",
    "sector": "information-technology",
@@ -9573,17 +9694,6 @@
    "value": 8000.0,
    "net": -8000.0,
    "r30": 15.23758959384125
-  },
-  {
-   "ticker": "NHI",
-   "name": "National Health Investors Inc",
-   "sector": "real-estate",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 8000.0,
-   "net": 8000.0,
-   "r30": -2.615159962830216
   },
   {
    "ticker": "NI",
@@ -9652,17 +9762,6 @@
    "r30": null
   },
   {
-   "ticker": "NWSA",
-   "name": "News Corp",
-   "sector": "communication-services",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 8000.0,
-   "net": 8000.0,
-   "r30": 15.465163109142189
-  },
-  {
    "ticker": "OGN",
    "name": "Organon & Co",
    "sector": "health-care",
@@ -9705,6 +9804,17 @@
    "value": 8000.0,
    "net": 8000.0,
    "r30": 16.40334572490707
+  },
+  {
+   "ticker": "PBT",
+   "name": "Permian Basin Royalty Trust",
+   "sector": "energy",
+   "n": 1,
+   "nBuy": 1,
+   "nSell": 0,
+   "value": 8000.0,
+   "net": 8000.0,
+   "r30": null
   },
   {
    "ticker": "PCG",
@@ -9916,17 +10026,6 @@
    "r30": 7.659574468085095
   },
   {
-   "ticker": "SHAK",
-   "name": "Shake Shack Inc",
-   "sector": "consumer-discretionary",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 8000.0,
-   "net": 8000.0,
-   "r30": -18.53141981329246
-  },
-  {
    "ticker": "SHLD",
    "name": "GLOBAL X DEFENSE TECH ETF",
    "sector": null,
@@ -10136,6 +10235,17 @@
    "r30": null
   },
   {
+   "ticker": "UFPI",
+   "name": "UFP Industries Inc",
+   "sector": "industrials",
+   "n": 1,
+   "nBuy": 1,
+   "nSell": 0,
+   "value": 8000.0,
+   "net": 8000.0,
+   "r30": null
+  },
+  {
    "ticker": "USOU",
    "name": "UNITED STATES 3X OIL ETF",
    "sector": null,
@@ -10299,17 +10409,6 @@
    "value": 8000.0,
    "net": 8000.0,
    "r30": -1.9620121060321405
-  },
-  {
-   "ticker": "YETI",
-   "name": "YETI Holdings Inc",
-   "sector": "consumer-discretionary",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 8000.0,
-   "net": 8000.0,
-   "r30": 5.21739130434784
   },
   {
    "ticker": "ZBRA",
