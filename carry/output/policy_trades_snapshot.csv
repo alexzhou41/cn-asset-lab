@@ -4499,6 +4499,7 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003804851,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,IT:US,Gartner Inc,information-technology,8T4VU1C2,sell,,2026-11-02,2026-12-11 14:11:51,235.26,8000,38,spouse,Ritu Ahuja Declaration of Trust
 20003804852,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,CAT:US,Caterpillar Inc,industrials,G8MVU1B5,sell,,2026-11-02,2026-12-11 14:11:51,613.62,8000,38,spouse,Ritu Ahuja Declaration of Trust
 20003804853,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,HD:US,The Home Depot Inc,consumer-discretionary,6ZTVU1B4,sell,,2026-11-02,2026-12-11 14:11:51,341.15,8000,38,spouse,Ritu Ahuja Declaration of Trust
+20003805011,J000309,Jonathan Jackson,democrat,house,il,1966-01-07,NVDA:US,NVIDIA Corporation,information-technology,SH9VU1F2,sell,,2026-11-02,2026-12-15 14:05:09,202.06,32500,42,joint,Subholding Of: Morgan Stanley Trust Account
 20003804194,T000490,David Taylor,republican,house,oh,1969-11-16,GOOGL:US,Alphabet Inc,communication-services,WZ0VU1G9,buy,,2026-11-03,2026-11-13 14:05:05,280.03,8000,9,not-disclosed,Subholding Of: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave
 20003804195,T000490,David Taylor,republican,house,oh,1969-11-16,GOOGL:US,Alphabet Inc,communication-services,WZ0VU1G9,buy,,2026-11-03,2026-11-13 14:05:05,280.03,8000,9,not-disclosed,Subholding Of: David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)
 20003804196,T000490,David Taylor,republican,house,oh,1969-11-16,AMGN:US,Amgen Inc,health-care,HPSVU1B2,sell,,2026-11-03,2026-11-13 14:05:05,461.26,8000,9,not-disclosed,Subholding Of: David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)
@@ -4864,6 +4865,8 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003804928,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,EWJ:US,iShares International Equity- ETFs  iShares MSCI Japan ETF,,MABVU1F8,sell,,2026-11-16,2026-12-11 14:11:51,,8000,24,spouse,Ritu Ahuja 1994 Trust
 20003804970,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,,CITY OF COLUMBUS OHIO,,,buy,,2026-11-16,2026-12-11 14:11:51,,8000,24,child,M & R Trust Partnership
 20003805003,P000197,Nancy Pelosi,democrat,house,ca,1940-03-26,,1635 CHESTNUT STREET,,,buy,,2026-11-16,2026-12-14 14:01:30,,3000000,25,spouse,Description: Purchase of residential investment condominium.
+20003805005,D000617,Suzan DelBene,democrat,house,wa,1962-02-17,,CITY OF CHARLOTTE NORTH CAROLINA,,,buy,,2026-11-16,2026-12-15 14:05:03,,375000,28,joint,
+20003805006,D000617,Suzan DelBene,democrat,house,wa,1962-02-17,,TARRANT COUNTY CULTURAL EDUCATION FACILITIES FINAN,,,sell,,2026-11-16,2026-12-15 14:05:03,,375000,28,joint,
 20003804439,H001082,Kevin Hern,republican,house,ok,1961-12-04,ROK:US,Rockwell Automation Inc,industrials,PTQVU1B1,sell,,2026-11-17,2026-11-25 14:02:40,391.26,75000,7,joint,Subholding Of: Hern Family Revocable Trust
 20003804440,H001082,Kevin Hern,republican,house,ok,1961-12-04,ROK:US,Rockwell Automation Inc,industrials,PTQVU1B1,sell,,2026-11-17,2026-11-25 14:02:40,391.26,75000,7,joint,Subholding Of: Hern Family Revocable Trust
 20003804540,H001096,Harriet Hageman,republican,house,wy,1962-10-18,LLY:US,Eli Lilly and Co,health-care,QYPVU1B6,buy,,2026-11-17,2026-12-04 14:05:03,1415.55,8000,16,spouse,Subholding Of: RBC Wealth Management > IRA Description: Independent professionally managed account.
@@ -4878,6 +4881,9 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805000,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,,COUNTY OF FRANKLIN OHIO,,,sell,,2026-11-17,2026-12-11 14:11:51,,8000,23,child,ARECO - Monte and Usha Ahuja 2010 Irrev Trust FBO Grandchildren
 20003805001,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,,STATE OF OHIO,,,sell,,2026-11-17,2026-12-11 14:11:51,,75000,23,child,ARECO - 2020 Trust FBO Khanna Children
 20003805002,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,,COUNTY OF FRANKLIN OHIO,,,sell,,2026-11-17,2026-12-11 14:11:51,,75000,23,child,ARECO - 2020 Trust FBO Khanna Children
+20003805008,J000309,Jonathan Jackson,democrat,house,il,1966-01-07,DDOG:US,Datadog Inc,information-technology,36UVU1C4,sell,,2026-11-17,2026-12-15 14:05:09,165.18,32500,27,joint,Subholding Of: Morgan Stanley Trust Account
+20003805010,J000309,Jonathan Jackson,democrat,house,il,1966-01-07,GH:US,Guardant Health Inc,health-care,3SZVU1C4,sell,,2026-11-17,2026-12-15 14:05:09,143.28,32500,27,joint,Subholding Of: Morgan Stanley Trust Account
+20003805012,J000309,Jonathan Jackson,democrat,house,il,1966-01-07,PANW:US,Palo Alto Networks Inc,information-technology,TVWVU1G2,buy,,2026-11-17,2026-12-15 14:05:09,309.29,75000,27,joint,Subholding Of: Morgan Stanley Trust Account
 20003804551,K000376,George Kelly,republican,house,pa,1948-05-10,,STATE OF MASSACHUSETTS,,,buy,,2026-11-18,2026-12-07 14:05:05,,75000,16,spouse,Subholding Of: Victoria Kelly Trust ICA
 20003804262,M001227,Jennifer  McClellan,democrat,house,va,1972-12-28,VZ:US,Verizon Communications Inc,communication-services,SGLVU1B0,sell,,2026-11-19,2026-11-23 14:01:09,45.74,75000,1,not-disclosed,Subholding Of: Fidelity Investment Account
 20003804549,S001201,Thomas Suozzi,democrat,house,ny,1962-08-31,,US TREASURY BILLS,,,buy,,2026-11-19,2026-12-04 14:05:08,,32500,14,not-disclosed,Subholding Of: National Securities- Advisor Discretion Account
@@ -4885,6 +4891,7 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003804844,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,LULU:US,Lululemon Athletica Inc,consumer-discretionary,3PZVU1G4,buy,,2026-11-19,2026-12-11 14:11:51,105.53,8000,21,spouse,Ritu Ahuja Declaration of Trust
 20003804923,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,XSP:US,CBOE MINI SPX INDEX,,,buy,,2026-11-19,2026-12-11 14:11:51,,8000,21,spouse,Ritu Ahuja 1994 Trust
 20003804927,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,XSP:US,CBOE MINI SPX INDEX,,,sell,,2026-11-19,2026-12-11 14:11:51,,8000,21,spouse,Ritu Ahuja 1994 Trust
+20003805013,J000309,Jonathan Jackson,democrat,house,il,1966-01-07,PANW:US,Palo Alto Networks Inc,information-technology,TVWVU1G2,buy,,2026-11-19,2026-12-15 14:05:09,361.73,32500,25,spouse,Subholding Of: Morgan Stanley - Rollover IRA
 20003804559,M001239,John McGuire,republican,house,va,1968-08-24,AMZN:US,Amazon.com Inc,consumer-discretionary,KPVVU125,buy,,2026-11-20,2026-12-09 14:02:31,246.82,8000,18,spouse,Subholding Of: Merrill Lynch SEP IRA
 20003804562,M001239,John McGuire,republican,house,va,1968-08-24,MSFT:US,Microsoft Corp,information-technology,NH4VU1C8,buy,,2026-11-20,2026-12-09 14:02:31,484.52,8000,18,spouse,Subholding Of: Merrill Lynch SEP IRA
 20003804675,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,WFC:US,Wells Fargo & Co,financials,ZLNVU1B7,buy,,2026-11-20,2026-12-11 14:11:51,78.62,75000,20,child,Monte and Usha Ahuja 2010 Irrev Trust FBO Grandchildren
@@ -4903,6 +4910,7 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003804979,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,MRVL:US,Marvell Technology Inc,information-technology,NVXVU1F9,sell,,2026-11-20,2026-12-11 14:11:51,122.28,8000,20,child,M & R Trust Partnership
 20003804980,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,MU:US,Micron Technology Inc,information-technology,X0NVU1B7,sell,,2026-11-20,2026-12-11 14:11:51,594.51,8000,20,child,M & R Trust Partnership
 20003804981,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,MCHP:US,Microchip Technology Inc,information-technology,57VVU1C3,sell,,2026-11-20,2026-12-11 14:11:51,55.44,8000,20,child,M & R Trust Partnership
+20003805004,D000617,Suzan DelBene,democrat,house,wa,1962-02-17,,BLACK BELT ENERGY GAS DISTRICT,,,buy,,2026-11-20,2026-12-15 14:05:03,,32500,24,joint,
 20003804528,D000624,Deborah Dingell,democrat,house,mi,1953-11-23,KO:US,The Coca-Cola Co,consumer-staples,2EMVU1B3,sell,,2026-11-23,2026-12-03 14:05:02,95.88,32500,9,not-disclosed,Subholding Of: Morgan Stanley Smith Barney LLC Brokerage Account - Spouse Irrevocable Trust
 20003804695,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,NFLX:US,Netflix Inc,communication-services,7QMVU1F7,buy,,2026-11-23,2026-12-11 14:11:51,58.1,8000,17,child,Ahuja Grandchildren's Education Trust
 20003804822,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,NFLX:US,Netflix Inc,communication-services,7QMVU1F7,buy,,2026-11-23,2026-12-11 14:11:51,58.1,8000,17,spouse,Ritu Ahuja Declaration of Trust
@@ -4942,6 +4950,7 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003804546,H001096,Harriet Hageman,republican,house,wy,1962-10-18,UNP:US,Union Pacific Corp,industrials,E38VU1C0,sell,,2026-11-24,2026-12-04 14:05:03,290.83,8000,9,spouse,Subholding Of: RBC Wealth Management > IRA Description: Independent professionally managed account.
 20003804922,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,XSP:US,CBOE MINI SPX INDEX,,,buy,,2026-11-24,2026-12-11 14:11:51,,8000,16,spouse,Ritu Ahuja 1994 Trust
 20003804926,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,XSP:US,CBOE MINI SPX INDEX,,,sell,,2026-11-24,2026-12-11 14:11:51,,8000,16,spouse,Ritu Ahuja 1994 Trust
+10000067081,A000383,Alan Armstrong,republican,senate,ok,1962-07-11,,FLORIDA DEPARTMENT OF TRANSPORTATION,,,buy,,2026-11-25,2026-12-16 02:15:23,,32500,20,joint,
 20003804558,C001068,Stephen Cohen,democrat,house,tn,1949-05-24,,US TREASURY BILLS,,,buy,,2026-11-25,2026-12-09 14:02:25,,375000,13,not-disclosed,Subholding Of: Stephens Advantage Account
 10000067071,T000278,Thomas Tuberville,republican,senate,al,1954-09-18,AAPL:US,Apple Inc,information-technology,B9LVU1B7,sell,,2026-11-30,2026-12-08 06:24:00,354.0,75000,7,self,
 10000067072,T000278,Thomas Tuberville,republican,senate,al,1954-09-18,GOOGL:US,Alphabet Inc,communication-services,WZ0VU1G9,sell,,2026-11-30,2026-12-08 06:24:00,295.16,32500,7,self,
@@ -4951,7 +4960,12 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003804571,S000168,Maria Elvira Salazar,republican,house,fl,1961-11-01,GLW:US,Corning Inc,information-technology,4KMVU1B9,sell,,2026-11-30,2026-12-09 14:02:33,108.6,8000,8,not-disclosed,Subholding Of: UBS Brokerage Account
 20003804576,S000168,Maria Elvira Salazar,republican,house,fl,1961-11-01,META:US,Meta Platforms Inc,communication-services,B7WVU1G5,buy,,2026-11-30,2026-12-09 14:02:33,633.47,8000,8,not-disclosed,Subholding Of: UBS Brokerage Account
 20003804580,S000168,Maria Elvira Salazar,republican,house,fl,1961-11-01,NVDA:US,NVIDIA Corporation,information-technology,SH9VU1F2,buy,,2026-11-30,2026-12-09 14:02:33,152.55,8000,8,not-disclosed,Subholding Of: UBS Brokerage Account
+20003805007,J000309,Jonathan Jackson,democrat,house,il,1966-01-07,C:US,Citigroup Inc,financials,23MVU1B3,sell,,2026-11-30,2026-12-15 14:05:09,117.12,8000,14,spouse,Subholding Of: Morgan Stanley - Rollover IRA
+20003805009,J000309,Jonathan Jackson,democrat,house,il,1966-01-07,ELF:US,e.l.f. Beauty Inc,consumer-staples,K4VVU1C5,buy,,2026-11-30,2026-12-15 14:05:09,115.72,8000,14,spouse,Subholding Of: Morgan Stanley - Rollover IRA
+20003805014,J000309,Jonathan Jackson,democrat,house,il,1966-01-07,WMB:US,The Williams Cos Inc,energy,K94VU1C3,sell,,2026-11-30,2026-12-15 14:05:09,67.66,8000,14,spouse,Subholding Of: Morgan Stanley - Rollover IRA
+10000067082,M000355,Addison McConnell,republican,senate,ky,1942-02-20,WFC:US,Wells Fargo & Co,financials,ZLNVU1B7,buy,,2026-12-01,2026-12-16 02:15:24,81.49,32500,14,spouse,Dividend Reinvestment
 20003804671,T000490,David Taylor,republican,house,oh,1969-11-16,T:US,AT&T Inc,communication-services,9X9VU1C6,sell,,2026-12-09,2026-12-11 14:11:53,22.33,8000,1,not-disclosed,Subholding Of: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave
 20003804672,T000490,David Taylor,republican,house,oh,1969-11-16,T:US,AT&T Inc,communication-services,9X9VU1C6,sell,,2026-12-09,2026-12-11 14:11:53,22.33,8000,1,not-disclosed,Subholding Of: David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)
 20003804673,T000490,David Taylor,republican,house,oh,1969-11-16,JPM:US,JPMorgan Chase & Co,financials,Q6MVU1B6,buy,,2026-12-09,2026-12-11 14:11:53,312.69,8000,1,not-disclosed,Subholding Of: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave
 20003804674,T000490,David Taylor,republican,house,oh,1969-11-16,JPM:US,JPMorgan Chase & Co,financials,Q6MVU1B6,buy,,2026-12-09,2026-12-11 14:11:53,312.69,8000,1,not-disclosed,Subholding Of: David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)
+20003805015,Y000067,Rudolph Yakym,republican,house,in,1984-02-24,,US TREASURY BILLS,,,buy,,2026-12-14,2026-12-15 14:05:12,,32500,0,not-disclosed,Subholding Of: Schwab (formerly TD Ameritrade)

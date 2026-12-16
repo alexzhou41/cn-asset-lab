@@ -1,14 +1,14 @@
 {
- "n_trades": 4956,
+ "n_trades": 4970,
  "n_politicians": 106,
- "n_tickers": 797,
+ "n_tickers": 798,
  "date_min": "2026-05-22",
- "date_max": "2026-12-09",
- "n_buy": 2493,
- "n_sell": 2439,
+ "date_max": "2026-12-14",
+ "n_buy": 2501,
+ "n_sell": 2445,
  "n_exchange": 24,
- "total_value": 307362279.0,
- "avg_reporting_gap": 24.028046811945117,
+ "total_value": 308471279.0,
+ "avg_reporting_gap": 24.0215291750503,
  "median_reporting_gap": 24.0,
  "horizon_stats": {
   "30": {
@@ -93,17 +93,17 @@
   },
   {
    "m": "2026-11",
-   "n": 505,
-   "buy": 10113000.0,
-   "sell": 6952000.0,
-   "net": 3161000.0
+   "n": 517,
+   "buy": 10668500.0,
+   "sell": 7440500.0,
+   "net": 3228000.0
   },
   {
    "m": "2026-12",
-   "n": 4,
-   "buy": 16000.0,
+   "n": 6,
+   "buy": 81000.0,
    "sell": 16000.0,
-   "net": 0.0
+   "net": 65000.0
   }
  ],
  "politicians": [
@@ -165,11 +165,11 @@
    "party": "republican",
    "chamber": "senate",
    "state": "ok",
-   "n": 19,
-   "nBuy": 14,
+   "n": 20,
+   "nBuy": 15,
    "nSell": 4,
-   "value": 20130500.0,
-   "net": -11393500.0,
+   "value": 20163000.0,
+   "net": -11361000.0,
    "topTicker": "WMB"
   },
   {
@@ -282,11 +282,11 @@
    "party": "democrat",
    "chamber": "house",
    "state": "wa",
-   "n": 24,
-   "nBuy": 17,
-   "nSell": 7,
-   "value": 6561500.0,
-   "net": 1996500.0,
+   "n": 27,
+   "nBuy": 19,
+   "nSell": 8,
+   "value": 7344000.0,
+   "net": 2029000.0,
    "topTicker": null
   },
   {
@@ -420,6 +420,19 @@
    "topTicker": "T"
   },
   {
+   "id": "J000309",
+   "name": "Jonathan Jackson",
+   "party": "democrat",
+   "chamber": "house",
+   "state": "il",
+   "n": 21,
+   "nBuy": 10,
+   "nSell": 11,
+   "value": 625500.0,
+   "net": 34500.0,
+   "topTicker": "DDOG"
+  },
+  {
    "id": "K000376",
    "name": "George Kelly",
    "party": "republican",
@@ -509,19 +522,6 @@
    "value": 399500.0,
    "net": -399500.0,
    "topTicker": "AAPL"
-  },
-  {
-   "id": "J000309",
-   "name": "Jonathan Jackson",
-   "party": "democrat",
-   "chamber": "house",
-   "state": "il",
-   "n": 13,
-   "nBuy": 7,
-   "nSell": 6,
-   "value": 396500.0,
-   "net": 32500.0,
-   "topTicker": "DDOG"
   },
   {
    "id": "C001101",
@@ -927,6 +927,19 @@
    "topTicker": null
   },
   {
+   "id": "Y000067",
+   "name": "Rudolph Yakym",
+   "party": "republican",
+   "chamber": "house",
+   "state": "in",
+   "n": 3,
+   "nBuy": 3,
+   "nSell": 0,
+   "value": 97500.0,
+   "net": 97500.0,
+   "topTicker": null
+  },
+  {
    "id": "D000032",
    "name": "Byron Donalds",
    "party": "republican",
@@ -1057,6 +1070,19 @@
    "topTicker": "EFC"
   },
   {
+   "id": "M000355",
+   "name": "Addison McConnell",
+   "party": "republican",
+   "chamber": "senate",
+   "state": "ky",
+   "n": 3,
+   "nBuy": 3,
+   "nSell": 0,
+   "value": 73000.0,
+   "net": 73000.0,
+   "topTicker": "WFC"
+  },
+  {
    "id": "F000479",
    "name": "John Fetterman",
    "party": "democrat",
@@ -1068,19 +1094,6 @@
    "value": 72000.0,
    "net": 8000.0,
    "topTicker": "DELL"
-  },
-  {
-   "id": "Y000067",
-   "name": "Rudolph Yakym",
-   "party": "republican",
-   "chamber": "house",
-   "state": "in",
-   "n": 2,
-   "nBuy": 2,
-   "nSell": 0,
-   "value": 65000.0,
-   "net": 65000.0,
-   "topTicker": null
   },
   {
    "id": "L000560",
@@ -1133,19 +1146,6 @@
    "value": 48000.0,
    "net": -32000.0,
    "topTicker": "AAPL"
-  },
-  {
-   "id": "M000355",
-   "name": "Addison McConnell",
-   "party": "republican",
-   "chamber": "senate",
-   "state": "ky",
-   "n": 2,
-   "nBuy": 2,
-   "nSell": 0,
-   "value": 40500.0,
-   "net": 40500.0,
-   "topTicker": "WFC"
   },
   {
    "id": "B001327",
@@ -1489,19 +1489,19 @@
  "sectors": [
   {
    "sector": "energy",
-   "n": 67,
+   "n": 68,
    "nBuy": 18,
-   "nSell": 43,
-   "value": 18866000.0,
-   "net": -17140000.0
+   "nSell": 44,
+   "value": 18874000.0,
+   "net": -17148000.0
   },
   {
    "sector": "financials",
-   "n": 530,
-   "nBuy": 298,
-   "nSell": 232,
-   "value": 18191000.0,
-   "net": 6950000.0
+   "n": 532,
+   "nBuy": 299,
+   "nSell": 233,
+   "value": 18231500.0,
+   "net": 6974500.0
   },
   {
    "sector": "industrials",
@@ -1521,19 +1521,19 @@
   },
   {
    "sector": "health-care",
-   "n": 589,
+   "n": 590,
    "nBuy": 245,
-   "nSell": 344,
-   "value": 7521500.0,
-   "net": -2389500.0
+   "nSell": 345,
+   "value": 7554000.0,
+   "net": -2422000.0
   },
   {
    "sector": "information-technology",
-   "n": 838,
-   "nBuy": 418,
-   "nSell": 420,
-   "value": 18888223.0,
-   "net": 1486777.0
+   "n": 842,
+   "nBuy": 420,
+   "nSell": 422,
+   "value": 19060723.0,
+   "net": 1529277.0
   },
   {
    "sector": "communication-services",
@@ -1545,11 +1545,11 @@
   },
   {
    "sector": "consumer-staples",
-   "n": 229,
-   "nBuy": 100,
+   "n": 230,
+   "nBuy": 101,
    "nSell": 129,
-   "value": 3570000.0,
-   "net": -1078000.0
+   "value": 3578000.0,
+   "net": -1070000.0
   },
   {
    "sector": "materials",
@@ -1581,11 +1581,11 @@
    "ticker": "WMB",
    "name": "The Williams Cos Inc",
    "sector": "energy",
-   "n": 5,
+   "n": 6,
    "nBuy": 2,
-   "nSell": 3,
-   "value": 15790500.0,
-   "net": -15709500.0,
+   "nSell": 4,
+   "value": 15798500.0,
+   "net": -15717500.0,
    "r30": -4.867831840865593
   },
   {
@@ -1710,6 +1710,17 @@
    "r30": -2.9573182091239354
   },
   {
+   "ticker": "WFC",
+   "name": "Wells Fargo & Co",
+   "sector": "financials",
+   "n": 20,
+   "nBuy": 16,
+   "nSell": 4,
+   "value": 926000.0,
+   "net": 813000.0,
+   "r30": -2.6554281967773727
+  },
+  {
    "ticker": "AAPL",
    "name": "Apple Inc",
    "sector": "information-technology",
@@ -1719,17 +1730,6 @@
    "value": 898500.0,
    "net": -705500.0,
    "r30": 6.5187241700105885
-  },
-  {
-   "ticker": "WFC",
-   "name": "Wells Fargo & Co",
-   "sector": "financials",
-   "n": 19,
-   "nBuy": 15,
-   "nSell": 4,
-   "value": 893500.0,
-   "net": 780500.0,
-   "r30": -2.6554281967773727
   },
   {
    "ticker": "AMZN",
@@ -1878,11 +1878,11 @@
    "ticker": "NVDA",
    "name": "NVIDIA Corporation",
    "sector": "information-technology",
-   "n": 40,
+   "n": 41,
    "nBuy": 20,
-   "nSell": 20,
-   "value": 442500.0,
-   "net": -122500.0,
+   "nSell": 21,
+   "value": 475000.0,
+   "net": -155000.0,
    "r30": -8.273710032291424
   },
   {
@@ -1974,6 +1974,17 @@
    "r30": 6.891700591951314
   },
   {
+   "ticker": "C",
+   "name": "Citigroup Inc",
+   "sector": "financials",
+   "n": 14,
+   "nBuy": 7,
+   "nSell": 7,
+   "value": 377000.0,
+   "net": 167000.0,
+   "r30": -4.880633863301917
+  },
+  {
    "ticker": "HUBB",
    "name": "Hubbell Inc",
    "sector": "industrials",
@@ -1994,17 +2005,6 @@
    "value": 373000.0,
    "net": -325000.0,
    "r30": 8.696583876361142
-  },
-  {
-   "ticker": "C",
-   "name": "Citigroup Inc",
-   "sector": "financials",
-   "n": 13,
-   "nBuy": 7,
-   "nSell": 6,
-   "value": 369000.0,
-   "net": 175000.0,
-   "r30": -4.880633863301917
   },
   {
    "ticker": "CHRW",
@@ -2942,6 +2942,17 @@
    "r30": -2.614483151462985
   },
   {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks Inc",
+   "sector": "information-technology",
+   "n": 8,
+   "nBuy": 4,
+   "nSell": 4,
+   "value": 155500.0,
+   "net": 91500.0,
+   "r30": 8.393154561816313
+  },
+  {
    "ticker": "LLY",
    "name": "Eli Lilly and Co",
    "sector": "health-care",
@@ -2995,6 +3006,17 @@
    "value": 150000.0,
    "net": 0.0,
    "r30": -0.6434123239102529
+  },
+  {
+   "ticker": "DDOG",
+   "name": "Datadog Inc",
+   "sector": "information-technology",
+   "n": 7,
+   "nBuy": 4,
+   "nSell": 3,
+   "value": 147500.0,
+   "net": 50500.0,
+   "r30": -10.887511129403455
   },
   {
    "ticker": "AMT",
@@ -3270,17 +3292,6 @@
    "value": 115500.0,
    "net": -115500.0,
    "r30": 21.277653768227488
-  },
-  {
-   "ticker": "DDOG",
-   "name": "Datadog Inc",
-   "sector": "information-technology",
-   "n": 6,
-   "nBuy": 4,
-   "nSell": 2,
-   "value": 115000.0,
-   "net": 83000.0,
-   "r30": -10.887511129403455
   },
   {
    "ticker": "MBGL",
@@ -4317,6 +4328,17 @@
    "r30": null
   },
   {
+   "ticker": "GH",
+   "name": "Guardant Health Inc",
+   "sector": "health-care",
+   "n": 2,
+   "nBuy": 1,
+   "nSell": 1,
+   "value": 65000.0,
+   "net": 0.0,
+   "r30": -10.455083742175619
+  },
+  {
    "ticker": "HUBS",
    "name": "HubSpot Inc",
    "sector": "information-technology",
@@ -5019,17 +5041,6 @@
    "value": 48000.0,
    "net": 32000.0,
    "r30": -4.390333288168322
-  },
-  {
-   "ticker": "PANW",
-   "name": "Palo Alto Networks Inc",
-   "sector": "information-technology",
-   "n": 6,
-   "nBuy": 2,
-   "nSell": 4,
-   "value": 48000.0,
-   "net": -16000.0,
-   "r30": 8.393154561816313
   },
   {
    "ticker": "PBCRY",
@@ -5756,17 +5767,6 @@
    "value": 32500.0,
    "net": -32500.0,
    "r30": -6.4243448858833485
-  },
-  {
-   "ticker": "GH",
-   "name": "Guardant Health Inc",
-   "sector": "health-care",
-   "n": 1,
-   "nBuy": 1,
-   "nSell": 0,
-   "value": 32500.0,
-   "net": 32500.0,
-   "r30": -10.455083742175619
   },
   {
    "ticker": "GM",
@@ -8891,6 +8891,17 @@
    "value": 8000.0,
    "net": -8000.0,
    "r30": -10.703125000000002
+  },
+  {
+   "ticker": "ELF",
+   "name": "e.l.f. Beauty Inc",
+   "sector": "consumer-staples",
+   "n": 1,
+   "nBuy": 1,
+   "nSell": 0,
+   "value": 8000.0,
+   "net": 8000.0,
+   "r30": null
   },
   {
    "ticker": "ENGIY",
