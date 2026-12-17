@@ -4634,6 +4634,7 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003804688,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,AXP:US,American Express Co,financials,TSSVU1B2,sell,,2026-11-06,2026-12-11 14:11:51,320.99,8000,34,child,Monte and Usha Ahuja 2010 Irrev Trust FBO Grandchildren
 20003804689,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,ISRG:US,Intuitive Surgical Inc,health-care,19XVU1F9,sell,,2026-11-06,2026-12-11 14:11:51,452.8,8000,34,child,Monte and Usha Ahuja 2010 Irrev Trust FBO Grandchildren
 20003804690,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,WMT:US,Walmart Inc,consumer-staples,1L8VU1C9,sell,,2026-11-06,2026-12-11 14:11:51,125.52,8000,34,child,Monte and Usha Ahuja 2010 Irrev Trust FBO Grandchildren
+20003805113,P000608,Scott Peters,democrat,house,ca,1958-06-17,,COUNTY OF LOS ANGELES,,,sell,,2026-11-06,2026-12-17 14:05:08,,750000,40,spouse,
 10000067055,P000603,Randal Paul,republican,senate,ky,1963-01-07,NVDA:US,NVIDIA Corporation,information-technology,SH9VU1F2,buy,,2026-11-07,2026-11-26 02:15:27,,8000,18,self,
 10000067056,P000603,Randal Paul,republican,senate,ky,1963-01-07,NVDA:US,NVIDIA Corporation,information-technology,SH9VU1F2,buy,,2026-11-09,2026-11-26 02:15:27,178.67,8000,16,self,
 10000067057,H000273,John Hickenlooper,democrat,senate,co,1952-02-07,FWONK:US,Formula One Group - The Liberty Media Group,communication-services,TGWVU1C4,sell,,2026-11-09,2026-11-30 02:15:39,108.01,175000,20,spouse,
@@ -4759,6 +4760,7 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805032,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,,CALIFORNIA COMMUNITY CHOICE FINANCING AUTHORITY,,,sell,,2026-11-09,2026-12-16 14:05:03,,375000,36,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America - municipal securities
 20003805042,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,COST:US,Costco Wholesale Corp,consumer-staples,ZAXVU1C8,buy,,2026-11-09,2026-12-16 14:05:03,1066.18,8000,36,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America
 20003805090,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,VRT:US,Vertiv Holdings Co,industrials,BZUVU1C8,sell,,2026-11-09,2026-12-16 14:05:03,200.47,8000,36,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America
+20003805117,P000608,Scott Peters,democrat,house,ca,1958-06-17,,US TREASURY BILLS,,,buy,,2026-11-09,2026-12-17 14:05:08,,175000,37,spouse,
 10000067061,M001243,David McCormick,republican,senate,pa,1965-08-17,,GS FINANCE CORP,,,buy,,2026-11-10,2026-12-03 06:19:45,,375000,22,spouse,
 10000067075,S001217,Richard Scott,republican,senate,fl,1952-12-01,,TEXAS WATER DEVELOPMENT BOARD,,,sell,,2026-11-10,2026-12-10 02:15:27,,175000,29,self,
 10000067076,S001217,Richard Scott,republican,senate,fl,1952-12-01,,CITY OF COLUMBIA SC WATERWORKS & SEWER SYSTEM REVENUE,,,buy,,2026-11-10,2026-12-10 02:15:27,,175000,29,self,
@@ -4895,6 +4897,7 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805005,D000617,Suzan DelBene,democrat,house,wa,1962-02-17,,CITY OF CHARLOTTE NORTH CAROLINA,,,buy,,2026-11-16,2026-12-15 14:05:03,,375000,28,joint,
 20003805006,D000617,Suzan DelBene,democrat,house,wa,1962-02-17,,TARRANT COUNTY CULTURAL EDUCATION FACILITIES FINAN,,,sell,,2026-11-16,2026-12-15 14:05:03,,375000,28,joint,
 20003805030,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,HZN:US,Horizon Global Corp,consumer-discretionary,F4GVU1C8,exchange,,2026-11-16,2026-12-16 14:05:03,,32500,29,not-disclosed,"Subholding Of: 150 Main Street Trust > Bank of America Description: Exchange of NorthWestern Energy Group, Inc. (NWE) for Bright Horizon Energy Corporation (HZN)"
+20003805110,M001188,Grace Meng,democrat,house,ny,1975-10-01,LHX:US,L3Harris Technologies Inc,industrials,5WTVU1B4,sell,,2026-11-16,2026-12-17 14:05:03,261.75,8000,30,spouse,Subholding Of: Etrade Brokerage
 20003804439,H001082,Kevin Hern,republican,house,ok,1961-12-04,ROK:US,Rockwell Automation Inc,industrials,PTQVU1B1,sell,,2026-11-17,2026-11-25 14:02:40,391.26,75000,7,joint,Subholding Of: Hern Family Revocable Trust
 20003804440,H001082,Kevin Hern,republican,house,ok,1961-12-04,ROK:US,Rockwell Automation Inc,industrials,PTQVU1B1,sell,,2026-11-17,2026-11-25 14:02:40,391.26,75000,7,joint,Subholding Of: Hern Family Revocable Trust
 20003804540,H001096,Harriet Hageman,republican,house,wy,1962-10-18,LLY:US,Eli Lilly and Co,health-care,QYPVU1B6,buy,,2026-11-17,2026-12-04 14:05:03,1415.55,8000,16,spouse,Subholding Of: RBC Wealth Management > IRA Description: Independent professionally managed account.
@@ -4927,6 +4930,7 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003804923,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,XSP:US,CBOE MINI SPX INDEX,,,buy,,2026-11-19,2026-12-11 14:11:51,,8000,21,spouse,Ritu Ahuja 1994 Trust
 20003804927,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,XSP:US,CBOE MINI SPX INDEX,,,sell,,2026-11-19,2026-12-11 14:11:51,,8000,21,spouse,Ritu Ahuja 1994 Trust
 20003805013,J000309,Jonathan Jackson,democrat,house,il,1966-01-07,PANW:US,Palo Alto Networks Inc,information-technology,TVWVU1G2,buy,,2026-11-19,2026-12-15 14:05:09,361.73,32500,25,spouse,Subholding Of: Morgan Stanley - Rollover IRA
+20003805114,P000608,Scott Peters,democrat,house,ca,1958-06-17,,CITY OF SANTA ROSA CALIFORNIA,,,buy,,2026-11-19,2026-12-17 14:05:08,,375000,27,spouse,
 20003804559,M001239,John McGuire,republican,house,va,1968-08-24,AMZN:US,Amazon.com Inc,consumer-discretionary,KPVVU125,buy,,2026-11-20,2026-12-09 14:02:31,246.82,8000,18,spouse,Subholding Of: Merrill Lynch SEP IRA
 20003804562,M001239,John McGuire,republican,house,va,1968-08-24,MSFT:US,Microsoft Corp,information-technology,NH4VU1C8,buy,,2026-11-20,2026-12-09 14:02:31,484.52,8000,18,spouse,Subholding Of: Merrill Lynch SEP IRA
 20003804675,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,WFC:US,Wells Fargo & Co,financials,ZLNVU1B7,buy,,2026-11-20,2026-12-11 14:11:51,78.62,75000,20,child,Monte and Usha Ahuja 2010 Irrev Trust FBO Grandchildren
@@ -4985,6 +4989,10 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805091,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,WFC:US,Wells Fargo & Co,financials,ZLNVU1B7,sell,,2026-11-20,2026-12-16 14:05:03,78.62,8000,25,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America
 20003805092,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,WDC:US,Western Digital Corp,information-technology,5P8VU1C3,buy,,2026-11-20,2026-12-16 14:05:03,261.11,8000,25,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America
 20003805093,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,WDAY:US,Workday Inc,information-technology,PB6VU1C1,sell,,2026-11-20,2026-12-16 14:05:03,174.52,8000,25,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America
+20003805108,M001188,Grace Meng,democrat,house,ny,1975-10-01,GOOGL:US,Alphabet Inc,communication-services,WZ0VU1G9,buy,,2026-11-20,2026-12-17 14:05:03,265.29,8000,26,child,Subholding Of: ETrade - Custodian UTMA/UGMA
+20003805109,M001188,Grace Meng,democrat,house,ny,1975-10-01,GOOGL:US,Alphabet Inc,communication-services,WZ0VU1G9,buy,,2026-11-20,2026-12-17 14:05:03,265.29,8000,26,joint,Subholding Of: ETrade - Joint
+20003805111,M001233,Mark Messmer,republican,house,in,1962-09-01,SVBT:US,SVB&T CORP,,30ZVU1C5,sell,,2026-11-20,2026-12-17 14:05:07,75.0,8000,26,not-disclosed,Subholding Of: D.A. Davidson account
+20003805112,P000608,Scott Peters,democrat,house,ca,1958-06-17,,FAIRFIELD SUISUN UNIFIED SCHOOL DISTRICT,,,sell,,2026-11-20,2026-12-17 14:05:08,,750000,26,spouse,
 20003804528,D000624,Deborah Dingell,democrat,house,mi,1953-11-23,KO:US,The Coca-Cola Co,consumer-staples,2EMVU1B3,sell,,2026-11-23,2026-12-03 14:05:02,95.88,32500,9,not-disclosed,Subholding Of: Morgan Stanley Smith Barney LLC Brokerage Account - Spouse Irrevocable Trust
 20003804695,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,NFLX:US,Netflix Inc,communication-services,7QMVU1F7,buy,,2026-11-23,2026-12-11 14:11:51,58.1,8000,17,child,Ahuja Grandchildren's Education Trust
 20003804822,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,NFLX:US,Netflix Inc,communication-services,7QMVU1F7,buy,,2026-11-23,2026-12-11 14:11:51,58.1,8000,17,spouse,Ritu Ahuja Declaration of Trust
@@ -5020,6 +5028,7 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805081,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,TDY:US,Teledyne Technologies Inc,information-technology,4MBVU1F0,sell,,2026-11-23,2026-12-16 14:05:03,630.63,32500,22,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America
 20003805087,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,UTZ:US,UTZ BRANDS INC,consumer-staples,0PZVU1C2,sell,,2026-11-23,2026-12-16 14:05:03,,32500,22,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America
 20003805106,G000583,Joshua Gottheimer,democrat,house,nj,1975-03-08,UTZ:US,UTZ BRANDS INC,consumer-staples,0PZVU1C2,sell,,2026-11-23,2026-12-16 14:05:08,,8000,22,joint,Subholding Of: Morgan Stanley - Select UMA Account # 1
+20003805115,P000608,Scott Peters,democrat,house,ca,1958-06-17,,US TREASURY BILLS,,,buy,,2026-11-23,2026-12-17 14:05:08,,175000,23,spouse,
 20003804458,T000490,David Taylor,republican,house,oh,1969-11-16,HD:US,The Home Depot Inc,consumer-discretionary,6ZTVU1B4,sell,,2026-11-24,2026-11-30 14:01:21,353.69,8000,5,not-disclosed,Subholding Of: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave
 20003804459,T000490,David Taylor,republican,house,oh,1969-11-16,LRCX:US,Lam Research Corp,information-technology,Q5PVU1B6,buy,,2026-11-24,2026-11-30 14:01:21,196.16,8000,5,not-disclosed,Subholding Of: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave
 20003804460,T000490,David Taylor,republican,house,oh,1969-11-16,PG:US,The Procter & Gamble Co,consumer-staples,XWQVU1B7,sell,,2026-11-24,2026-11-30 14:01:21,172.47,8000,5,not-disclosed,Subholding Of: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave

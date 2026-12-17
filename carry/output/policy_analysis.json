@@ -1,14 +1,14 @@
 {
- "n_trades": 5059,
- "n_politicians": 106,
- "n_tickers": 807,
+ "n_trades": 5068,
+ "n_politicians": 108,
+ "n_tickers": 808,
  "date_min": "2026-05-22",
  "date_max": "2026-12-14",
- "n_buy": 2546,
- "n_sell": 2488,
+ "n_buy": 2551,
+ "n_sell": 2492,
  "n_exchange": 25,
- "total_value": 312848279.0,
- "avg_reporting_gap": 24.06562561771101,
+ "total_value": 315105279.0,
+ "avg_reporting_gap": 24.074388318863456,
  "median_reporting_gap": 25.0,
  "horizon_stats": {
   "30": {
@@ -93,10 +93,10 @@
   },
   {
    "m": "2026-11",
-   "n": 597,
-   "buy": 12699000.0,
-   "sell": 9682500.0,
-   "net": 3016500.0
+   "n": 606,
+   "buy": 13440000.0,
+   "sell": 11198500.0,
+   "net": 2241500.0
   },
   {
    "m": "2026-12",
@@ -160,6 +160,19 @@
    "topTicker": "GS"
   },
   {
+   "id": "P000608",
+   "name": "Scott Peters",
+   "party": "democrat",
+   "chamber": "house",
+   "state": "ca",
+   "n": 64,
+   "nBuy": 35,
+   "nSell": 29,
+   "value": 20770500.0,
+   "net": -94500.0,
+   "topTicker": null
+  },
+  {
    "id": "A000383",
    "name": "Alan Armstrong",
    "party": "republican",
@@ -184,19 +197,6 @@
    "value": 18938500.0,
    "net": 4361500.0,
    "topTicker": "TKNO"
-  },
-  {
-   "id": "P000608",
-   "name": "Scott Peters",
-   "party": "democrat",
-   "chamber": "house",
-   "state": "ca",
-   "n": 59,
-   "nBuy": 32,
-   "nSell": 27,
-   "value": 18545500.0,
-   "net": 680500.0,
-   "topTicker": null
   },
   {
    "id": "M001157",
@@ -1265,6 +1265,19 @@
    "topTicker": "CHTR"
   },
   {
+   "id": "M001188",
+   "name": "Grace Meng",
+   "party": "democrat",
+   "chamber": "house",
+   "state": "ny",
+   "n": 3,
+   "nBuy": 2,
+   "nSell": 1,
+   "value": 24000.0,
+   "net": 8000.0,
+   "topTicker": "GOOGL"
+  },
+  {
    "id": "P000603",
    "name": "Randal Paul",
    "party": "republican",
@@ -1447,6 +1460,19 @@
    "topTicker": "WBD"
   },
   {
+   "id": "M001233",
+   "name": "Mark Messmer",
+   "party": "republican",
+   "chamber": "house",
+   "state": "in",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 8000.0,
+   "net": -8000.0,
+   "topTicker": "SVBT"
+  },
+  {
    "id": "S001185",
    "name": "Terrycina Sewell",
    "party": "democrat",
@@ -1505,11 +1531,11 @@
   },
   {
    "sector": "industrials",
-   "n": 593,
+   "n": 594,
    "nBuy": 270,
-   "nSell": 315,
-   "value": 19236556.0,
-   "net": 4036444.0
+   "nSell": 316,
+   "value": 19244556.0,
+   "net": 4028444.0
   },
   {
    "sector": "consumer-discretionary",
@@ -1537,11 +1563,11 @@
   },
   {
    "sector": "communication-services",
-   "n": 314,
-   "nBuy": 150,
+   "n": 316,
+   "nBuy": 152,
    "nSell": 160,
-   "value": 5070500.0,
-   "net": -1403500.0
+   "value": 5086500.0,
+   "net": -1387500.0
   },
   {
    "sector": "consumer-staples",
@@ -1757,11 +1783,11 @@
    "ticker": "GOOGL",
    "name": "Alphabet Inc",
    "sector": "communication-services",
-   "n": 41,
-   "nBuy": 20,
+   "n": 43,
+   "nBuy": 22,
    "nSell": 21,
-   "value": 751500.0,
-   "net": -382500.0,
+   "value": 767500.0,
+   "net": -366500.0,
    "r30": -2.2918798448719024
   },
   {
@@ -6385,6 +6411,17 @@
    "r30": 1.6100321336724677
   },
   {
+   "ticker": "LHX",
+   "name": "L3Harris Technologies Inc",
+   "sector": "industrials",
+   "n": 4,
+   "nBuy": 2,
+   "nSell": 2,
+   "value": 32000.0,
+   "net": 0.0,
+   "r30": -3.7925687906336916
+  },
+  {
    "ticker": "MKC",
    "name": "McCormick & Co Inc",
    "sector": "consumer-staples",
@@ -6933,17 +6970,6 @@
    "value": 24000.0,
    "net": 8000.0,
    "r30": 4.489543623781792
-  },
-  {
-   "ticker": "LHX",
-   "name": "L3Harris Technologies Inc",
-   "sector": "industrials",
-   "n": 3,
-   "nBuy": 2,
-   "nSell": 1,
-   "value": 24000.0,
-   "net": 8000.0,
-   "r30": -3.7925687906336916
   },
   {
    "ticker": "MBB",
@@ -10134,6 +10160,17 @@
    "value": 8000.0,
    "net": -8000.0,
    "r30": 8.792788084661618
+  },
+  {
+   "ticker": "SVBT",
+   "name": "SVB&T CORP",
+   "sector": null,
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 8000.0,
+   "net": -8000.0,
+   "r30": null
   },
   {
    "ticker": "SWKS",
