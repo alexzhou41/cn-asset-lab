@@ -1,14 +1,14 @@
 {
- "n_trades": 5068,
+ "n_trades": 5074,
  "n_politicians": 108,
- "n_tickers": 808,
+ "n_tickers": 810,
  "date_min": "2026-05-22",
  "date_max": "2026-12-14",
- "n_buy": 2551,
- "n_sell": 2492,
+ "n_buy": 2554,
+ "n_sell": 2495,
  "n_exchange": 25,
- "total_value": 315105279.0,
- "avg_reporting_gap": 24.074388318863456,
+ "total_value": 315520279.0,
+ "avg_reporting_gap": 24.07903035080804,
  "median_reporting_gap": 25.0,
  "horizon_stats": {
   "30": {
@@ -93,10 +93,10 @@
   },
   {
    "m": "2026-11",
-   "n": 606,
-   "buy": 13440000.0,
-   "sell": 11198500.0,
-   "net": 2241500.0
+   "n": 612,
+   "buy": 13831000.0,
+   "sell": 11222500.0,
+   "net": 2608500.0
   },
   {
    "m": "2026-12",
@@ -329,6 +329,19 @@
    "topTicker": "MSFT"
   },
   {
+   "id": "C001068",
+   "name": "Stephen Cohen",
+   "party": "democrat",
+   "chamber": "house",
+   "state": "tn",
+   "n": 7,
+   "nBuy": 7,
+   "nSell": 0,
+   "value": 2600000.0,
+   "net": 2600000.0,
+   "topTicker": "JPM"
+  },
+  {
    "id": "S000250",
    "name": "Peter Sessions",
    "party": "republican",
@@ -353,19 +366,6 @@
    "value": 2385500.0,
    "net": -215500.0,
    "topTicker": "UPST"
-  },
-  {
-   "id": "C001068",
-   "name": "Stephen Cohen",
-   "party": "democrat",
-   "chamber": "house",
-   "state": "tn",
-   "n": 6,
-   "nBuy": 6,
-   "nSell": 0,
-   "value": 2225000.0,
-   "net": 2225000.0,
-   "topTicker": "JPM"
   },
   {
    "id": "S000168",
@@ -477,11 +477,11 @@
    "party": "republican",
    "chamber": "house",
    "state": "nj",
-   "n": 42,
-   "nBuy": 16,
-   "nSell": 26,
-   "value": 501000.0,
-   "net": -62000.0,
+   "n": 47,
+   "nBuy": 18,
+   "nSell": 29,
+   "value": 541000.0,
+   "net": -70000.0,
    "topTicker": "JNJ"
   },
   {
@@ -1523,19 +1523,19 @@
   },
   {
    "sector": "financials",
-   "n": 539,
+   "n": 540,
    "nBuy": 303,
-   "nSell": 236,
-   "value": 18287500.0,
-   "net": 6982500.0
+   "nSell": 237,
+   "value": 18295500.0,
+   "net": 6974500.0
   },
   {
    "sector": "industrials",
-   "n": 594,
+   "n": 595,
    "nBuy": 270,
-   "nSell": 316,
-   "value": 19244556.0,
-   "net": 4028444.0
+   "nSell": 317,
+   "value": 19252556.0,
+   "net": 4020444.0
   },
   {
    "sector": "consumer-discretionary",
@@ -1547,19 +1547,19 @@
   },
   {
    "sector": "health-care",
-   "n": 600,
+   "n": 601,
    "nBuy": 252,
-   "nSell": 348,
-   "value": 7658500.0,
-   "net": -2365500.0
+   "nSell": 349,
+   "value": 7666500.0,
+   "net": -2373500.0
   },
   {
    "sector": "information-technology",
-   "n": 876,
-   "nBuy": 434,
+   "n": 877,
+   "nBuy": 435,
    "nSell": 442,
-   "value": 22074223.0,
-   "net": 1425777.0
+   "value": 22082223.0,
+   "net": 1433777.0
   },
   {
    "sector": "communication-services",
@@ -1595,11 +1595,11 @@
   },
   {
    "sector": "utilities",
-   "n": 62,
-   "nBuy": 39,
+   "n": 63,
+   "nBuy": 40,
    "nSell": 23,
-   "value": 832500.0,
-   "net": 23500.0
+   "value": 840500.0,
+   "net": 31500.0
   }
  ],
  "tickers": [
@@ -3188,6 +3188,17 @@
    "r30": -15.119702840185873
   },
   {
+   "ticker": "SYK",
+   "name": "Stryker Corp",
+   "sector": "health-care",
+   "n": 13,
+   "nBuy": 4,
+   "nSell": 9,
+   "value": 128500.0,
+   "net": -64500.0,
+   "r30": 10.071657469875639
+  },
+  {
    "ticker": "ZBH",
    "name": "Zimmer Biomet Holdings Inc",
    "sector": "health-care",
@@ -3296,17 +3307,6 @@
    "value": 121000.0,
    "net": -89000.0,
    "r30": 1.4438227124755312
-  },
-  {
-   "ticker": "SYK",
-   "name": "Stryker Corp",
-   "sector": "health-care",
-   "n": 12,
-   "nBuy": 4,
-   "nSell": 8,
-   "value": 120500.0,
-   "net": -56500.0,
-   "r30": 10.071657469875639
   },
   {
    "ticker": "FBIN",
@@ -5058,6 +5058,17 @@
    "r30": 2.9187198319495193
   },
   {
+   "ticker": "FIS",
+   "name": "Fidelity National Information Services Inc",
+   "sector": "financials",
+   "n": 6,
+   "nBuy": 3,
+   "nSell": 3,
+   "value": 48000.0,
+   "net": 0.0,
+   "r30": -0.743857984382737
+  },
+  {
    "ticker": "FSLR",
    "name": "First Solar Inc",
    "sector": "information-technology",
@@ -5507,17 +5518,6 @@
    "value": 40000.0,
    "net": -8000.0,
    "r30": 5.891304160824131
-  },
-  {
-   "ticker": "FIS",
-   "name": "Fidelity National Information Services Inc",
-   "sector": "financials",
-   "n": 5,
-   "nBuy": 3,
-   "nSell": 2,
-   "value": 40000.0,
-   "net": 8000.0,
-   "r30": -0.743857984382737
   },
   {
    "ticker": "FITB",
@@ -8622,6 +8622,17 @@
    "r30": null
   },
   {
+   "ticker": "AKAM",
+   "name": "AKAMAI TECHNOLOGIES Inc",
+   "sector": "information-technology",
+   "n": 1,
+   "nBuy": 1,
+   "nSell": 0,
+   "value": 8000.0,
+   "net": 8000.0,
+   "r30": null
+  },
+  {
    "ticker": "ALC",
    "name": "Alcon Inc",
    "sector": "health-care",
@@ -10204,6 +10215,17 @@
    "value": 8000.0,
    "net": -8000.0,
    "r30": -11.424100156494521
+  },
+  {
+   "ticker": "TLN",
+   "name": "Talen Energy Corp",
+   "sector": "utilities",
+   "n": 1,
+   "nBuy": 1,
+   "nSell": 0,
+   "value": 8000.0,
+   "net": 8000.0,
+   "r30": null
   },
   {
    "ticker": "TM",
