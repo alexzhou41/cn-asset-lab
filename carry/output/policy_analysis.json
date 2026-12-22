@@ -1,7 +1,7 @@
 {
  "n_trades": 5128,
  "n_politicians": 108,
- "n_tickers": 815,
+ "n_tickers": 823,
  "date_min": "2026-05-22",
  "date_max": "2026-12-14",
  "n_buy": 2589,
@@ -1171,7 +1171,7 @@
    "nSell": 0,
    "value": 40500.0,
    "net": 40500.0,
-   "topTicker": "SPCX"
+   "topTicker": "ANT"
   },
   {
    "id": "B001327",
@@ -1431,7 +1431,7 @@
    "nSell": 1,
    "value": 8000.0,
    "net": -8000.0,
-   "topTicker": null
+   "topTicker": "TBLA"
   },
   {
    "id": "H001072",
@@ -5806,6 +5806,17 @@
    "r30": 10.84070796460177
   },
   {
+   "ticker": "CECE",
+   "name": "CECO ENVIRONMENTAL CORP",
+   "sector": "industrials",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 32500.0,
+   "net": -32500.0,
+   "r30": null
+  },
+  {
    "ticker": "CHSCP",
    "name": "CHS Inc",
    "sector": "consumer-staples",
@@ -6334,6 +6345,17 @@
    "r30": 15.360445897442604
   },
   {
+   "ticker": "CTVA",
+   "name": "Corteva Inc",
+   "sector": "consumer-staples",
+   "n": 4,
+   "nBuy": 1,
+   "nSell": 3,
+   "value": 32000.0,
+   "net": -16000.0,
+   "r30": -54.7620626371533
+  },
+  {
    "ticker": "DAL",
    "name": "Delta Air Lines Inc",
    "sector": "industrials",
@@ -6739,17 +6761,6 @@
    "value": 24000.0,
    "net": 8000.0,
    "r30": 9.605931413995794
-  },
-  {
-   "ticker": "CTVA",
-   "name": "Corteva Inc",
-   "sector": "consumer-staples",
-   "n": 3,
-   "nBuy": 1,
-   "nSell": 2,
-   "value": 24000.0,
-   "net": -8000.0,
-   "r30": -54.7620626371533
   },
   {
    "ticker": "CYTK",
@@ -7300,6 +7311,17 @@
    "value": 16000.0,
    "net": -16000.0,
    "r30": -1.8120527574979117
+  },
+  {
+   "ticker": "ANT",
+   "name": "ANTHROPIC PBC",
+   "sector": "information-technology",
+   "n": 2,
+   "nBuy": 2,
+   "nSell": 0,
+   "value": 16000.0,
+   "net": 16000.0,
+   "r30": null
   },
   {
    "ticker": "AON",
@@ -8567,6 +8589,17 @@
    "r30": -4.656564539320862
   },
   {
+   "ticker": "ACLLY",
+   "name": "ACCELLERON INDUSTRIES AG",
+   "sector": "industrials",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 8000.0,
+   "net": -8000.0,
+   "r30": null
+  },
+  {
    "ticker": "ADC",
    "name": "Agree Realty Corp",
    "sector": "real-estate",
@@ -9183,6 +9216,17 @@
    "r30": 1.4041549174195866
   },
   {
+   "ticker": "ESAB",
+   "name": "ESAB CORP",
+   "sector": "industrials",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 8000.0,
+   "net": -8000.0,
+   "r30": null
+  },
+  {
    "ticker": "ETV",
    "name": "Eaton Vance Tax-Managed Buy-Write Opportunities Fund",
    "sector": null,
@@ -9258,6 +9302,17 @@
    "value": 8000.0,
    "net": 8000.0,
    "r30": 0.7031668341991759
+  },
+  {
+   "ticker": "FDXF",
+   "name": "FEDEX FRGHT HLDNG CMPNY INC",
+   "sector": "industrials",
+   "n": 1,
+   "nBuy": 1,
+   "nSell": 0,
+   "value": 8000.0,
+   "net": 8000.0,
+   "r30": null
   },
   {
    "ticker": "FE",
@@ -9909,6 +9964,17 @@
    "r30": 16.40334572490707
   },
   {
+   "ticker": "PARA",
+   "name": "Paramount Global Inc",
+   "sector": "communication-services",
+   "n": 1,
+   "nBuy": 1,
+   "nSell": 0,
+   "value": 8000.0,
+   "net": 8000.0,
+   "r30": null
+  },
+  {
    "ticker": "PBT",
    "name": "Permian Basin Royalty Trust",
    "sector": "energy",
@@ -10261,6 +10327,17 @@
    "r30": 12.834672021419014
   },
   {
+   "ticker": "TBLA",
+   "name": "TABOOLA.COM LTD",
+   "sector": "communication-services",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 8000.0,
+   "net": -8000.0,
+   "r30": null
+  },
+  {
    "ticker": "TER",
    "name": "Teradyne Inc",
    "sector": "information-technology",
@@ -10490,6 +10567,17 @@
    "value": 8000.0,
    "net": -8000.0,
    "r30": 4.376266539516038
+  },
+  {
+   "ticker": "WUXAY",
+   "name": "WUXI APPTEC CO LTD",
+   "sector": "health-care",
+   "n": 1,
+   "nBuy": 1,
+   "nSell": 0,
+   "value": 8000.0,
+   "net": 8000.0,
+   "r30": null
   },
   {
    "ticker": "WWE",
