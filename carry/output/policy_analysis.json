@@ -1531,19 +1531,19 @@
   },
   {
    "sector": "industrials",
-   "n": 601,
+   "n": 602,
    "nBuy": 277,
-   "nSell": 316,
-   "value": 19325056.0,
-   "net": 4059944.0
+   "nSell": 317,
+   "value": 19333056.0,
+   "net": 4051944.0
   },
   {
    "sector": "consumer-discretionary",
-   "n": 483,
+   "n": 482,
    "nBuy": 212,
-   "nSell": 270,
-   "value": 7517500.0,
-   "net": -2600000.0
+   "nSell": 269,
+   "value": 7509500.0,
+   "net": -2592000.0
   },
   {
    "sector": "health-care",
@@ -1695,11 +1695,11 @@
    "ticker": "UBER",
    "name": "Uber Technologies Inc",
    "sector": "industrials",
-   "n": 35,
+   "n": 36,
    "nBuy": 26,
-   "nSell": 9,
-   "value": 1120000.0,
-   "net": 878000.0,
+   "nSell": 10,
+   "value": 1128000.0,
+   "net": 870000.0,
    "r30": 1.8699949503154536
   },
   {
@@ -4343,17 +4343,6 @@
    "r30": -0.407948782138097
   },
   {
-   "ticker": "LULU",
-   "name": "Lululemon Athletica Inc",
-   "sector": "consumer-discretionary",
-   "n": 9,
-   "nBuy": 4,
-   "nSell": 5,
-   "value": 72000.0,
-   "net": -8000.0,
-   "r30": -3.4678630720163914
-  },
-  {
    "ticker": "MODG",
    "name": "Topgolf Callaway Brands Corp",
    "sector": "consumer-discretionary",
@@ -4583,6 +4572,17 @@
    "value": 64000.0,
    "net": -16000.0,
    "r30": -4.879211678176517
+  },
+  {
+   "ticker": "LULU",
+   "name": "Lululemon Athletica Inc",
+   "sector": "consumer-discretionary",
+   "n": 8,
+   "nBuy": 4,
+   "nSell": 4,
+   "value": 64000.0,
+   "net": 0.0,
+   "r30": -3.4678630720163914
   },
   {
    "ticker": "MCK",
