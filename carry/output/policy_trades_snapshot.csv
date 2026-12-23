@@ -4766,6 +4766,22 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 10000067061,M001243,David McCormick,republican,senate,pa,1965-08-17,,GS FINANCE CORP,,,buy,,2026-11-10,2026-12-03 06:19:45,,375000,22,spouse,
 10000067075,S001217,Richard Scott,republican,senate,fl,1952-12-01,,TEXAS WATER DEVELOPMENT BOARD,,,sell,,2026-11-10,2026-12-10 02:15:27,,175000,29,self,
 10000067076,S001217,Richard Scott,republican,senate,fl,1952-12-01,,CITY OF COLUMBIA SC WATERWORKS & SEWER SYSTEM REVENUE,,,buy,,2026-11-10,2026-12-10 02:15:27,,175000,29,self,
+10000067100,B001236,John Boozman,republican,senate,ar,1950-12-10,TPYP:US,Managed Portfolio Series Tortoise North American Pipeline Fund,,1E3VU1C9,buy,,2026-11-10,2026-12-23 02:15:36,41.8,8000,42,joint,
+10000067101,B001236,John Boozman,republican,senate,ar,1950-12-10,CMBS:US,iShares CMBS ETF,,9BWVU1G3,buy,,2026-11-10,2026-12-23 02:15:36,47.6592,8000,42,joint,
+10000067102,B001236,John Boozman,republican,senate,ar,1950-12-10,RNWGX:US,NEW WORLD FUND INC,,,buy,,2026-11-10,2026-12-23 02:15:36,,8000,42,joint,
+10000067103,B001236,John Boozman,republican,senate,ar,1950-12-10,GIGB:US,Goldman Sachs Access Investment Grade Corporate Bond ETF,,4JYVU1C0,buy,,2026-11-10,2026-12-23 02:15:36,44.06,8000,42,joint,
+10000067104,B001236,John Boozman,republican,senate,ar,1950-12-10,JMBS:US,Janus Henderson Mortgage-Backed Securities ETF,,YLZVU1C2,buy,,2026-11-10,2026-12-23 02:15:36,43.19,8000,42,joint,
+10000067105,B001236,John Boozman,republican,senate,ar,1950-12-10,GEM:US,Goldman Sachs ActiveBeta Emerging Markets Equity ETF,,SX5VU1C2,buy,,2026-11-10,2026-12-23 02:15:36,46.42,8000,42,joint,
+10000067106,B001236,John Boozman,republican,senate,ar,1950-12-10,HYBB:US,ISHARES BB RAT CORP BOND ETF,,HHSVU1C5,buy,,2026-11-10,2026-12-23 02:15:36,45.3461,8000,42,joint,
+10000067117,B001236,John Boozman,republican,senate,ar,1950-12-10,VEA:US,Vanguard FTSE Developed Markets ETF,,FPZVU1G9,sell,,2026-11-10,2026-12-23 02:15:37,69.36,8000,42,joint,
+10000067118,B001236,John Boozman,republican,senate,ar,1950-12-10,SPYM:US,TRADR 2X LONG SPY MNTHLY ETF,,MR7VU125,sell,,2026-11-10,2026-12-23 02:15:37,,8000,42,joint,
+10000067119,B001236,John Boozman,republican,senate,ar,1950-12-10,IVV:US,iShares Core S&P 500 ETF,,XTVVU1F6,sell,,2026-11-10,2026-12-23 02:15:37,753.37,8000,42,joint,
+10000067120,B001236,John Boozman,republican,senate,ar,1950-12-10,DALCX,DEAN MID CAP VALUE FUND,,,sell,,2026-11-10,2026-12-23 02:15:37,,8000,42,joint,
+10000067121,B001236,John Boozman,republican,senate,ar,1950-12-10,MSFT:US,Microsoft Corp,information-technology,NH4VU1C8,sell,,2026-11-10,2026-12-23 02:15:37,533.16,8000,42,joint,
+10000067122,B001236,John Boozman,republican,senate,ar,1950-12-10,MDY:US,SPDR MidCap 400 ETF Trust,,FAUVU1E9,sell,,2026-11-10,2026-12-23 02:15:37,676.3,8000,42,joint,
+10000067123,B001236,John Boozman,republican,senate,ar,1950-12-10,EFA:US,iShares MSCI EAFE ETF,,FXSVU1F9,sell,,2026-11-10,2026-12-23 02:15:37,104.36,8000,42,joint,
+10000067124,B001236,John Boozman,republican,senate,ar,1950-12-10,IWM:US,iShares Trust - iShares Russell 2000 ETF,,TZVVU1F5,sell,,2026-11-10,2026-12-23 02:15:37,280.58,8000,42,joint,
+10000067125,B001236,John Boozman,republican,senate,ar,1950-12-10,AAPL:US,Apple Inc,information-technology,B9LVU1B7,sell,,2026-11-10,2026-12-23 02:15:37,348.51,8000,42,joint,
 20003804432,H001082,Kevin Hern,republican,house,ok,1961-12-04,ACLLY:US,ACCELLERON INDUSTRIES AG,industrials,J5HVU1X9,sell,,2026-11-10,2026-11-25 14:02:40,81.472,8000,14,joint,Subholding Of: Hern Family Revocable Trust
 20003804435,H001082,Kevin Hern,republican,house,ok,1961-12-04,ETN:US,Eaton Corp PLC,industrials,C2RVU1B6,sell,,2026-11-10,2026-11-25 14:02:40,354.22,32500,14,not-disclosed,Subholding Of: Kevin Hern Traditional IRA
 20003804438,H001082,Kevin Hern,republican,house,ok,1961-12-04,PSX:US,Phillips 66,energy,8EWVU1G1,sell,,2026-11-10,2026-11-25 14:02:40,250.7,32500,14,not-disclosed,Subholding Of: Hern Family Foundation
@@ -4936,6 +4952,8 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003804551,K000376,George Kelly,republican,house,pa,1948-05-10,,STATE OF MASSACHUSETTS,,,buy,,2026-11-18,2026-12-07 14:05:05,,75000,16,spouse,Subholding Of: Victoria Kelly Trust ICA
 20003805031,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,,CALIFORNIA COMMUNITY CHOICE FINANCING AUTHORITY,,,buy,,2026-11-18,2026-12-16 14:05:03,,375000,27,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America - municipal securities
 20003805163,H001086,Diana Harshbarger,republican,house,tn,1960-01-01,,US TREASURY NOTE,,,buy,,2026-11-18,2026-12-21 14:05:03,,32500,26,not-disclosed,
+10000067099,B001236,John Boozman,republican,senate,ar,1950-12-10,NVDA:US,NVIDIA Corporation,information-technology,SH9VU1F2,buy,,2026-11-19,2026-12-23 02:15:36,145.98,8000,33,joint,
+10000067116,B001236,John Boozman,republican,senate,ar,1950-12-10,MSI:US,Motorola Solutions Inc,information-technology,TGNVU1B3,sell,,2026-11-19,2026-12-23 02:15:37,521.92,8000,33,joint,
 20003804262,M001227,Jennifer  McClellan,democrat,house,va,1972-12-28,VZ:US,Verizon Communications Inc,communication-services,SGLVU1B0,sell,,2026-11-19,2026-11-23 14:01:09,45.74,75000,1,not-disclosed,Subholding Of: Fidelity Investment Account
 20003804549,S001201,Thomas Suozzi,democrat,house,ny,1962-08-31,,US TREASURY BILLS,,,buy,,2026-11-19,2026-12-04 14:05:08,,32500,14,not-disclosed,Subholding Of: National Securities- Advisor Discretion Account
 20003804829,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,NFLX:US,Netflix Inc,communication-services,7QMVU1F7,buy,,2026-11-19,2026-12-11 14:11:51,58.46,8000,21,spouse,Ritu Ahuja Declaration of Trust
@@ -5009,6 +5027,14 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805109,M001188,Grace Meng,democrat,house,ny,1975-10-01,GOOGL:US,Alphabet Inc,communication-services,WZ0VU1G9,buy,,2026-11-20,2026-12-17 14:05:03,265.29,8000,26,joint,Subholding Of: ETrade - Joint
 20003805111,M001233,Mark Messmer,republican,house,in,1962-09-01,SVBT:US,SVB&T CORP,,30ZVU1C5,sell,,2026-11-20,2026-12-17 14:05:07,75.0,8000,26,not-disclosed,Subholding Of: D.A. Davidson account
 20003805112,P000608,Scott Peters,democrat,house,ca,1958-06-17,,FAIRFIELD SUISUN UNIFIED SCHOOL DISTRICT,,,sell,,2026-11-20,2026-12-17 14:05:08,,750000,26,spouse,
+20003805191,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,AMAT:US,Applied Materials Inc,information-technology,Z9LVU1B6,sell,,2026-11-20,2026-12-22 14:01:16,302.63,8000,31,child,Subholding Of: Morgan Stanley Active Assets (5)
+20003805194,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,CASY:US,Casey's General Stores Inc.,consumer-staples,A8MVU1B6,buy,,2026-11-20,2026-12-22 14:01:16,691.14,8000,31,child,Subholding Of: Morgan Stanley Active Assets (5)
+20003805198,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,KO:US,The Coca-Cola Co,consumer-staples,2EMVU1B3,buy,,2026-11-20,2026-12-22 14:01:16,96.99,8000,31,child,Subholding Of: Morgan Stanley Active Assets (5)
+20003805202,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,HONA:US,HONEYWELL AEROSPACE INC,industrials,UTMVU122,sell,,2026-11-20,2026-12-22 14:01:16,150.71,8000,31,child,Subholding Of: Morgan Stanley Active Assets (5)
+20003805203,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,HONA:US,HONEYWELL AEROSPACE INC,industrials,UTMVU122,sell,,2026-11-20,2026-12-22 14:01:16,150.71,8000,31,child,Subholding Of: Morgan Stanley Active Assets (6)
+20003805210,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,SEIC:US,SEI Investments Co,financials,F99VU1C9,buy,,2026-11-20,2026-12-22 14:01:16,100.75,8000,31,child,Subholding Of: Morgan Stanley Active Assets (5)
+20003805217,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,TRV:US,The Travelers Companies Inc,financials,K9WVU125,buy,,2026-11-20,2026-12-22 14:01:16,393.24,8000,31,child,Subholding Of: Morgan Stanley Active Assets (5)
+20003805218,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,TRV:US,The Travelers Companies Inc,financials,K9WVU125,buy,,2026-11-20,2026-12-22 14:01:16,393.24,8000,31,child,Subholding Of: Morgan Stanley Active Assets (6)
 20003804528,D000624,Deborah Dingell,democrat,house,mi,1953-11-23,KO:US,The Coca-Cola Co,consumer-staples,2EMVU1B3,sell,,2026-11-23,2026-12-03 14:05:02,95.88,32500,9,not-disclosed,Subholding Of: Morgan Stanley Smith Barney LLC Brokerage Account - Spouse Irrevocable Trust
 20003804695,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,NFLX:US,Netflix Inc,communication-services,7QMVU1F7,buy,,2026-11-23,2026-12-11 14:11:51,58.1,8000,17,child,Ahuja Grandchildren's Education Trust
 20003804822,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,NFLX:US,Netflix Inc,communication-services,7QMVU1F7,buy,,2026-11-23,2026-12-11 14:11:51,58.1,8000,17,spouse,Ritu Ahuja Declaration of Trust
@@ -5063,11 +5089,31 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 10000067081,A000383,Alan Armstrong,republican,senate,ok,1962-07-11,,FLORIDA DEPARTMENT OF TRANSPORTATION,,,buy,,2026-11-25,2026-12-16 02:15:23,,32500,20,joint,
 20003804558,C001068,Stephen Cohen,democrat,house,tn,1949-05-24,,US TREASURY BILLS,,,buy,,2026-11-25,2026-12-09 14:02:25,,375000,13,not-disclosed,Subholding Of: Stephens Advantage Account
 20003805119,K000398,Thomas Kean Jr,republican,house,nj,1968-09-05,AKAM:US,AKAMAI TECHNOLOGIES Inc,information-technology,NS1VU1F9,buy,,2026-11-25,2026-12-18 14:05:05,88.66,8000,22,not-disclosed,Subholding Of: Kean Family Partnership
+20003805189,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,ANT:US,ANTHROPIC PBC,information-technology,37MVU125,buy,,2026-11-25,2026-12-22 14:01:16,82.79,8000,26,not-disclosed,Subholding Of: Morgan Stanley Active Assets (1)
+20003805195,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,CASY:US,Casey's General Stores Inc.,consumer-staples,A8MVU1B6,buy,,2026-11-25,2026-12-22 14:01:16,698.26,8000,26,not-disclosed,Subholding Of: Morgan Stanley Active Assets (1)
+20003805197,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,CTAS:US,Cintas Corp,industrials,MBMVU1B7,buy,,2026-11-25,2026-12-22 14:01:16,227.65,8000,26,not-disclosed,Subholding Of: Morgan Stanley Active Assets (1)
+20003805211,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,SEIC:US,SEI Investments Co,financials,F99VU1C9,buy,,2026-11-25,2026-12-22 14:01:16,102.96,8000,26,not-disclosed,Subholding Of: Morgan Stanley Active Assets (1)
+20003805212,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,SPCX:US,SPACE EXPLORATION TECHS CORP,communication-services,J4RVU129,buy,,2026-11-25,2026-12-22 14:01:16,127.44,8000,26,spouse,Subholding Of: Morgan Stanley Active Assets (1)
+20003805213,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,SPCX:US,SPACE EXPLORATION TECHS CORP,communication-services,J4RVU129,buy,,2026-11-25,2026-12-22 14:01:16,127.44,8000,26,child,Subholding Of: Morgan Stanley Active Assets (5)
+20003805216,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,TRV:US,The Travelers Companies Inc,financials,K9WVU125,buy,,2026-11-25,2026-12-22 14:01:16,406.86,8000,26,not-disclosed,Subholding Of: Morgan Stanley Active Assets (1)
+10000067098,B001236,John Boozman,republican,senate,ar,1950-12-10,SPYM:US,TRADR 2X LONG SPY MNTHLY ETF,,MR7VU125,buy,,2026-11-27,2026-12-23 02:15:36,,8000,25,joint,
+10000067113,B001236,John Boozman,republican,senate,ar,1950-12-10,WFC:US,Wells Fargo & Co,financials,ZLNVU1B7,sell,,2026-11-27,2026-12-23 02:15:37,82.28,8000,25,joint,
+10000067114,B001236,John Boozman,republican,senate,ar,1950-12-10,ETN:US,Eaton Corp PLC,industrials,C2RVU1B6,sell,,2026-11-27,2026-12-23 02:15:37,325.92,8000,25,joint,
+10000067115,B001236,John Boozman,republican,senate,ar,1950-12-10,DVN:US,Devon Energy Corp,energy,H66VU1C4,sell,,2026-11-27,2026-12-23 02:15:37,42.84,8000,25,joint,
 20003805058,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,FINMY:US,Leonardo SPA,industrials,QF0VU1C7,sell,,2026-11-27,2026-12-16 14:05:03,28.541,8000,18,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America Description: Ticker FNC IM
 20003805118,C001068,Stephen Cohen,democrat,house,tn,1949-05-24,,US TREASURY BILLS,,,buy,,2026-11-27,2026-12-18 14:05:02,,375000,20,not-disclosed,US Tres Bill Int 0.000% mat 11/26/2027 dtd 11/27/2026 [GS] Subholding Of: Stephens Advantage Account
 20003805154,K000392,David Kustoff,republican,house,tn,1966-10-08,HD:US,The Home Depot Inc,consumer-discretionary,6ZTVU1B4,sell,,2026-11-27,2026-12-21 14:05:08,362.15,75000,19,not-disclosed,
 20003805155,K000392,David Kustoff,republican,house,tn,1966-10-08,NFLX:US,Netflix Inc,communication-services,7QMVU1F7,sell,,2026-11-27,2026-12-21 14:05:08,60.93,175000,19,not-disclosed,
 20003805180,H001086,Diana Harshbarger,republican,house,tn,1960-01-01,,US TREASURY NOTE,,,buy,,2026-11-27,2026-12-21 14:05:03,,32500,17,not-disclosed,
+20003805187,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,ANT:US,ANTHROPIC PBC,information-technology,37MVU125,buy,,2026-11-27,2026-12-22 14:01:16,91.88,8000,24,child,Subholding Of: Morgan Stanley Active Assets (6)
+20003805188,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,ANT:US,ANTHROPIC PBC,information-technology,37MVU125,buy,,2026-11-27,2026-12-22 14:01:16,91.88,8000,24,child,Subholding Of: Morgan Stanley Active Assets (5)
+20003805196,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,CASY:US,Casey's General Stores Inc.,consumer-staples,A8MVU1B6,buy,,2026-11-27,2026-12-22 14:01:16,715.02,8000,24,child,Subholding Of: Morgan Stanley Active Assets (5)
+20003805199,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,KO:US,The Coca-Cola Co,consumer-staples,2EMVU1B3,buy,,2026-11-27,2026-12-22 14:01:16,97.4,8000,24,child,Subholding Of: Morgan Stanley Active Assets (5)
+20003805206,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,PANW:US,Palo Alto Networks Inc,information-technology,TVWVU1G2,buy,,2026-11-27,2026-12-22 14:01:16,366.76,8000,24,child,Subholding Of: Morgan Stanley Active Assets (6)
+20003805207,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,PANW:US,Palo Alto Networks Inc,information-technology,TVWVU1G2,buy,,2026-11-27,2026-12-22 14:01:16,366.76,8000,24,child,Subholding Of: Morgan Stanley Active Assets (5)
+20003805209,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,SEIC:US,SEI Investments Co,financials,F99VU1C9,buy,,2026-11-27,2026-12-22 14:01:16,104.76,8000,24,child,Subholding Of: Morgan Stanley Active Assets (5)
+20003805214,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,SPCX:US,SPACE EXPLORATION TECHS CORP,communication-services,J4RVU129,buy,,2026-11-27,2026-12-22 14:01:16,133.59,8000,24,child,Subholding Of: Morgan Stanley Active Assets (5)
+20003805215,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,SPCX:US,SPACE EXPLORATION TECHS CORP,communication-services,J4RVU129,buy,,2026-11-27,2026-12-22 14:01:16,133.59,8000,24,child,Subholding Of: Morgan Stanley Active Assets (5)
 10000067071,T000278,Thomas Tuberville,republican,senate,al,1954-09-18,AAPL:US,Apple Inc,information-technology,B9LVU1B7,sell,,2026-11-30,2026-12-08 06:24:00,354.0,75000,7,self,
 10000067072,T000278,Thomas Tuberville,republican,senate,al,1954-09-18,GOOGL:US,Alphabet Inc,communication-services,WZ0VU1G9,sell,,2026-11-30,2026-12-08 06:24:00,295.16,32500,7,self,
 10000067073,T000278,Thomas Tuberville,republican,senate,al,1954-09-18,ORCL:US,Oracle Corp,information-technology,QH4VU1C6,sell,,2026-11-30,2026-12-08 06:24:00,110.44,8000,7,joint,
