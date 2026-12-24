@@ -4900,6 +4900,32 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805120,K000398,Thomas Kean Jr,republican,house,nj,1968-09-05,ESAB:US,ESAB CORP,industrials,B6TVU1C7,sell,,2026-11-12,2026-12-18 14:05:05,82.55,8000,35,not-disclosed,Subholding Of: Kean Family Partnership
 20003805160,H001086,Diana Harshbarger,republican,house,tn,1960-01-01,,STATE OF MASSACHUSETTS,,,buy,,2026-11-12,2026-12-21 14:05:02,,75000,32,not-disclosed,
 20003805179,H001086,Diana Harshbarger,republican,house,tn,1960-01-01,,STATE OF MASSACHUSETTS,,,buy,,2026-11-12,2026-12-21 14:05:03,,32500,32,not-disclosed,
+20003805336,M001208,Lucia McBath,democrat,house,ga,1960-06-01,AMD:US,Advanced Micro Devices Inc,information-technology,1VSVU1B9,buy,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003805359,M001208,Lucia McBath,democrat,house,ga,1960-06-01,ABNB:US,Airbnb Inc,consumer-discretionary,0RSVU1C3,buy,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003805450,M001208,Lucia McBath,democrat,house,ga,1960-06-01,GOOGL:US,Alphabet Inc,communication-services,WZ0VU1G9,sell,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003805656,M001208,Lucia McBath,democrat,house,ga,1960-06-01,AMAT:US,Applied Materials Inc,information-technology,Z9LVU1B6,sell,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003805662,M001208,Lucia McBath,democrat,house,ga,1960-06-01,APP:US,APPLOVIN CORP,communication-services,QVLVU1C7,buy,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003805979,M001208,Lucia McBath,democrat,house,ga,1960-06-01,CAT:US,Caterpillar Inc,industrials,G8MVU1B5,sell,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003806051,M001208,Lucia McBath,democrat,house,ga,1960-06-01,CIEN:US,Ciena Corp,information-technology,1XVVU129,sell,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003806091,M001208,Lucia McBath,democrat,house,ga,1960-06-01,CMS:US,CMS Energy Corp,utilities,BYMVU1B7,buy,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003806417,M001208,Lucia McBath,democrat,house,ga,1960-06-01,ES:US,Eversource Energy,utilities,XSNVU1B7,sell,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003806676,M001208,Lucia McBath,democrat,house,ga,1960-06-01,IMO:US,IMPERIAL OIL LTD,energy,PRTVU1B0,sell,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003806706,M001208,Lucia McBath,democrat,house,ga,1960-06-01,INTC:US,Intel Corp,information-technology,AQTVU1B7,sell,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003806885,M001208,Lucia McBath,democrat,house,ga,1960-06-01,LRCX:US,Lam Research Corp,information-technology,Q5PVU1B6,sell,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003806956,M001208,Lucia McBath,democrat,house,ga,1960-06-01,MTSI:US,MACOM Technology Solutions Holdings Inc,information-technology,7RNVU1G6,sell,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003807085,M001208,Lucia McBath,democrat,house,ga,1960-06-01,META:US,Meta Platforms Inc,communication-services,B7WVU1G5,buy,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003807155,M001208,Lucia McBath,democrat,house,ga,1960-06-01,MSFT:US,Microsoft Corp,information-technology,NH4VU1C8,buy,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003807298,M001208,Lucia McBath,democrat,house,ga,1960-06-01,NRG:US,NRG Energy Inc,utilities,N2VVU1F0,sell,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003807344,M001208,Lucia McBath,democrat,house,ga,1960-06-01,NVDA:US,NVIDIA Corporation,information-technology,SH9VU1F2,buy,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003807373,M001208,Lucia McBath,democrat,house,ga,1960-06-01,OKE:US,ONEOK Inc,energy,8NNVU1B3,sell,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003807414,M001208,Lucia McBath,democrat,house,ga,1960-06-01,PCG:US,PG&E Corp,utilities,58QVU1B4,sell,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003807620,M001208,Lucia McBath,democrat,house,ga,1960-06-01,ROIV:US,ROIVANT SCIENCES LTD,health-care,MQMVU1C9,buy,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003807695,M001208,Lucia McBath,democrat,house,ga,1960-06-01,STX:US,Seagate Technology Holdings PLC,information-technology,T8NVU1F1,buy,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003807764,M001208,Lucia McBath,democrat,house,ga,1960-06-01,SPCX:US,SPACE EXPLORATION TECHS CORP,communication-services,J4RVU129,sell,,2026-11-12,2026-12-23 14:05:12,139.94,8000,40,spouse,Subholding Of: Curtis - Fidelity Rollover IRA
+20003807919,M001208,Lucia McBath,democrat,house,ga,1960-06-01,TOST:US,TOAST INC,financials,UUMVU1C4,sell,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003808170,M001208,Lucia McBath,democrat,house,ga,1960-06-01,DIS:US,The Walt Disney Co,communication-services,JARVU1B0,sell,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003808220,M001208,Lucia McBath,democrat,house,ga,1960-06-01,WELL:US,Welltower Inc,real-estate,9XTVU1B4,buy,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
+20003808262,M001208,Lucia McBath,democrat,house,ga,1960-06-01,XEL:US,Xcel Energy Inc,utilities,SSNVU1B2,buy,,2026-11-12,2026-12-23 14:05:12,,8000,40,spouse,
 10000067074,S001217,Richard Scott,republican,senate,fl,1952-12-01,,SOUTHWEST SUBURBAN SEWER DISTRICT KING COUNTY WASHINGTON,,,sell,,2026-11-13,2026-12-10 02:15:27,,375000,26,spouse,
 20003804676,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,UBS:US,UBS Group AG,financials,K7SVU1F7,buy,,2026-11-13,2026-12-11 14:11:51,,75000,27,child,Monte and Usha Ahuja 2010 Irrev Trust FBO Grandchildren
 20003804803,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,UBS:US,UBS Group AG,financials,K7SVU1F7,buy,,2026-11-13,2026-12-11 14:11:51,,75000,27,spouse,Ritu Ahuja Declaration of Trust
@@ -4928,6 +4954,7 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805030,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,HZN:US,Horizon Global Corp,consumer-discretionary,F4GVU1C8,exchange,,2026-11-16,2026-12-16 14:05:03,,32500,29,not-disclosed,"Subholding Of: 150 Main Street Trust > Bank of America Description: Exchange of NorthWestern Energy Group, Inc. (NWE) for Bright Horizon Energy Corporation (HZN)"
 20003805110,M001188,Grace Meng,democrat,house,ny,1975-10-01,LHX:US,L3Harris Technologies Inc,industrials,5WTVU1B4,sell,,2026-11-16,2026-12-17 14:05:03,261.75,8000,30,spouse,Subholding Of: Etrade Brokerage
 20003805162,H001086,Diana Harshbarger,republican,house,tn,1960-01-01,,DEPARTMENT OF WATER AND POWER OF CITY OF LOS ANGELES,,,buy,,2026-11-16,2026-12-21 14:05:03,,32500,28,not-disclosed,
+20003807763,M001208,Lucia McBath,democrat,house,ga,1960-06-01,SPCX:US,SPACE EXPLORATION TECHS CORP,communication-services,J4RVU129,sell,,2026-11-16,2026-12-23 14:05:12,137.36,8000,36,spouse,Subholding Of: Curtis - Fidelity Rollover IRA
 20003804439,H001082,Kevin Hern,republican,house,ok,1961-12-04,ROK:US,Rockwell Automation Inc,industrials,PTQVU1B1,sell,,2026-11-17,2026-11-25 14:02:40,391.26,75000,7,joint,Subholding Of: Hern Family Revocable Trust
 20003804440,H001082,Kevin Hern,republican,house,ok,1961-12-04,ROK:US,Rockwell Automation Inc,industrials,PTQVU1B1,sell,,2026-11-17,2026-11-25 14:02:40,391.26,75000,7,joint,Subholding Of: Hern Family Revocable Trust
 20003804540,H001096,Harriet Hageman,republican,house,wy,1962-10-18,LLY:US,Eli Lilly and Co,health-care,QYPVU1B6,buy,,2026-11-17,2026-12-04 14:05:03,1415.55,8000,16,spouse,Subholding Of: RBC Wealth Management > IRA Description: Independent professionally managed account.
@@ -5098,6 +5125,31 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805212,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,SPCX:US,SPACE EXPLORATION TECHS CORP,communication-services,J4RVU129,buy,,2026-11-25,2026-12-22 14:01:16,127.44,8000,26,spouse,Subholding Of: Morgan Stanley Active Assets (1)
 20003805213,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,SPCX:US,SPACE EXPLORATION TECHS CORP,communication-services,J4RVU129,buy,,2026-11-25,2026-12-22 14:01:16,127.44,8000,26,child,Subholding Of: Morgan Stanley Active Assets (5)
 20003805216,M001217,Jared Moskowitz,democrat,house,fl,1980-12-18,TRV:US,The Travelers Companies Inc,financials,K9WVU125,buy,,2026-11-25,2026-12-22 14:01:16,406.86,8000,26,not-disclosed,Subholding Of: Morgan Stanley Active Assets (1)
+20003805305,M001208,Lucia McBath,democrat,house,ga,1960-06-01,ACN:US,Accenture PLC,information-technology,0AUVU1F2,buy,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003805337,M001208,Lucia McBath,democrat,house,ga,1960-06-01,AMD:US,Advanced Micro Devices Inc,information-technology,1VSVU1B9,buy,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003805378,M001208,Lucia McBath,democrat,house,ga,1960-06-01,ALNY:US,Alnylam Pharmaceuticals Inc,health-care,47AVU1W0,sell,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003805785,M001208,Lucia McBath,democrat,house,ga,1960-06-01,BIIB:US,Biogen Inc,health-care,WPGVU1C1,sell,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003805808,M001208,Lucia McBath,democrat,house,ga,1960-06-01,SQ:US,Block Inc,financials,8Z5VU1C3,buy,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003806174,M001208,Lucia McBath,democrat,house,ga,1960-06-01,CEG:US,CONSTELLATION ENE CORP,utilities,SURVU1C0,buy,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003806292,M001208,Lucia McBath,democrat,house,ga,1960-06-01,DAL:US,Delta Air Lines Inc,industrials,UQMVU1B3,buy,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003806408,M001208,Lucia McBath,democrat,house,ga,1960-06-01,ESLOY:US,Essilorluxottica,health-care,63XVU1E3,buy,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003806462,M001208,Lucia McBath,democrat,house,ga,1960-06-01,XOM:US,Exxon Mobil Corp,energy,WHRVU1B9,sell,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003806508,M001208,Lucia McBath,democrat,house,ga,1960-06-01,F:US,Ford Motor Co,consumer-discretionary,ZTRVU1B7,buy,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003806509,M001208,Lucia McBath,democrat,house,ga,1960-06-01,FPS:US,FORGENT POWER SOLUTIONS INC,industrials,WJMVU121,sell,,2026-11-25,2026-12-23 14:05:12,18.82,8000,27,spouse,Subholding Of: Curtis - Fidelity Rollover IRA
+20003806525,M001208,Lucia McBath,democrat,house,ga,1960-06-01,FSNUY:US,Fresenius SE & Co KGAA,health-care,W1FVU139,buy,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003806592,M001208,Lucia McBath,democrat,house,ga,1960-06-01,GFS:US,GLOBALFOUNDRIES INC,information-technology,S9RVU1C2,sell,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003806886,M001208,Lucia McBath,democrat,house,ga,1960-06-01,LAMR:US,Lamar Advertising Co,real-estate,PZWVU120,buy,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003807127,M001208,Lucia McBath,democrat,house,ga,1960-06-01,MU:US,Micron Technology Inc,information-technology,X0NVU1B7,sell,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003807167,M001208,Lucia McBath,democrat,house,ga,1960-06-01,MRNA:US,Moderna Inc,health-care,S8KVU1C1,buy,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003807345,M001208,Lucia McBath,democrat,house,ga,1960-06-01,NVDA:US,NVIDIA Corporation,information-technology,SH9VU1F2,sell,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003807530,M001208,Lucia McBath,democrat,house,ga,1960-06-01,PG:US,The Procter & Gamble Co,consumer-staples,XWQVU1B7,buy,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003807668,M001208,Lucia McBath,democrat,house,ga,1960-06-01,SNDK:US,SANDISK CORP,information-technology,UC6VU121,sell,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003807784,M001208,Lucia McBath,democrat,house,ga,1960-06-01,SFM:US,Sprouts Farmers Market Inc,consumer-staples,WP1VU1C1,sell,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003807997,M001208,Lucia McBath,democrat,house,ga,1960-06-01,UL:US,Unilever PLC,consumer-staples,KG8VU1C4,sell,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003808072,M001208,Lucia McBath,democrat,house,ga,1960-06-01,VRSN:US,Verisign Inc,information-technology,0GHVU122,buy,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003808138,M001208,Lucia McBath,democrat,house,ga,1960-06-01,VYLR:US,Corteva Inc,consumer-staples,UUKVU1C4,sell,,2026-11-25,2026-12-23 14:05:12,69.47,8000,27,spouse,Subholding Of: Curtis - Fidelity Rollover IRA
+20003808235,M001208,Lucia McBath,democrat,house,ga,1960-06-01,WDC:US,Western Digital Corp,information-technology,5P8VU1C3,sell,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
+20003808263,M001208,Lucia McBath,democrat,house,ga,1960-06-01,XEL:US,Xcel Energy Inc,utilities,SSNVU1B2,buy,,2026-11-25,2026-12-23 14:05:12,,8000,27,spouse,
 10000067098,B001236,John Boozman,republican,senate,ar,1950-12-10,SPYM:US,TRADR 2X LONG SPY MNTHLY ETF,,MR7VU125,buy,,2026-11-27,2026-12-23 02:15:36,,8000,25,joint,
 10000067113,B001236,John Boozman,republican,senate,ar,1950-12-10,WFC:US,Wells Fargo & Co,financials,ZLNVU1B7,sell,,2026-11-27,2026-12-23 02:15:37,82.28,8000,25,joint,
 10000067114,B001236,John Boozman,republican,senate,ar,1950-12-10,ETN:US,Eaton Corp PLC,industrials,C2RVU1B6,sell,,2026-11-27,2026-12-23 02:15:37,325.92,8000,25,joint,
@@ -5148,6 +5200,8 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805264,H001082,Kevin Hern,republican,house,ok,1961-12-04,V:US,Visa Inc,financials,52UVU1G3,sell,,2026-11-30,2026-12-23 14:05:04,428.75,32500,22,not-disclosed,Subholding Of: Kevin Hern Traditional IRA
 20003805265,H001082,Kevin Hern,republican,house,ok,1961-12-04,WMT:US,Walmart Inc,consumer-staples,1L8VU1C9,sell,,2026-11-30,2026-12-23 14:05:04,130.03,32500,22,not-disclosed,Subholding Of: Kevin Hern Traditional IRA
 20003805268,H001082,Kevin Hern,republican,house,ok,1961-12-04,WELL:US,Welltower Inc,real-estate,9XTVU1B4,sell,,2026-11-30,2026-12-23 14:05:04,245.35,32500,22,not-disclosed,Subholding Of: Kevin Hern Traditional IRA
+20003805586,M001208,Lucia McBath,democrat,house,ga,1960-06-01,ANT:US,ANTHROPIC PBC,information-technology,37MVU125,buy,,2026-11-30,2026-12-23 14:05:12,106.45,8000,22,not-disclosed,Subholding Of: Lucy - Fidelity Rollover IRA
+20003807347,M001208,Lucia McBath,democrat,house,ga,1960-06-01,NVDA:US,NVIDIA Corporation,information-technology,SH9VU1F2,sell,,2026-11-30,2026-12-23 14:05:12,,8000,22,not-disclosed,
 10000067082,M000355,Addison McConnell,republican,senate,ky,1942-02-20,WFC:US,Wells Fargo & Co,financials,ZLNVU1B7,buy,,2026-12-01,2026-12-16 02:15:24,81.49,32500,14,spouse,Dividend Reinvestment
 20003805025,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,AZTA:US,Azenta Inc,health-care,TEYVU1C3,buy,,2026-12-01,2026-12-16 14:05:03,48.34,8000,14,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America
 20003805026,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,BNS:US,The Bank of Nova Scotia,financials,1S6VU1C0,buy,,2026-12-01,2026-12-16 14:05:03,,8000,14,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America Description: Ticker BNS CN
@@ -5193,6 +5247,7 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805153,N000189,Daniel Newhouse,republican,house,wa,1955-07-10,VMRK:US,VIVMARK RESIDENTIAL,real-estate,Y1TVU123,sell,,2026-12-11,2026-12-21 14:05:09,66.17,8000,7,spouse,Subholding Of: Edward Jones IRA
 20003805241,H001082,Kevin Hern,republican,house,ok,1961-12-04,INTC:US,Intel Corp,information-technology,AQTVU1B7,sell,,2026-12-11,2026-12-23 14:05:04,54.65,32500,11,joint,Subholding Of: Hern Family Foundation
 20003805260,H001082,Kevin Hern,republican,house,ok,1961-12-04,TXN:US,Texas Instruments Inc,information-technology,0A8VU1C2,sell,,2026-12-11,2026-12-23 14:05:04,275.85,32500,11,joint,Subholding Of: Hern Family Foundation
+20003808283,E000296,Dwight Evans,democrat,house,pa,1954-05-16,NVDA:US,NVIDIA Corporation,information-technology,SH9VU1F2,sell,,2026-12-11,2026-12-24 14:05:10,127.53,8000,12,not-disclosed,Subholding Of: CETERA
 20003805015,Y000067,Rudolph Yakym,republican,house,in,1984-02-24,,US TREASURY BILLS,,,buy,,2026-12-14,2026-12-15 14:05:12,,32500,0,not-disclosed,Subholding Of: Schwab (formerly TD Ameritrade)
 20003805234,H001082,Kevin Hern,republican,house,ok,1961-12-04,CMI:US,Cummins Inc,industrials,JLMVU1B9,sell,,2026-12-14,2026-12-23 14:05:04,423.73,32500,8,joint,Subholding Of: Hern Family Revocable Trust
 20003805243,H001082,Kevin Hern,republican,house,ok,1961-12-04,JPM:US,JPMorgan Chase & Co,financials,Q6MVU1B6,sell,,2026-12-14,2026-12-23 14:05:04,294.09,32500,8,joint,Subholding Of: Hern Family Revocable Trust
@@ -5223,3 +5278,4 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805266,H001082,Kevin Hern,republican,house,ok,1961-12-04,WMT:US,Walmart Inc,consumer-staples,1L8VU1C9,sell,,2026-12-17,2026-12-23 14:05:04,120.12,32500,5,not-disclosed,Subholding Of: Kevin Hern Traditional IRA
 20003805267,H001082,Kevin Hern,republican,house,ok,1961-12-04,WELL:US,Welltower Inc,real-estate,9XTVU1B4,sell,,2026-12-17,2026-12-23 14:05:04,254.45,32500,5,not-disclosed,Subholding Of: Kevin Hern Traditional IRA
 20003805269,H001082,Kevin Hern,republican,house,ok,1961-12-04,WMB:US,The Williams Cos Inc,energy,K94VU1C3,sell,,2026-12-17,2026-12-23 14:05:04,70.37,32500,5,joint,Subholding Of: Hern Family Foundation
+20003807682,M001208,Lucia McBath,democrat,house,ga,1960-06-01,SBAC:US,SBA Communications Corp,real-estate,CPAVU1F6,buy,,2028-02-23,2026-12-23 14:05:12,,8000,0,spouse,
