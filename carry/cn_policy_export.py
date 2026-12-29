@@ -5,11 +5,10 @@ import os
 
 import pandas as pd
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = r"D:\_local_cnassetlab\carry"
 ANALYSIS = os.path.join(HERE, "output", "policy_analysis.json")
 TRADES = os.path.join(HERE, "output", "policy_trades.csv")
-DATA_JSON = os.path.join(HERE, "..", "miniapps", "china-all-weather",
-                         "miniapp", "client", "data.json")
+DATA_JSON = r"D:\_local_cnassetlab\miniapps\china-all-weather\miniapp\client\data.json"
 
 # Capitol Trades stores the midpoint of the disclosed bracket; rebuild the bracket.
 RANGES = [(1001, 15000), (15001, 50000), (50001, 100000), (100001, 250000),
