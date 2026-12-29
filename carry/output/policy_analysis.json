@@ -1,14 +1,14 @@
 {
- "n_trades": 5280,
+ "n_trades": 5283,
  "n_politicians": 109,
  "n_tickers": 839,
  "date_min": "2026-05-22",
  "date_max": "2028-02-23",
- "n_buy": 2647,
- "n_sell": 2608,
+ "n_buy": 2649,
+ "n_sell": 2609,
  "n_exchange": 25,
- "total_value": 320385279.0,
- "avg_reporting_gap": 24.047348484848484,
+ "total_value": 321143279.0,
+ "avg_reporting_gap": 24.04031800113572,
  "median_reporting_gap": 25.0,
  "horizon_stats": {
   "30": {
@@ -100,10 +100,10 @@
   },
   {
    "m": "2026-12",
-   "n": 76,
-   "buy": 472000.0,
-   "sell": 1225000.0,
-   "net": -753000.0
+   "n": 79,
+   "buy": 855000.0,
+   "sell": 1600000.0,
+   "net": -745000.0
   },
   {
    "m": "2028-02",
@@ -271,6 +271,19 @@
    "topTicker": "ROK"
   },
   {
+   "id": "D000617",
+   "name": "Suzan DelBene",
+   "party": "democrat",
+   "chamber": "house",
+   "state": "wa",
+   "n": 29,
+   "nBuy": 20,
+   "nSell": 9,
+   "value": 8094000.0,
+   "net": 2029000.0,
+   "topTicker": null
+  },
+  {
    "id": "S001217",
    "name": "Richard Scott",
    "party": "republican",
@@ -281,19 +294,6 @@
    "nSell": 8,
    "value": 7500000.0,
    "net": 1400000.0,
-   "topTicker": null
-  },
-  {
-   "id": "D000617",
-   "name": "Suzan DelBene",
-   "party": "democrat",
-   "chamber": "house",
-   "state": "wa",
-   "n": 27,
-   "nBuy": 19,
-   "nSell": 8,
-   "value": 7344000.0,
-   "net": 2029000.0,
    "topTicker": null
   },
   {
@@ -432,12 +432,12 @@
    "party": "republican",
    "chamber": "house",
    "state": "oh",
-   "n": 78,
-   "nBuy": 47,
+   "n": 79,
+   "nBuy": 48,
    "nSell": 31,
-   "value": 648500.0,
-   "net": 103500.0,
-   "topTicker": "T"
+   "value": 656500.0,
+   "net": 111500.0,
+   "topTicker": "MPC"
   },
   {
    "id": "J000309",
@@ -1535,11 +1535,11 @@
  "sectors": [
   {
    "sector": "energy",
-   "n": 82,
-   "nBuy": 19,
+   "n": 83,
+   "nBuy": 20,
    "nSell": 57,
-   "value": 19133000.0,
-   "net": -17391000.0
+   "value": 19141000.0,
+   "net": -17383000.0
   },
   {
    "sector": "financials",
@@ -4440,6 +4440,17 @@
    "r30": null
   },
   {
+   "ticker": "MPC",
+   "name": "Marathon Petroleum Corp",
+   "sector": "energy",
+   "n": 9,
+   "nBuy": 1,
+   "nSell": 8,
+   "value": 72000.0,
+   "net": -56000.0,
+   "r30": 6.980550149719947
+  },
+  {
    "ticker": "ALH",
    "name": "ALLIANCE LAUNDRY HOLDING INC",
    "sector": "industrials",
@@ -4658,17 +4669,6 @@
    "value": 64000.0,
    "net": 16000.0,
    "r30": 7.230295226305612
-  },
-  {
-   "ticker": "MPC",
-   "name": "Marathon Petroleum Corp",
-   "sector": "energy",
-   "n": 8,
-   "nBuy": 0,
-   "nSell": 8,
-   "value": 64000.0,
-   "net": -64000.0,
-   "r30": 6.980550149719947
   },
   {
    "ticker": "RCL",
