@@ -8,7 +8,7 @@ import time
 import numpy as np
 import pandas as pd
 
-HERE = r"D:\_local_cnassetlab\carry"
+HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from us_prices import fetch_daily  # noqa: E402
 
@@ -16,7 +16,7 @@ RAW = os.path.join(HERE, "output", "policy_trades_raw.csv")
 SNAPSHOT = os.path.join(HERE, "output", "policy_trades_snapshot.csv")
 OUT_CSV = os.path.join(HERE, "output", "policy_trades.csv")
 OUT_JSON = os.path.join(HERE, "output", "policy_analysis.json")
-FIG = r"D:\_local_cnassetlab\figures"
+FIG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "figures")
 os.makedirs(FIG, exist_ok=True)
 
 HORIZONS = [30, 90, 180]

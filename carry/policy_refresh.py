@@ -27,7 +27,7 @@ import time
 
 import requests
 
-HERE = r"D:\_local_cnassetlab\carry"
+HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(HERE, "output", "policy_trades_raw.csv")
 PAGES = 5          # 5 x 100 = 500 freshest disclosures per run
 MAX_PAGES = 40     # hard cap when back-filling a gap after downtime

@@ -7,8 +7,8 @@ has no server, so the payload is baked into the HTML here.
 import json
 import os
 
-HERE = r"D:\_local_cnassetlab\carry"
-WS = r"D:\_local_cnassetlab"
+HERE = os.path.dirname(os.path.abspath(__file__))
+WS = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 CLIENT = os.path.join(WS, 'miniapps', 'china-all-weather', 'miniapp', 'client')
 SITE = os.path.join(WS, 'site_cn_allweather')
 

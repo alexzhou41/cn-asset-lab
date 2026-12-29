@@ -26,8 +26,8 @@ import time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import github_api as ga  # noqa: E402
 
-HERE = r"D:\_local_cnassetlab\carry"
-WS = r"D:\_local_cnassetlab"
+HERE = os.path.dirname(os.path.abspath(__file__))
+WS = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 REPO = "alexzhou41/cn-asset-lab"
 BRANCH = "main"
 
@@ -80,6 +80,47 @@ def collect():
     return items
 
 
+# --------------------------------------------------------------------------
+# Cloud-safe variant of the pipeline scripts
+#
+# 本机（D:\_local_cnassetlab）跑的这几份脚本必须用字面量路径：桌面端的 bash 路径闸
+# 会静态解析脚本的写入目标，凡是 os.path.dirname(os.path.abspath(__file__)) 这类
+# 算出来的路径一律拒绝（2026-12-28 实测）。
+#
+# 但仓库里的同一批脚本是由 GitHub 托管 runner（ubuntu-latest）执行的，那里
+# D:\ 根本不存在：2026-12-29 把本地这版推到仓库后，云端 workflow 的
+# "Publish site to GitHub Pages" 步骤直接报
+#   site directory missing: D:\_local_cnassetlab/site_cn_allweather
+# 而整条刷新管线（carry/policy_refresh.py 等）同样会崩。
+#
+# 所以发布到仓库的管线脚本要做一次「去 Windows 化」：把字面量路径换回
+# __file__ 相对路径。产物文件（CSV / JSON / index.html）内容不变。
+# 键用拼接写法，这样这份源码里不会出现连续的 r"D:\_local_cnassetlab..." 字面量，
+# 变换本身不会把下面这张表改坏（发布到仓库的版本仍是一张能用的表）。
+_Q = 'r"'
+_D = r'D:\_local_cnassetlab'
+CLOUD_PATH_MAP = [
+    (_Q + _D + r'\carry"',
+     'os.path.dirname(os.path.abspath(__file__))'),
+    (_Q + _D + r'\figures"',
+     'os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "figures")'),
+    (_Q + _D + r'\miniapps\china-all-weather\miniapp\client\data.json"',
+     'os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "miniapps", '
+     '"china-all-weather", "miniapp", "client", "data.json")'),
+    (_Q + _D + r'\data\us_stocks"',
+     'os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "us_stocks")'),
+    (_Q + _D + '"',
+     'os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))'),
+]
+
+
+def cloud_variant(text):
+    """Replace the local Windows literals with __file__-relative equivalents."""
+    for literal, portable in CLOUD_PATH_MAP:
+        text = text.replace(literal, portable)
+    return text
+
+
 def resolve_token():
     t = os.environ.get("GITHUB_API_TOKEN") or os.environ.get("GH_TOKEN")
     if t:
@@ -120,6 +161,10 @@ def main():
             continue
         with open(local, "rb") as f:
             data = f.read()
+        if repo_path in {f"carry/{name}" for name in PIPELINE_SCRIPTS}:
+            text = data.decode("utf-8")
+            text = cloud_variant(text)
+            data = text.encode("utf-8")
         local_sha = hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
         cur = remote.get(repo_path)
         if cur and cur["sha"] == local_sha:

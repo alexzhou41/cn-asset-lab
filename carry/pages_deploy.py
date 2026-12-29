@@ -18,8 +18,8 @@ import time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import github_api as ga  # noqa: E402
 
-HERE = r"D:\_local_cnassetlab\carry"
-WS = r"D:\_local_cnassetlab"
+HERE = os.path.dirname(os.path.abspath(__file__))
+WS = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 REPO = "alexzhou41/cn-asset-lab"
 SITE_DIR = os.path.join(WS, "site_cn_allweather")
 PAGES_BRANCH = "gh-pages"

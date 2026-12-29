@@ -41,7 +41,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import github_api as ga  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-WS = r"D:\_local_cnassetlab"
+WS = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 REPO = "alexzhou41/cn-asset-lab"
 BRANCH = "main"
 WORKFLOW = "update-site.yml"
