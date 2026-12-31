@@ -4955,6 +4955,15 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805110,M001188,Grace Meng,democrat,house,ny,1975-10-01,LHX:US,L3Harris Technologies Inc,industrials,5WTVU1B4,sell,,2026-11-16,2026-12-17 14:05:03,261.75,8000,30,spouse,Subholding Of: Etrade Brokerage
 20003805162,H001086,Diana Harshbarger,republican,house,tn,1960-01-01,,DEPARTMENT OF WATER AND POWER OF CITY OF LOS ANGELES,,,buy,,2026-11-16,2026-12-21 14:05:03,,32500,28,not-disclosed,
 20003807763,M001208,Lucia McBath,democrat,house,ga,1960-06-01,SPCX:US,SPACE EXPLORATION TECHS CORP,communication-services,J4RVU129,sell,,2026-11-16,2026-12-23 14:05:12,137.36,8000,36,spouse,Subholding Of: Curtis - Fidelity Rollover IRA
+10000067163,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-11-17,2026-12-31 02:15:21,,32500,43,spouse,Underlying Asset of Hedge Holdings LLC
+10000067164,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-11-17,2026-12-31 02:15:21,,32500,43,spouse,Underlying Asset of Summa I LLC
+10000067165,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-11-17,2026-12-31 02:15:21,,75000,43,spouse,Underlying Asset of LarryMae Partners LLC
+10000067166,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-11-17,2026-12-31 02:15:21,,8000,43,spouse,Underlying asset of 3M's Partners LLC
+10000067167,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-11-17,2026-12-31 02:15:21,,32500,43,spouse,"Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC"
+10000067168,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-11-17,2026-12-31 02:15:21,,32500,43,spouse,Underlying Asset of Other One LLC
+10000067169,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-11-17,2026-12-31 02:15:21,,375000,43,spouse,Underlying Asset of Peter L. Malkin Family 9 LLC
+10000067170,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-11-17,2026-12-31 02:15:21,,375000,43,spouse,Underlying Asset of Peter L. Malkin Family 2000 LLC
+10000067171,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,INTR:US,INTER & CO INC,financials,YMMVU1V2,sell,,2026-11-17,2026-12-31 02:15:21,5.70531,8000,43,spouse,"Inter Co DR2 -  Stock - Sao Paulo, Brazil Underlying Asset of Peter L. Malkin Family 9 LLC."
 20003804439,H001082,Kevin Hern,republican,house,ok,1961-12-04,ROK:US,Rockwell Automation Inc,industrials,PTQVU1B1,sell,,2026-11-17,2026-11-25 14:02:40,391.26,75000,7,joint,Subholding Of: Hern Family Revocable Trust
 20003804440,H001082,Kevin Hern,republican,house,ok,1961-12-04,ROK:US,Rockwell Automation Inc,industrials,PTQVU1B1,sell,,2026-11-17,2026-11-25 14:02:40,391.26,75000,7,joint,Subholding Of: Hern Family Revocable Trust
 20003804540,H001096,Harriet Hageman,republican,house,wy,1962-10-18,LLY:US,Eli Lilly and Co,health-care,QYPVU1B6,buy,,2026-11-17,2026-12-04 14:05:03,1415.55,8000,16,spouse,Subholding Of: RBC Wealth Management > IRA Description: Independent professionally managed account.
@@ -4983,6 +4992,10 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805163,H001086,Diana Harshbarger,republican,house,tn,1960-01-01,,US TREASURY NOTE,,,buy,,2026-11-18,2026-12-21 14:05:03,,32500,26,not-disclosed,
 10000067099,B001236,John Boozman,republican,senate,ar,1950-12-10,NVDA:US,NVIDIA Corporation,information-technology,SH9VU1F2,buy,,2026-11-19,2026-12-23 02:15:36,145.98,8000,33,joint,
 10000067116,B001236,John Boozman,republican,senate,ar,1950-12-10,MSI:US,Motorola Solutions Inc,information-technology,TGNVU1B3,sell,,2026-11-19,2026-12-23 02:15:37,521.92,8000,33,joint,
+10000067159,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-11-19,2026-12-31 02:15:21,,8000,41,spouse,Underlying Asset of Hedge Holdings LLC
+10000067160,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-11-19,2026-12-31 02:15:21,,8000,41,spouse,Underlying Asset of LarryMae Partners LLC
+10000067161,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-11-19,2026-12-31 02:15:21,,8000,41,spouse,Underlying Asset of Peter L. Malkin Family 9 LLC
+10000067162,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-11-19,2026-12-31 02:15:21,,8000,41,spouse,Underlying Asset of Peter L. Malkin Family 2000 LLC
 20003804262,M001227,Jennifer  McClellan,democrat,house,va,1972-12-28,VZ:US,Verizon Communications Inc,communication-services,SGLVU1B0,sell,,2026-11-19,2026-11-23 14:01:09,45.74,75000,1,not-disclosed,Subholding Of: Fidelity Investment Account
 20003804549,S001201,Thomas Suozzi,democrat,house,ny,1962-08-31,,US TREASURY BILLS,,,buy,,2026-11-19,2026-12-04 14:05:08,,32500,14,not-disclosed,Subholding Of: National Securities- Advisor Discretion Account
 20003804829,K000389,Rohit Khanna,democrat,house,ca,1976-09-13,NFLX:US,Netflix Inc,communication-services,7QMVU1F7,buy,,2026-11-19,2026-12-11 14:11:51,58.46,8000,21,spouse,Ritu Ahuja Declaration of Trust
@@ -5212,6 +5225,34 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805077,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,SHAK:US,Shake Shack Inc,consumer-discretionary,4CFVU1C0,buy,,2026-12-01,2026-12-16 14:05:03,78.53,8000,14,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America
 20003805084,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,DSGX:US,The Descartes Systems Group Inc,information-technology,PEHVU120,buy,,2026-12-01,2026-12-16 14:05:03,92.75,8000,14,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America
 20003805086,C001123,Gilbert Cisneros,democrat,house,ca,1971-02-12,UFPI:US,UFP Industries Inc,industrials,X1XVU1C7,buy,,2026-12-01,2026-12-16 14:05:03,81.72,8000,14,not-disclosed,Subholding Of: 150 Main Street Trust > Bank of America
+10000067131,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,32500,26,spouse,Underlying Asset of Peter L. Malkin Family 2000 LLC
+10000067132,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,RADCLIFF SPOONS II LLC,,,buy,,2026-12-04,2026-12-31 02:15:21,,175000,26,spouse,Underlying asset of Peter L. Malkin Family 2000 LLC
+10000067141,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-12-04,2026-12-31 02:15:21,,8000,26,spouse,Underlying asset of Hedge Holdings LLC
+10000067142,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,32500,26,spouse,Underlying asset of Hedge Holdings LLC
+10000067143,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,8000,26,spouse,Underlying asset of Hedge Holdings LLC
+10000067144,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,8000,26,spouse,Underlying asset of Summa I LLC
+10000067145,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,32500,26,spouse,Underlying asset of Summa I LLC
+10000067146,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,75000,26,spouse,Underlying asset of LarryMae Partners LLC
+10000067147,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-12-04,2026-12-31 02:15:21,,8000,26,spouse,Underlying asset of LarryMae Partners LLC
+10000067148,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,8000,26,spouse,Underlying asset of LarryMae Partners LLC
+10000067149,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,8000,26,spouse,"Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC"
+10000067150,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,8000,26,spouse,Underlying asset of 3M's Partners LLC
+10000067151,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,32500,26,spouse,"Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC"
+10000067152,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,8000,26,spouse,Underlying Asset of Other One LLC
+10000067153,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,32500,26,spouse,Underlying Asset of Other One LLC
+10000067154,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,8000,26,spouse,Underlying Asset of Peter L. Malkin Family 9 LLC
+10000067155,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,375000,26,spouse,Underlying Asset of Peter L. Malkin Family 9 LLC
+10000067156,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-12-04,2026-12-31 02:15:21,,32500,26,spouse,Underlying Asset of Peter L. Malkin Family 9 LLC
+10000067157,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH FOUR WINDS LLC,,,sell,,2026-12-04,2026-12-31 02:15:21,,375000,26,spouse,Underlying Asset of Peter L. Malkin Family 2000 LLC
+10000067158,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-12-04,2026-12-31 02:15:21,,32500,26,spouse,Underlying Asset of Peter L. Malkin Family 2000 LLC
+10000067133,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-12-07,2026-12-31 02:15:21,,8000,23,spouse,Underlying asset of Hedge Holdings LLC
+10000067134,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-12-07,2026-12-31 02:15:21,,8000,23,spouse,Underlying asset of Summa I LLC
+10000067135,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-12-07,2026-12-31 02:15:21,,8000,23,spouse,Underlying asset of LarryMae Partners LLC
+10000067136,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-12-07,2026-12-31 02:15:21,,8000,23,spouse,Underlying asset of 3M's Partners LLC
+10000067137,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-12-07,2026-12-31 02:15:21,,8000,23,spouse,"Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC"
+10000067138,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-12-07,2026-12-31 02:15:21,,8000,23,spouse,Underlying Asset of Other One LLC
+10000067139,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-12-07,2026-12-31 02:15:21,,32500,23,spouse,Underlying Asset of Peter L. Malkin Family 9 LLC
+10000067140,B001277,Richard Blumenthal,democrat,senate,ct,1946-02-13,,MH BUILT TO LAST LLC,,,buy,,2026-12-07,2026-12-31 02:15:21,,32500,23,spouse,Underlying Asset of Peter L. Malkin Family 2000 LLC
 20003804671,T000490,David Taylor,republican,house,oh,1969-11-16,T:US,AT&T Inc,communication-services,9X9VU1C6,sell,,2026-12-09,2026-12-11 14:11:53,22.33,8000,1,not-disclosed,Subholding Of: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave
 20003804672,T000490,David Taylor,republican,house,oh,1969-11-16,T:US,AT&T Inc,communication-services,9X9VU1C6,sell,,2026-12-09,2026-12-11 14:11:53,22.33,8000,1,not-disclosed,Subholding Of: David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)
 20003804673,T000490,David Taylor,republican,house,oh,1969-11-16,JPM:US,JPMorgan Chase & Co,financials,Q6MVU1B6,buy,,2026-12-09,2026-12-11 14:11:53,312.69,8000,1,not-disclosed,Subholding Of: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave
@@ -5267,6 +5308,7 @@ txId,politicianId,name,party,chamber,state,dob,ticker,issuerName,sector,c2iq,txT
 20003805251,H001082,Kevin Hern,republican,house,ok,1961-12-04,PSX:US,Phillips 66,energy,8EWVU1G1,sell,,2026-12-15,2026-12-23 14:05:04,229.95,32500,7,joint,Subholding Of: Hern Family Foundation
 20003805254,H001082,Kevin Hern,republican,house,ok,1961-12-04,ROK:US,Rockwell Automation Inc,industrials,PTQVU1B1,sell,,2026-12-15,2026-12-23 14:05:04,370.62,175000,7,joint,Subholding Of: Hern Family Revocable Trust
 20003805258,H001082,Kevin Hern,republican,house,ok,1961-12-04,STX:US,Seagate Technology Holdings PLC,information-technology,T8NVU1F1,sell,,2026-12-15,2026-12-23 14:05:04,510.69,32500,7,not-disclosed,Subholding Of: Kevin Hern Traditional IRA
+20003808287,M001233,Mark Messmer,republican,house,in,1962-09-01,,MESMER MECHANICAL INC,,,exchange,,2026-12-15,2026-12-31 14:01:39,,750000,15,not-disclosed,"2026 Promissory Note Description: Loan by filer (Rep. Messmer) to Messmer Mechanical, Inc. (Jasper, IN), a family-owned Indiana corporation,"
 20003805224,H001082,Kevin Hern,republican,house,ok,1961-12-04,BOKF:US,BOK Financial Corp,financials,RTGVU1C5,sell,,2026-12-17,2026-12-23 14:05:04,110.13,8000,5,not-disclosed,Subholding Of: Kevin Hern Traditional IRA
 20003805228,H001082,Kevin Hern,republican,house,ok,1961-12-04,CVX:US,Chevron Corp,energy,Z0MVU1B8,sell,,2026-12-17,2026-12-23 14:05:04,196.74,8000,5,not-disclosed,Subholding Of: Kevin Hern Traditional IRA
 20003805229,H001082,Kevin Hern,republican,house,ok,1961-12-04,KO:US,The Coca-Cola Co,consumer-staples,2EMVU1B3,sell,,2026-12-17,2026-12-23 14:05:04,92.79,8000,5,joint,Subholding Of: Hern Family Foundation

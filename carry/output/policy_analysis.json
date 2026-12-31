@@ -1,14 +1,14 @@
 {
- "n_trades": 5283,
+ "n_trades": 5325,
  "n_politicians": 109,
- "n_tickers": 839,
+ "n_tickers": 840,
  "date_min": "2026-05-22",
  "date_max": "2028-02-23",
- "n_buy": 2649,
- "n_sell": 2609,
- "n_exchange": 25,
- "total_value": 321143279.0,
- "avg_reporting_gap": 24.04031800113572,
+ "n_buy": 2666,
+ "n_sell": 2633,
+ "n_exchange": 26,
+ "total_value": 324308779.0,
+ "avg_reporting_gap": 24.089201877934272,
  "median_reporting_gap": 25.0,
  "horizon_stats": {
   "30": {
@@ -93,17 +93,17 @@
   },
   {
    "m": "2026-11",
-   "n": 756,
-   "buy": 15020000.0,
-   "sell": 13362500.0,
-   "net": 1657500.0
+   "n": 769,
+   "buy": 15052000.0,
+   "sell": 14333500.0,
+   "net": 718500.0
   },
   {
    "m": "2026-12",
-   "n": 79,
-   "buy": 855000.0,
-   "sell": 1600000.0,
-   "net": -745000.0
+   "n": 108,
+   "buy": 1224000.0,
+   "sell": 2643500.0,
+   "net": -1419500.0
   },
   {
    "m": "2028-02",
@@ -167,6 +167,19 @@
    "topTicker": "GS"
   },
   {
+   "id": "B001277",
+   "name": "Richard Blumenthal",
+   "party": "democrat",
+   "chamber": "senate",
+   "state": "ct",
+   "n": 365,
+   "nBuy": 182,
+   "nSell": 183,
+   "value": 21354000.0,
+   "net": 2748000.0,
+   "topTicker": "TKNO"
+  },
+  {
    "id": "P000608",
    "name": "Scott Peters",
    "party": "democrat",
@@ -191,19 +204,6 @@
    "value": 20163000.0,
    "net": -11361000.0,
    "topTicker": "WMB"
-  },
-  {
-   "id": "B001277",
-   "name": "Richard Blumenthal",
-   "party": "democrat",
-   "chamber": "senate",
-   "state": "ct",
-   "n": 324,
-   "nBuy": 165,
-   "nSell": 159,
-   "value": 18938500.0,
-   "net": 4361500.0,
-   "topTicker": "TKNO"
   },
   {
    "id": "M001157",
@@ -425,6 +425,19 @@
    "value": 760500.0,
    "net": 7500.0,
    "topTicker": "SPYM"
+  },
+  {
+   "id": "M001233",
+   "name": "Mark Messmer",
+   "party": "republican",
+   "chamber": "house",
+   "state": "in",
+   "n": 2,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 758000.0,
+   "net": -8000.0,
+   "topTicker": "SVBT"
   },
   {
    "id": "T000490",
@@ -1480,19 +1493,6 @@
    "topTicker": "WBD"
   },
   {
-   "id": "M001233",
-   "name": "Mark Messmer",
-   "party": "republican",
-   "chamber": "house",
-   "state": "in",
-   "n": 1,
-   "nBuy": 0,
-   "nSell": 1,
-   "value": 8000.0,
-   "net": -8000.0,
-   "topTicker": "SVBT"
-  },
-  {
    "id": "S001185",
    "name": "Terrycina Sewell",
    "party": "democrat",
@@ -1543,11 +1543,11 @@
   },
   {
    "sector": "financials",
-   "n": 556,
+   "n": 557,
    "nBuy": 311,
-   "nSell": 245,
-   "value": 18521500.0,
-   "net": 6876500.0
+   "nSell": 246,
+   "value": 18529500.0,
+   "net": 6868500.0
   },
   {
    "sector": "industrials",
@@ -9806,6 +9806,17 @@
    "value": 8000.0,
    "net": -8000.0,
    "r30": 16.369177187636062
+  },
+  {
+   "ticker": "INTR",
+   "name": "INTER & CO INC",
+   "sector": "financials",
+   "n": 1,
+   "nBuy": 0,
+   "nSell": 1,
+   "value": 8000.0,
+   "net": -8000.0,
+   "r30": null
   },
   {
    "ticker": "IRT",
